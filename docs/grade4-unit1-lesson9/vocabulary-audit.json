@@ -1,0 +1,1231 @@
+{
+  "lesson": 9,
+  "title": "Giving Directions",
+  "review": {
+    "status": "complete",
+    "method": "Page-by-page audit of each allocated byte-preserved scan. Terms are grouped as printed lesson vocabulary, additional contextual vocabulary and useful expressions. Every entry has an Arabic learner-support gloss and an exact source-image reference. Temporary enlarged verification crops were used outside the repository to resolve small print; originals were not edited.",
+    "translationNote": "Arabic meanings are editorial learner-support glosses, not translations printed in the textbook.",
+    "scopeNote": "Character names, isolated numerals, blank dotted lines and picture-only labels without legible English are excluded. Listening-only content is displayed but not transcribed beyond printed prompts, and no audio answers are invented.",
+    "sourceDefects": [
+      "Pupil's Book page 31: the third comprehension item of exercise 6a is printed without its number (“. Sama lives”); the missing number is disclosed and never renumbered silently.",
+      "Workbook page 32: exercise 4b item 1 is printed “Turn left Then turn right.” with no full stop after “left”.",
+      "Workbook page 32: exercise 4b already names its destination inside each prompt (“To get to the museum …”), so the printed task of writing the building name is self-answering.",
+      "Workbook page 33: item 5.3 prints “Maanlo Street”, a name that appears nowhere else in the lesson; it is preserved exactly as printed."
+    ]
+  },
+  "totals": {
+    "printed": 30,
+    "additional": 31,
+    "expression": 29,
+    "allEntries": 90
+  },
+  "occurrences": 135,
+  "imageAudit": [
+    {
+      "imageNumber": 1,
+      "lesson": 9,
+      "book": "pupil-book",
+      "sourcePage": 30,
+      "sourceFile": "assets/grade4-unit1-lesson9/source/pupil-book-page-30.png",
+      "sourceSha256": "48bb77737eafe269d41c973c8681c232baef10a86a65f82fb85b4cc83c0d194c",
+      "printedVocabulary": [
+        "turn-left",
+        "turn-right",
+        "go-straight-on",
+        "go-past",
+        "cross",
+        "street",
+        "hospital",
+        "museum",
+        "school",
+        "cinema",
+        "shop",
+        "hotel",
+        "gallery",
+        "zoo",
+        "directions"
+      ],
+      "additionalVocabulary": [
+        "sorry",
+        "map",
+        "on-the-right",
+        "far",
+        "corner",
+        "visitor"
+      ],
+      "usefulExpressions": [
+        "excuse-me-how-can-i-get-to-the-hospital",
+        "go-straight-on-turn-left-it-is-on-the-right"
+      ],
+      "counts": {
+        "printed": 15,
+        "additional": 6,
+        "expression": 2
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 2,
+      "lesson": 9,
+      "book": "pupil-book",
+      "sourcePage": 31,
+      "sourceFile": "assets/grade4-unit1-lesson9/source/pupil-book-page-31.png",
+      "sourceSha256": "3f06105086765e40ca2b8cb4917be77de63285c234e2a980dc33b73cd3babe2f",
+      "printedVocabulary": [
+        "street",
+        "main-street",
+        "museum",
+        "school",
+        "post-office",
+        "park",
+        "city",
+        "east"
+      ],
+      "additionalVocabulary": [
+        "excuse-me",
+        "please",
+        "thank-you",
+        "could",
+        "sure",
+        "lost",
+        "next-to",
+        "opposite",
+        "on-the-left",
+        "party",
+        "birthday",
+        "green-house",
+        "big-cake"
+      ],
+      "usefulExpressions": [
+        "how-can-i-get-to",
+        "wheres-the-museum",
+        "its-on-main-street",
+        "could-you-tell-me-how-to-get-there-please",
+        "sure-go-straight-on-turn-right-it-is-on-the-left",
+        "next-tuesday-i-am-having-a-party",
+        "would-you-like-to-come",
+        "mum-is-preparing-the-food",
+        "my-house-is-in-the-east-of-the-city",
+        "when-you-get-to-our-school-turn-right",
+        "go-past-the-park-it-is-the-green-house-on-the-left",
+        "hope-you-can-come"
+      ],
+      "counts": {
+        "printed": 8,
+        "additional": 13,
+        "expression": 12
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 3,
+      "lesson": 9,
+      "book": "pupil-book",
+      "sourcePage": 32,
+      "sourceFile": "assets/grade4-unit1-lesson9/source/pupil-book-page-32.png",
+      "sourceSha256": "73bafee73093d29ad72ab5e932cd9efbfc1228af367c2d82677c62af40a60fb2",
+      "printedVocabulary": [
+        "turn-left",
+        "turn-right",
+        "go-straight-on",
+        "go-past",
+        "cross",
+        "hospital",
+        "park",
+        "cinema",
+        "bank",
+        "shop",
+        "imperatives",
+        "careful",
+        "supermarket",
+        "police-officer"
+      ],
+      "additionalVocabulary": [
+        "excuse-me",
+        "please",
+        "thank-you",
+        "on-the-left",
+        "road",
+        "job"
+      ],
+      "usefulExpressions": [
+        "go-straight-on-cross-the-street",
+        "turn-left-right",
+        "be-careful-when-you-cross-the-road",
+        "how-can-i-get-to-the-hospital-please",
+        "turn-left-go-straight-on-when-you-get-to-the-park-turn-right"
+      ],
+      "counts": {
+        "printed": 14,
+        "additional": 6,
+        "expression": 5
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 4,
+      "lesson": 9,
+      "book": "workbook",
+      "sourcePage": 31,
+      "sourceFile": "assets/grade4-unit1-lesson9/source/workbook-page-31.png",
+      "sourceSha256": "b2c8fa2c9b5a444ad43632538daf83ac46b1371b50c22d1cfa24470908f9a2ef",
+      "printedVocabulary": [
+        "turn-left",
+        "turn-right",
+        "go-straight-on",
+        "go-past",
+        "cross",
+        "museum",
+        "school",
+        "park",
+        "cinema",
+        "bank",
+        "supermarket",
+        "directions"
+      ],
+      "additionalVocabulary": [
+        "could",
+        "of-course",
+        "sorry",
+        "map",
+        "near",
+        "next-to",
+        "opposite",
+        "on-the-left",
+        "on-the-right",
+        "street-crossing",
+        "direction-sign",
+        "crossing-the-street"
+      ],
+      "usefulExpressions": [
+        "excuse-me-how-can-i-get-to-school",
+        "good-morning-where-is-the-park",
+        "go-straight-on-turn-left-it-is-on-the-right-next-to-the-museum",
+        "go-straight-on-turn-right-it-is-on-the-left-opposite-the-cinema"
+      ],
+      "counts": {
+        "printed": 12,
+        "additional": 12,
+        "expression": 4
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 5,
+      "lesson": 9,
+      "book": "workbook",
+      "sourcePage": 32,
+      "sourceFile": "assets/grade4-unit1-lesson9/source/workbook-page-32.png",
+      "sourceSha256": "46962cdb851cd0c95e5129a40910f80bd41573836fc45b0eca0f11448b61df2a",
+      "printedVocabulary": [
+        "street",
+        "main-street",
+        "post-office",
+        "bank",
+        "police-officer",
+        "police-station",
+        "library",
+        "fire-station",
+        "restaurant",
+        "conversation"
+      ],
+      "additionalVocabulary": [
+        "thank-you",
+        "map",
+        "address",
+        "near",
+        "behind",
+        "on-the-right",
+        "building",
+        "street-name",
+        "fire-engine"
+      ],
+      "usefulExpressions": [
+        "good-morning-is-there-a-bank-near-here",
+        "how-can-i-get-there-please",
+        "go-straight-on-cross-top-street-and-turn-right",
+        "yes-it-is-on-al-hamra-street",
+        "to-get-to-the-museum-go-straight-on-turn-left-then-turn-right",
+        "its-on-the-left"
+      ],
+      "counts": {
+        "printed": 10,
+        "additional": 9,
+        "expression": 6
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 6,
+      "lesson": 9,
+      "book": "workbook",
+      "sourcePage": 33,
+      "sourceFile": "assets/grade4-unit1-lesson9/source/workbook-page-33.png",
+      "sourceSha256": "1098a92ad3a8447a0a85b96188b574d5113c7b462f16339057cfac136cd4ad43",
+      "printedVocabulary": [],
+      "additionalVocabulary": [],
+      "usefulExpressions": [
+        "its-on-the-left"
+      ],
+      "counts": {
+        "printed": 0,
+        "additional": 0,
+        "expression": 1
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    }
+  ],
+  "entries": [
+    {
+      "term": "turn left",
+      "meaning": "انعطف يسارًا",
+      "category": "printed",
+      "example": "Turn left at the corner.",
+      "sourceImages": [
+        1,
+        3,
+        4
+      ],
+      "id": "turn-left"
+    },
+    {
+      "term": "turn right",
+      "meaning": "انعطف يمينًا",
+      "category": "printed",
+      "example": "Turn right after the school.",
+      "sourceImages": [
+        1,
+        3,
+        4
+      ],
+      "id": "turn-right"
+    },
+    {
+      "term": "go straight on",
+      "meaning": "امضِ مستقيمًا",
+      "category": "printed",
+      "example": "Go straight on. Turn left.",
+      "sourceImages": [
+        1,
+        3,
+        4
+      ],
+      "id": "go-straight-on"
+    },
+    {
+      "term": "go past",
+      "meaning": "تجاوز / امرر أمام",
+      "category": "printed",
+      "example": "Go past the park.",
+      "sourceImages": [
+        1,
+        3,
+        4
+      ],
+      "id": "go-past"
+    },
+    {
+      "term": "cross",
+      "meaning": "يعبر / اعبر",
+      "category": "printed",
+      "example": "Cross the street.",
+      "sourceImages": [
+        1,
+        3,
+        4
+      ],
+      "id": "cross"
+    },
+    {
+      "term": "street",
+      "meaning": "شارع",
+      "category": "printed",
+      "example": "The museum is in Main Street.",
+      "sourceImages": [
+        1,
+        2,
+        5
+      ],
+      "id": "street"
+    },
+    {
+      "term": "Main Street",
+      "meaning": "الشارع الرئيسي",
+      "category": "printed",
+      "example": "It’s on Main Street.",
+      "sourceImages": [
+        2,
+        5
+      ],
+      "id": "main-street"
+    },
+    {
+      "term": "hospital",
+      "meaning": "مستشفى",
+      "category": "printed",
+      "example": "How can I get to the hospital?",
+      "sourceImages": [
+        1,
+        3
+      ],
+      "id": "hospital"
+    },
+    {
+      "term": "museum",
+      "meaning": "متحف",
+      "category": "printed",
+      "example": "The museum is next to the bank.",
+      "sourceImages": [
+        1,
+        2,
+        4
+      ],
+      "id": "museum"
+    },
+    {
+      "term": "school",
+      "meaning": "مدرسة",
+      "category": "printed",
+      "example": "When you get to our school, turn right.",
+      "sourceImages": [
+        1,
+        2,
+        4
+      ],
+      "id": "school"
+    },
+    {
+      "term": "post office",
+      "meaning": "مكتب البريد",
+      "category": "printed",
+      "example": "My house is next to the post office.",
+      "sourceImages": [
+        2,
+        5
+      ],
+      "id": "post-office"
+    },
+    {
+      "term": "park",
+      "meaning": "حديقة عامة",
+      "category": "printed",
+      "example": "Go past the park.",
+      "sourceImages": [
+        2,
+        3,
+        4
+      ],
+      "id": "park"
+    },
+    {
+      "term": "cinema",
+      "meaning": "سينما",
+      "category": "printed",
+      "example": "It is opposite the cinema.",
+      "sourceImages": [
+        1,
+        3,
+        4
+      ],
+      "id": "cinema"
+    },
+    {
+      "term": "bank",
+      "meaning": "مصرف / بنك",
+      "category": "printed",
+      "example": "Is there a bank near here?",
+      "sourceImages": [
+        3,
+        4,
+        5
+      ],
+      "id": "bank"
+    },
+    {
+      "term": "shop",
+      "meaning": "متجر",
+      "category": "printed",
+      "example": "The shop is near the cinema.",
+      "sourceImages": [
+        1,
+        3
+      ],
+      "id": "shop"
+    },
+    {
+      "term": "hotel",
+      "meaning": "فندق",
+      "category": "printed",
+      "example": "The hotel is in the lower left of the map.",
+      "sourceImages": [
+        1
+      ],
+      "id": "hotel"
+    },
+    {
+      "term": "gallery",
+      "meaning": "معرض فني",
+      "category": "printed",
+      "example": "The gallery is next to the museum.",
+      "sourceImages": [
+        1
+      ],
+      "id": "gallery"
+    },
+    {
+      "term": "zoo",
+      "meaning": "حديقة حيوان",
+      "category": "printed",
+      "example": "The zoo is in the upper left of the map.",
+      "sourceImages": [
+        1
+      ],
+      "id": "zoo"
+    },
+    {
+      "term": "city",
+      "meaning": "مدينة",
+      "category": "printed",
+      "example": "My house is in the east of the city.",
+      "sourceImages": [
+        2
+      ],
+      "id": "city"
+    },
+    {
+      "term": "east",
+      "meaning": "شرق",
+      "category": "printed",
+      "example": "The house is in the east of the city.",
+      "sourceImages": [
+        2
+      ],
+      "id": "east"
+    },
+    {
+      "term": "imperatives",
+      "meaning": "صيغة الأمر",
+      "category": "printed",
+      "example": "The lesson box is titled Imperatives.",
+      "sourceImages": [
+        3
+      ],
+      "id": "imperatives"
+    },
+    {
+      "term": "careful",
+      "meaning": "حذر",
+      "category": "printed",
+      "example": "Be careful when you cross the road.",
+      "sourceImages": [
+        3
+      ],
+      "id": "careful"
+    },
+    {
+      "term": "supermarket",
+      "meaning": "سوبر ماركت",
+      "category": "printed",
+      "example": "Go past the supermarket.",
+      "sourceImages": [
+        3,
+        4
+      ],
+      "id": "supermarket"
+    },
+    {
+      "term": "police officer",
+      "meaning": "شرطي",
+      "category": "printed",
+      "example": "The police officer gives directions.",
+      "sourceImages": [
+        3,
+        5
+      ],
+      "id": "police-officer"
+    },
+    {
+      "term": "police station",
+      "meaning": "مركز الشرطة",
+      "category": "printed",
+      "example": "It is next to the police station.",
+      "sourceImages": [
+        5
+      ],
+      "id": "police-station"
+    },
+    {
+      "term": "library",
+      "meaning": "مكتبة",
+      "category": "printed",
+      "example": "It is behind the library.",
+      "sourceImages": [
+        5
+      ],
+      "id": "library"
+    },
+    {
+      "term": "fire station",
+      "meaning": "مركز الإطفاء",
+      "category": "printed",
+      "example": "The fire station is on the left.",
+      "sourceImages": [
+        5
+      ],
+      "id": "fire-station"
+    },
+    {
+      "term": "restaurant",
+      "meaning": "مطعم",
+      "category": "printed",
+      "example": "Listen and mark the new restaurant.",
+      "sourceImages": [
+        5
+      ],
+      "id": "restaurant"
+    },
+    {
+      "term": "conversation",
+      "meaning": "محادثة",
+      "category": "printed",
+      "example": "Reorder and practise the conversation.",
+      "sourceImages": [
+        5
+      ],
+      "id": "conversation"
+    },
+    {
+      "term": "directions",
+      "meaning": "إرشادات الطريق",
+      "category": "printed",
+      "example": "The lesson title is Giving Directions.",
+      "sourceImages": [
+        1,
+        4
+      ],
+      "id": "directions"
+    },
+    {
+      "term": "Excuse me",
+      "meaning": "عفوًا / لو سمحت",
+      "category": "additional",
+      "example": "Excuse me! How can I get to the hospital?",
+      "sourceImages": [
+        2,
+        3
+      ],
+      "id": "excuse-me"
+    },
+    {
+      "term": "please",
+      "meaning": "من فضلك",
+      "category": "additional",
+      "example": "How can I get there, please?",
+      "sourceImages": [
+        2,
+        3
+      ],
+      "id": "please"
+    },
+    {
+      "term": "Thank you",
+      "meaning": "شكرًا لك",
+      "category": "additional",
+      "example": "Thank you for your help.",
+      "sourceImages": [
+        2,
+        3,
+        5
+      ],
+      "id": "thank-you"
+    },
+    {
+      "term": "could",
+      "meaning": "هل يمكن أن",
+      "category": "additional",
+      "example": "Could you tell me how to get there?",
+      "sourceImages": [
+        2,
+        4
+      ],
+      "id": "could"
+    },
+    {
+      "term": "of course",
+      "meaning": "بالتأكيد",
+      "category": "additional",
+      "example": "Of course. Go straight on.",
+      "sourceImages": [
+        4
+      ],
+      "id": "of-course"
+    },
+    {
+      "term": "sure",
+      "meaning": "بالتأكيد",
+      "category": "additional",
+      "example": "Sure. Go straight on. Turn right.",
+      "sourceImages": [
+        2
+      ],
+      "id": "sure"
+    },
+    {
+      "term": "sorry",
+      "meaning": "آسف",
+      "category": "additional",
+      "example": "Sorry, I don’t know.",
+      "sourceImages": [
+        1,
+        4
+      ],
+      "id": "sorry"
+    },
+    {
+      "term": "lost",
+      "meaning": "تائه",
+      "category": "additional",
+      "example": "Help! I’m lost.",
+      "sourceImages": [
+        2
+      ],
+      "id": "lost"
+    },
+    {
+      "term": "map",
+      "meaning": "خريطة",
+      "category": "additional",
+      "example": "Look at the picture map.",
+      "sourceImages": [
+        1,
+        4,
+        5
+      ],
+      "id": "map"
+    },
+    {
+      "term": "address",
+      "meaning": "عنوان",
+      "category": "additional",
+      "example": "The address is on Al Hamra Street.",
+      "sourceImages": [
+        5
+      ],
+      "id": "address"
+    },
+    {
+      "term": "near",
+      "meaning": "قريب",
+      "category": "additional",
+      "example": "Is there a bank near here?",
+      "sourceImages": [
+        4,
+        5
+      ],
+      "id": "near"
+    },
+    {
+      "term": "next to",
+      "meaning": "بجانب",
+      "category": "additional",
+      "example": "It is next to the museum.",
+      "sourceImages": [
+        2,
+        4
+      ],
+      "id": "next-to"
+    },
+    {
+      "term": "opposite",
+      "meaning": "مقابل",
+      "category": "additional",
+      "example": "It is opposite the cinema.",
+      "sourceImages": [
+        2,
+        4
+      ],
+      "id": "opposite"
+    },
+    {
+      "term": "behind",
+      "meaning": "خلف",
+      "category": "additional",
+      "example": "It is behind the library.",
+      "sourceImages": [
+        5
+      ],
+      "id": "behind"
+    },
+    {
+      "term": "on the left",
+      "meaning": "على اليسار",
+      "category": "additional",
+      "example": "It is the green house on the left.",
+      "sourceImages": [
+        2,
+        3,
+        4
+      ],
+      "id": "on-the-left"
+    },
+    {
+      "term": "on the right",
+      "meaning": "على اليمين",
+      "category": "additional",
+      "example": "It is on the right.",
+      "sourceImages": [
+        1,
+        4,
+        5
+      ],
+      "id": "on-the-right"
+    },
+    {
+      "term": "far",
+      "meaning": "بعيد",
+      "category": "additional",
+      "example": "The zoo is not far from the hotel.",
+      "sourceImages": [
+        1
+      ],
+      "id": "far"
+    },
+    {
+      "term": "corner",
+      "meaning": "زاوية / ناصية",
+      "category": "additional",
+      "example": "Turn right at the corner.",
+      "sourceImages": [
+        1
+      ],
+      "id": "corner"
+    },
+    {
+      "term": "street crossing",
+      "meaning": "معبر المشاة",
+      "category": "additional",
+      "example": "The crossing has stripes.",
+      "sourceImages": [
+        4
+      ],
+      "id": "street-crossing"
+    },
+    {
+      "term": "road",
+      "meaning": "طريق",
+      "category": "additional",
+      "example": "Be careful when you cross the road.",
+      "sourceImages": [
+        3
+      ],
+      "id": "road"
+    },
+    {
+      "term": "sign",
+      "meaning": "لافتة",
+      "category": "additional",
+      "example": "The signs point left and right.",
+      "sourceImages": [
+        4
+      ],
+      "id": "direction-sign"
+    },
+    {
+      "term": "building",
+      "meaning": "مبنى",
+      "category": "additional",
+      "example": "Write the names of the buildings.",
+      "sourceImages": [
+        5
+      ],
+      "id": "building"
+    },
+    {
+      "term": "party",
+      "meaning": "حفلة",
+      "category": "additional",
+      "example": "I am having a party for my birthday.",
+      "sourceImages": [
+        2
+      ],
+      "id": "party"
+    },
+    {
+      "term": "birthday",
+      "meaning": "عيد ميلاد",
+      "category": "additional",
+      "example": "It is my birthday next Tuesday.",
+      "sourceImages": [
+        2
+      ],
+      "id": "birthday"
+    },
+    {
+      "term": "green house",
+      "meaning": "بيت أخضر",
+      "category": "additional",
+      "example": "It is the green house on the left.",
+      "sourceImages": [
+        2
+      ],
+      "id": "green-house"
+    },
+    {
+      "term": "big cake",
+      "meaning": "كعكة كبيرة",
+      "category": "additional",
+      "example": "Dad will buy a big cake.",
+      "sourceImages": [
+        2
+      ],
+      "id": "big-cake"
+    },
+    {
+      "term": "Al Hamra Street",
+      "meaning": "شارع الحمراء",
+      "category": "additional",
+      "example": "Yes, it is on Al Hamra Street.",
+      "sourceImages": [
+        5
+      ],
+      "id": "street-name"
+    },
+    {
+      "term": "cross the street",
+      "meaning": "اعبر الشارع",
+      "category": "additional",
+      "example": "Cross the street and go past the park.",
+      "sourceImages": [
+        4
+      ],
+      "id": "crossing-the-street"
+    },
+    {
+      "term": "fire engine",
+      "meaning": "سيارة إطفاء",
+      "category": "additional",
+      "example": "The fire station keeps the fire engines.",
+      "sourceImages": [
+        5
+      ],
+      "id": "fire-engine"
+    },
+    {
+      "term": "job",
+      "meaning": "وظيفة / عمل",
+      "category": "additional",
+      "example": "A police officer has a hard job.",
+      "sourceImages": [
+        3
+      ],
+      "id": "job"
+    },
+    {
+      "term": "visitor",
+      "meaning": "زائر",
+      "category": "additional",
+      "example": "The visitor asks for directions.",
+      "sourceImages": [
+        1
+      ],
+      "id": "visitor"
+    },
+    {
+      "term": "Excuse me! How can I get to the hospital?",
+      "meaning": "لو سمحت! كيف أصل إلى المستشفى؟",
+      "category": "expression",
+      "example": "The printed model on page 30.",
+      "sourceImages": [
+        1
+      ],
+      "id": "excuse-me-how-can-i-get-to-the-hospital"
+    },
+    {
+      "term": "Go straight on. Turn left. It is on the right.",
+      "meaning": "امضِ مستقيمًا، ثم انعطف يسارًا، وهو على اليمين.",
+      "category": "expression",
+      "example": "The printed reply on page 30.",
+      "sourceImages": [
+        1
+      ],
+      "id": "go-straight-on-turn-left-it-is-on-the-right"
+    },
+    {
+      "term": "How can I get to …?",
+      "meaning": "كيف أصل إلى …؟",
+      "category": "expression",
+      "example": "The printed prompt on page 31, exercise 4.",
+      "sourceImages": [
+        2
+      ],
+      "id": "how-can-i-get-to"
+    },
+    {
+      "term": "Where’s the museum?",
+      "meaning": "أين المتحف؟",
+      "category": "expression",
+      "example": "Ola’s first line, exercise 5.",
+      "sourceImages": [
+        2
+      ],
+      "id": "wheres-the-museum"
+    },
+    {
+      "term": "It’s on Main Street.",
+      "meaning": "إنه في الشارع الرئيسي.",
+      "category": "expression",
+      "example": "Shaza’s reply, exercise 5.",
+      "sourceImages": [
+        2
+      ],
+      "id": "its-on-main-street"
+    },
+    {
+      "term": "Could you tell me how to get there, please?",
+      "meaning": "هل يمكن أن تخبرني كيف أصل إلى هناك، من فضلك؟",
+      "category": "expression",
+      "example": "Ola’s second line, exercise 5.",
+      "sourceImages": [
+        2
+      ],
+      "id": "could-you-tell-me-how-to-get-there-please"
+    },
+    {
+      "term": "Sure. Go straight on. Turn right. It is on the left.",
+      "meaning": "بالتأكيد، امضِ مستقيمًا ثم انعطف يمينًا، وهو على اليسار.",
+      "category": "expression",
+      "example": "Shaza’s reply, exercise 5.",
+      "sourceImages": [
+        2
+      ],
+      "id": "sure-go-straight-on-turn-right-it-is-on-the-left"
+    },
+    {
+      "term": "Next Tuesday I am having a party for my birthday at my house.",
+      "meaning": "الثلاثاء القادم سأقيم حفلة عيد ميلادي في بيتي.",
+      "category": "expression",
+      "example": "The printed letter on page 31.",
+      "sourceImages": [
+        2
+      ],
+      "id": "next-tuesday-i-am-having-a-party"
+    },
+    {
+      "term": "Would you like to come?",
+      "meaning": "هل ترغب في الحضور؟",
+      "category": "expression",
+      "example": "The printed letter on page 31.",
+      "sourceImages": [
+        2
+      ],
+      "id": "would-you-like-to-come"
+    },
+    {
+      "term": "Mum is preparing the food.",
+      "meaning": "أمي تحضّر الطعام.",
+      "category": "expression",
+      "example": "The printed letter on page 31.",
+      "sourceImages": [
+        2
+      ],
+      "id": "mum-is-preparing-the-food"
+    },
+    {
+      "term": "My house is in the east of the city, next to the post office.",
+      "meaning": "بيتي في شرق المدينة، بجانب مكتب البريد.",
+      "category": "expression",
+      "example": "The printed letter on page 31.",
+      "sourceImages": [
+        2
+      ],
+      "id": "my-house-is-in-the-east-of-the-city"
+    },
+    {
+      "term": "When you get to our school, turn right.",
+      "meaning": "عندما تصل إلى مدرستنا، انعطف يمينًا.",
+      "category": "expression",
+      "example": "The printed letter on page 31.",
+      "sourceImages": [
+        2
+      ],
+      "id": "when-you-get-to-our-school-turn-right"
+    },
+    {
+      "term": "Go past the park. It is the green house on the left.",
+      "meaning": "تجاوز الحديقة، فالبيت الأخضر على اليسار.",
+      "category": "expression",
+      "example": "The printed letter on page 31.",
+      "sourceImages": [
+        2
+      ],
+      "id": "go-past-the-park-it-is-the-green-house-on-the-left"
+    },
+    {
+      "term": "Hope you can come.",
+      "meaning": "أتمنى أن تستطيع الحضور.",
+      "category": "expression",
+      "example": "The printed letter on page 31.",
+      "sourceImages": [
+        2
+      ],
+      "id": "hope-you-can-come"
+    },
+    {
+      "term": "Go straight on. Cross the street.",
+      "meaning": "امضِ مستقيمًا، واعبر الشارع.",
+      "category": "expression",
+      "example": "The Let’s learn box on page 32.",
+      "sourceImages": [
+        3
+      ],
+      "id": "go-straight-on-cross-the-street"
+    },
+    {
+      "term": "Turn left / right.",
+      "meaning": "انعطف يسارًا / يمينًا.",
+      "category": "expression",
+      "example": "The Let’s learn box on page 32.",
+      "sourceImages": [
+        3
+      ],
+      "id": "turn-left-right"
+    },
+    {
+      "term": "Be careful when you cross the road.",
+      "meaning": "كن حذرًا عندما تعبر الطريق.",
+      "category": "expression",
+      "example": "Exercise 7 item c on page 32.",
+      "sourceImages": [
+        3
+      ],
+      "id": "be-careful-when-you-cross-the-road"
+    },
+    {
+      "term": "How can I get to the hospital, please?",
+      "meaning": "كيف أصل إلى المستشفى، من فضلك؟",
+      "category": "expression",
+      "example": "The printed dialogue on page 32.",
+      "sourceImages": [
+        3
+      ],
+      "id": "how-can-i-get-to-the-hospital-please"
+    },
+    {
+      "term": "Turn left. Go straight on. When you get to the park, turn right.",
+      "meaning": "انعطف يسارًا، وامضِ مستقيمًا، وعندما تصل إلى الحديقة انعطف يمينًا.",
+      "category": "expression",
+      "example": "The printed dialogue on page 32.",
+      "sourceImages": [
+        3
+      ],
+      "id": "turn-left-go-straight-on-when-you-get-to-the-park-turn-right"
+    },
+    {
+      "term": "Excuse me! How can I get to school?",
+      "meaning": "لو سمحت! كيف أصل إلى المدرسة؟",
+      "category": "expression",
+      "example": "Workbook page 31, exercise 2a.",
+      "sourceImages": [
+        4
+      ],
+      "id": "excuse-me-how-can-i-get-to-school"
+    },
+    {
+      "term": "Good morning. Where is the park?",
+      "meaning": "صباح الخير، أين الحديقة؟",
+      "category": "expression",
+      "example": "Workbook page 31, exercise 2a.",
+      "sourceImages": [
+        4
+      ],
+      "id": "good-morning-where-is-the-park"
+    },
+    {
+      "term": "Go straight on. Turn left. It is on the right, next to the museum.",
+      "meaning": "امضِ مستقيمًا ثم انعطف يسارًا، وهو على اليمين بجانب المتحف.",
+      "category": "expression",
+      "example": "Workbook page 31, exercise 2a.",
+      "sourceImages": [
+        4
+      ],
+      "id": "go-straight-on-turn-left-it-is-on-the-right-next-to-the-museum"
+    },
+    {
+      "term": "Go straight on. Turn right. It is on the left, opposite the cinema.",
+      "meaning": "امضِ مستقيمًا ثم انعطف يمينًا، وهو على اليسار مقابل السينما.",
+      "category": "expression",
+      "example": "Workbook page 31, exercise 2a.",
+      "sourceImages": [
+        4
+      ],
+      "id": "go-straight-on-turn-right-it-is-on-the-left-opposite-the-cinema"
+    },
+    {
+      "term": "Good morning. Is there a bank near here?",
+      "meaning": "صباح الخير، هل يوجد مصرف قريب من هنا؟",
+      "category": "expression",
+      "example": "Workbook page 32, exercise 3.",
+      "sourceImages": [
+        5
+      ],
+      "id": "good-morning-is-there-a-bank-near-here"
+    },
+    {
+      "term": "How can I get there, please?",
+      "meaning": "كيف أصل إلى هناك، من فضلك؟",
+      "category": "expression",
+      "example": "Workbook page 32, exercise 3.",
+      "sourceImages": [
+        5
+      ],
+      "id": "how-can-i-get-there-please"
+    },
+    {
+      "term": "Go straight on. Cross Top Street and turn right.",
+      "meaning": "امضِ مستقيمًا، واعبر شارع توب ثم انعطف يمينًا.",
+      "category": "expression",
+      "example": "Workbook page 32, exercise 3.",
+      "sourceImages": [
+        5
+      ],
+      "id": "go-straight-on-cross-top-street-and-turn-right"
+    },
+    {
+      "term": "Yes, it is on Al Hamra Street.",
+      "meaning": "نعم، إنه في شارع الحمراء.",
+      "category": "expression",
+      "example": "Workbook page 32, exercise 3.",
+      "sourceImages": [
+        5
+      ],
+      "id": "yes-it-is-on-al-hamra-street"
+    },
+    {
+      "term": "To get to the museum, go straight on. Turn left Then turn right.",
+      "meaning": "للوصول إلى المتحف امضِ مستقيمًا، ثم انعطف يسارًا ثم يمينًا.",
+      "category": "expression",
+      "example": "Workbook page 32, exercise 4b, printed exactly, with its missing full stop.",
+      "sourceImages": [
+        5
+      ],
+      "id": "to-get-to-the-museum-go-straight-on-turn-left-then-turn-right"
+    },
+    {
+      "term": "It’s on the left.",
+      "meaning": "إنه على اليسار.",
+      "category": "expression",
+      "example": "Workbook pages 32–33.",
+      "sourceImages": [
+        5,
+        6
+      ],
+      "id": "its-on-the-left"
+    }
+  ]
+}

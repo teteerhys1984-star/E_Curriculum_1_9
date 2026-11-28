@@ -1,0 +1,1643 @@
+{
+  "lesson": 10,
+  "title": "My Computer",
+  "review": {
+    "status": "complete",
+    "method": "Page-by-page audit of each allocated byte-preserved scan. Terms are grouped as printed lesson vocabulary, additional contextual vocabulary and useful expressions. Every entry has an Arabic learner-support gloss and an exact source-image reference. Temporary enlarged verification crops were used outside the repository to resolve small print; originals were not edited.",
+    "translationNote": "Arabic meanings are editorial learner-support glosses, not translations printed in the textbook.",
+    "scopeNote": "Character names, isolated numerals, blank dotted lines and picture-only labels without legible English are excluded. Listening-only content is displayed but not transcribed beyond printed prompts, and no audio answers are invented.",
+    "sourceDefects": [
+      "Workbook page 35: the passage opens “I am Tom.” but exercise 4 item 1 reads “Mike is (surfing – reading) the Net.”; the name Mike does not appear in the passage. Both are preserved exactly.",
+      "Workbook page 36: the three pictures of exercise 5 do not match the three printed sentences (a bearded man among flowers, a boy running with a dog, a girl helping an old man).",
+      "Workbook page 37: exercise 2 item 4 offers two ungrammatical options (“He usually play football.” / “He usually go swimming.”), so the item is not keyed.",
+      "Workbook page 37: the Revision 2 crossword prints a grid and six pictures but no letters or word list, so no complete solution can be verified.",
+      "Pupil's Book page 35: exercise 9 supplies three verbs but no object or time phrase, so every line admits many correct completions.",
+      "Workbook page 36: exercise 8 item 3 is a blank line with no stem, so no model can be verified for it."
+    ]
+  },
+  "totals": {
+    "printed": 39,
+    "additional": 49,
+    "expression": 33,
+    "allEntries": 121
+  },
+  "occurrences": 151,
+  "imageAudit": [
+    {
+      "imageNumber": 7,
+      "lesson": 10,
+      "book": "pupil-book",
+      "sourcePage": 33,
+      "sourceFile": "assets/grade4-unit1-lesson10/source/pupil-book-page-33.png",
+      "sourceSha256": "facf68662af80dfed507b236818e81a51ed2d2b1f8da51e36bc7ae940a6e4fd1",
+      "printedVocabulary": [
+        "screen",
+        "printer",
+        "case",
+        "mouse",
+        "keyboard",
+        "email"
+      ],
+      "additionalVocabulary": [
+        "sending",
+        "click",
+        "screen-picture"
+      ],
+      "usefulExpressions": [
+        "what-are-they-doing",
+        "maha-is-sending-an-email"
+      ],
+      "counts": {
+        "printed": 6,
+        "additional": 3,
+        "expression": 2
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 8,
+      "lesson": 10,
+      "book": "pupil-book",
+      "sourcePage": 34,
+      "sourceFile": "assets/grade4-unit1-lesson10/source/pupil-book-page-34.png",
+      "sourceSha256": "10e0816c4264a1916a2fd41da8c809dbbe6a7b1c30c4b5ac56a4a24d6c0886d5",
+      "printedVocabulary": [
+        "screen",
+        "computer",
+        "the-net",
+        "play-games",
+        "watch-a-film",
+        "kitchen",
+        "doll",
+        "film"
+      ],
+      "additionalVocabulary": [
+        "laptop",
+        "staying-at-home",
+        "hot",
+        "can-not",
+        "kitchen-work",
+        "little-brother",
+        "little-sister",
+        "family"
+      ],
+      "usefulExpressions": [
+        "what-are-you-doing-now",
+        "this-weekend-we-are-staying-at-home",
+        "my-father-is-surfing-the-net",
+        "my-little-brother-is-watching-a-film-on-the-computer",
+        "my-little-sister-is-playing-with-her-doll",
+        "i-like-staying-at-home-with-my-family",
+        "what-are-you-doing-studying-learning-talking-listening"
+      ],
+      "counts": {
+        "printed": 8,
+        "additional": 8,
+        "expression": 7
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 9,
+      "lesson": 10,
+      "book": "pupil-book",
+      "sourcePage": 35,
+      "sourceFile": "assets/grade4-unit1-lesson10/source/pupil-book-page-35.png",
+      "sourceSha256": "439a1ae38462da3b002e8edd2cc0b16f157f1400b7d2e161110a4d3d5944f6cc",
+      "printedVocabulary": [
+        "computer",
+        "email",
+        "the-net",
+        "surf",
+        "play-games",
+        "library"
+      ],
+      "additionalVocabulary": [
+        "doing",
+        "going",
+        "reading",
+        "homework-online",
+        "today",
+        "learning",
+        "talking",
+        "silent-letters",
+        "wednesday",
+        "sandwich",
+        "listen",
+        "butcher"
+      ],
+      "usefulExpressions": [
+        "what-are-you-doing",
+        "im-reading-a-book",
+        "where-is-she-going",
+        "shes-going-to-the-library",
+        "are-you-surfing-the-net",
+        "is-he-sending-an-email",
+        "yes-i-am-no-im-not"
+      ],
+      "counts": {
+        "printed": 6,
+        "additional": 12,
+        "expression": 7
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 10,
+      "lesson": 10,
+      "book": "pupil-book",
+      "sourcePage": 36,
+      "sourceFile": "assets/grade4-unit1-lesson10/source/pupil-book-page-36.png",
+      "sourceSha256": "f5b42aa56777cd8f50f5c4c12a7532e04b6981b58e01eb755455ca74ed4dc759",
+      "printedVocabulary": [
+        "bank"
+      ],
+      "additionalVocabulary": [],
+      "usefulExpressions": [],
+      "counts": {
+        "printed": 1,
+        "additional": 0,
+        "expression": 0
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 11,
+      "lesson": 10,
+      "book": "pupil-book",
+      "sourcePage": 37,
+      "sourceFile": "assets/grade4-unit1-lesson10/source/pupil-book-page-37.png",
+      "sourceSha256": "76012becc7c71566b1f7041e4b3d57bf5ac984cf4a4fedbf2b2d6adaf42c4a4f",
+      "printedVocabulary": [],
+      "additionalVocabulary": [],
+      "usefulExpressions": [],
+      "counts": {
+        "printed": 0,
+        "additional": 0,
+        "expression": 0
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 12,
+      "lesson": 10,
+      "book": "pupil-book",
+      "sourcePage": 38,
+      "sourceFile": "assets/grade4-unit1-lesson10/source/pupil-book-page-38.png",
+      "sourceSha256": "46da783f750395ecad3aa325301cd46de3d68fba71d25392c3cf52836c622a2b",
+      "printedVocabulary": [],
+      "additionalVocabulary": [],
+      "usefulExpressions": [],
+      "counts": {
+        "printed": 0,
+        "additional": 0,
+        "expression": 0
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 13,
+      "lesson": 10,
+      "book": "workbook",
+      "sourcePage": 34,
+      "sourceFile": "assets/grade4-unit1-lesson10/source/workbook-page-34.png",
+      "sourceSha256": "5b2c199e067681e345c3895dab6d682e9eaa0a605e2b8a159cd517c11042f6b8",
+      "printedVocabulary": [
+        "screen",
+        "printer",
+        "mouse",
+        "keyboard",
+        "football"
+      ],
+      "additionalVocabulary": [
+        "typing",
+        "monitor",
+        "computers",
+        "listening",
+        "shower"
+      ],
+      "usefulExpressions": [
+        "is-he-listening-to-music",
+        "no-he-isnt-hes-taking-a-shower",
+        "is-she-reading-a-book",
+        "are-they-playing-football"
+      ],
+      "counts": {
+        "printed": 5,
+        "additional": 5,
+        "expression": 4
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 14,
+      "lesson": 10,
+      "book": "workbook",
+      "sourcePage": 35,
+      "sourceFile": "assets/grade4-unit1-lesson10/source/workbook-page-35.png",
+      "sourceSha256": "12ec57e0f31b1a9600261ac0389e9cc97b627969d95265390b59cfee3524be8b",
+      "printedVocabulary": [
+        "computer",
+        "the-net",
+        "surf",
+        "play-games",
+        "project",
+        "homework",
+        "bedroom",
+        "science",
+        "tigers",
+        "wild-animals",
+        "chat-online",
+        "information",
+        "weekend",
+        "kitchen",
+        "living-room"
+      ],
+      "additionalVocabulary": [
+        "kitchen-work",
+        "choose"
+      ],
+      "usefulExpressions": [
+        "ive-got-a-new-computer",
+        "im-doing-a-project-now",
+        "my-father-is-helping-me",
+        "i-can-surf-the-net-chat-online-search-for-information",
+        "i-always-play-games-with-my-friends"
+      ],
+      "counts": {
+        "printed": 15,
+        "additional": 2,
+        "expression": 5
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 15,
+      "lesson": 10,
+      "book": "workbook",
+      "sourcePage": 36,
+      "sourceFile": "assets/grade4-unit1-lesson10/source/workbook-page-36.png",
+      "sourceSha256": "98dd9e182a65a11243a82a69eaae431bad39b77ca82e60f194ce3a9243dce469",
+      "printedVocabulary": [
+        "homework",
+        "lunch",
+        "flowers",
+        "dog",
+        "old-man"
+      ],
+      "additionalVocabulary": [
+        "doing",
+        "reading",
+        "sitting",
+        "standing",
+        "drinking",
+        "washing",
+        "picking",
+        "helping",
+        "taking-a-walk",
+        "having",
+        "tennis",
+        "choose",
+        "match"
+      ],
+      "usefulExpressions": [
+        "she-is-picking-flowers",
+        "he-is-taking-his-dog-for-a-walk",
+        "she-is-helping-an-old-man"
+      ],
+      "counts": {
+        "printed": 5,
+        "additional": 13,
+        "expression": 3
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 16,
+      "lesson": 10,
+      "book": "workbook",
+      "sourcePage": 37,
+      "sourceFile": "assets/grade4-unit1-lesson10/source/workbook-page-37.png",
+      "sourceSha256": "24b93f6a1a967fc228a690d16c8b1f2caf7597445372ad596a7f615dac62f158",
+      "printedVocabulary": [
+        "printer",
+        "Basketball",
+        "swimming",
+        "village",
+        "city",
+        "library",
+        "hospital",
+        "bank",
+        "museum"
+      ],
+      "additionalVocabulary": [
+        "check",
+        "next-to",
+        "river",
+        "arrow",
+        "crossword"
+      ],
+      "usefulExpressions": [
+        "we-go-to-the-bank-to-cash-a-check"
+      ],
+      "counts": {
+        "printed": 9,
+        "additional": 5,
+        "expression": 1
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    },
+    {
+      "imageNumber": 17,
+      "lesson": 10,
+      "book": "workbook",
+      "sourcePage": 38,
+      "sourceFile": "assets/grade4-unit1-lesson10/source/workbook-page-38.png",
+      "sourceSha256": "9ecbb4fc43dbfc9921713beb47abe5fdcb8382b3f5eba3a56173a3269cdb3f59",
+      "printedVocabulary": [
+        "computer",
+        "hobby",
+        "weekend",
+        "football",
+        "village",
+        "park"
+      ],
+      "additionalVocabulary": [
+        "reading",
+        "today",
+        "washing",
+        "uncle",
+        "farm",
+        "warm",
+        "cloudy",
+        "between",
+        "match"
+      ],
+      "usefulExpressions": [
+        "what-is-your-favourite-hobby",
+        "how-often-do-you-do-this-hobby",
+        "where-do-you-usually-go-at-the-weekend",
+        "why-do-you-go-there"
+      ],
+      "counts": {
+        "printed": 6,
+        "additional": 9,
+        "expression": 4
+      },
+      "arabicTranslationConfirmed": true,
+      "excludedContent": "Printed prompts, labels and passages are transcribed. Listening tasks are shown as printed only, with no invented tick, number, match or sound. Character names, isolated numerals and picture-only labels without legible English are excluded. Arabic glosses are editorial learner support, not textbook translations."
+    }
+  ],
+  "entries": [
+    {
+      "term": "screen",
+      "meaning": "شاشة",
+      "category": "printed",
+      "example": "This screen is very big.",
+      "sourceImages": [
+        7,
+        8,
+        13
+      ],
+      "id": "screen"
+    },
+    {
+      "term": "printer",
+      "meaning": "طابعة",
+      "category": "printed",
+      "example": "The printer is next to the screen.",
+      "sourceImages": [
+        7,
+        13,
+        16
+      ],
+      "id": "printer"
+    },
+    {
+      "term": "case",
+      "meaning": "صندوق الحاسوب",
+      "category": "printed",
+      "example": "The case stands beside the screen.",
+      "sourceImages": [
+        7
+      ],
+      "id": "case"
+    },
+    {
+      "term": "mouse",
+      "meaning": "فأرة الحاسوب",
+      "category": "printed",
+      "example": "Move the mouse and click.",
+      "sourceImages": [
+        7,
+        13
+      ],
+      "id": "mouse"
+    },
+    {
+      "term": "keyboard",
+      "meaning": "لوحة المفاتيح",
+      "category": "printed",
+      "example": "She is typing on the keyboard.",
+      "sourceImages": [
+        7,
+        13
+      ],
+      "id": "keyboard"
+    },
+    {
+      "term": "computer",
+      "meaning": "حاسوب",
+      "category": "printed",
+      "example": "I have got a new computer.",
+      "sourceImages": [
+        8,
+        9,
+        14,
+        17
+      ],
+      "id": "computer"
+    },
+    {
+      "term": "email",
+      "meaning": "بريد إلكتروني",
+      "category": "printed",
+      "example": "Maha is sending an email.",
+      "sourceImages": [
+        7,
+        9
+      ],
+      "id": "email"
+    },
+    {
+      "term": "the Net",
+      "meaning": "الإنترنت",
+      "category": "printed",
+      "example": "My father is surfing the Net.",
+      "sourceImages": [
+        8,
+        9,
+        14
+      ],
+      "id": "the-net"
+    },
+    {
+      "term": "surf",
+      "meaning": "يتصفح الإنترنت",
+      "category": "printed",
+      "example": "He likes to surf the Net.",
+      "sourceImages": [
+        9,
+        14
+      ],
+      "id": "surf"
+    },
+    {
+      "term": "play games",
+      "meaning": "يلعب الألعاب",
+      "category": "printed",
+      "example": "I play games in my free time.",
+      "sourceImages": [
+        8,
+        9,
+        14
+      ],
+      "id": "play-games"
+    },
+    {
+      "term": "watch a film",
+      "meaning": "يشاهد فيلمًا",
+      "category": "printed",
+      "example": "My brother is watching a film.",
+      "sourceImages": [
+        8
+      ],
+      "id": "watch-a-film"
+    },
+    {
+      "term": "project",
+      "meaning": "مشروع",
+      "category": "printed",
+      "example": "I am doing a project now.",
+      "sourceImages": [
+        14
+      ],
+      "id": "project"
+    },
+    {
+      "term": "homework",
+      "meaning": "الواجب المنزلي",
+      "category": "printed",
+      "example": "I do my homework on the computer.",
+      "sourceImages": [
+        14,
+        15
+      ],
+      "id": "homework"
+    },
+    {
+      "term": "bedroom",
+      "meaning": "غرفة النوم",
+      "category": "printed",
+      "example": "The computer is in my bedroom.",
+      "sourceImages": [
+        14
+      ],
+      "id": "bedroom"
+    },
+    {
+      "term": "science",
+      "meaning": "العلوم",
+      "category": "printed",
+      "example": "The project is for my science lesson.",
+      "sourceImages": [
+        14
+      ],
+      "id": "science"
+    },
+    {
+      "term": "tigers",
+      "meaning": "نمور",
+      "category": "printed",
+      "example": "I am writing about tigers.",
+      "sourceImages": [
+        14
+      ],
+      "id": "tigers"
+    },
+    {
+      "term": "wild animals",
+      "meaning": "حيوانات برية",
+      "category": "printed",
+      "example": "The project is about wild animals.",
+      "sourceImages": [
+        14
+      ],
+      "id": "wild-animals"
+    },
+    {
+      "term": "chat online",
+      "meaning": "الدردشة عبر الإنترنت",
+      "category": "printed",
+      "example": "I can chat online with my friends.",
+      "sourceImages": [
+        14
+      ],
+      "id": "chat-online"
+    },
+    {
+      "term": "information",
+      "meaning": "معلومات",
+      "category": "printed",
+      "example": "I search for information on the Net.",
+      "sourceImages": [
+        14
+      ],
+      "id": "information"
+    },
+    {
+      "term": "hobby",
+      "meaning": "هواية",
+      "category": "printed",
+      "example": "What is your favourite hobby?",
+      "sourceImages": [
+        17
+      ],
+      "id": "hobby"
+    },
+    {
+      "term": "weekend",
+      "meaning": "نهاية الأسبوع",
+      "category": "printed",
+      "example": "At the weekend I play with my friends.",
+      "sourceImages": [
+        14,
+        17
+      ],
+      "id": "weekend"
+    },
+    {
+      "term": "kitchen",
+      "meaning": "مطبخ",
+      "category": "printed",
+      "example": "My mother is cooking in the kitchen.",
+      "sourceImages": [
+        8,
+        14
+      ],
+      "id": "kitchen"
+    },
+    {
+      "term": "living room",
+      "meaning": "غرفة الجلوس",
+      "category": "printed",
+      "example": "The computer is not in the living room.",
+      "sourceImages": [
+        14
+      ],
+      "id": "living-room"
+    },
+    {
+      "term": "doll",
+      "meaning": "دمية",
+      "category": "printed",
+      "example": "My sister is playing with her doll.",
+      "sourceImages": [
+        8
+      ],
+      "id": "doll"
+    },
+    {
+      "term": "film",
+      "meaning": "فيلم",
+      "category": "printed",
+      "example": "We are watching a film.",
+      "sourceImages": [
+        8
+      ],
+      "id": "film"
+    },
+    {
+      "term": "lunch",
+      "meaning": "غداء",
+      "category": "printed",
+      "example": "Sami is having lunch.",
+      "sourceImages": [
+        15
+      ],
+      "id": "lunch"
+    },
+    {
+      "term": "flowers",
+      "meaning": "زهور",
+      "category": "printed",
+      "example": "She is picking flowers.",
+      "sourceImages": [
+        15
+      ],
+      "id": "flowers"
+    },
+    {
+      "term": "dog",
+      "meaning": "كلب",
+      "category": "printed",
+      "example": "He is taking his dog for a walk.",
+      "sourceImages": [
+        15
+      ],
+      "id": "dog"
+    },
+    {
+      "term": "old man",
+      "meaning": "رجل مسن",
+      "category": "printed",
+      "example": "She is helping an old man.",
+      "sourceImages": [
+        15
+      ],
+      "id": "old-man"
+    },
+    {
+      "term": "football",
+      "meaning": "كرة القدم",
+      "category": "printed",
+      "example": "Are they playing football?",
+      "sourceImages": [
+        13,
+        17
+      ],
+      "id": "football"
+    },
+    {
+      "term": "basketball",
+      "meaning": "كرة السلة",
+      "category": "printed",
+      "example": "He loves playing basketball.",
+      "sourceImages": [
+        16
+      ],
+      "id": "Basketball"
+    },
+    {
+      "term": "swimming",
+      "meaning": "سباحة",
+      "category": "printed",
+      "example": "He usually goes swimming.",
+      "sourceImages": [
+        16
+      ],
+      "id": "swimming"
+    },
+    {
+      "term": "village",
+      "meaning": "قرية",
+      "category": "printed",
+      "example": "Tina lives in a small village.",
+      "sourceImages": [
+        16,
+        17
+      ],
+      "id": "village"
+    },
+    {
+      "term": "city",
+      "meaning": "مدينة",
+      "category": "printed",
+      "example": "She lives in the city.",
+      "sourceImages": [
+        16
+      ],
+      "id": "city"
+    },
+    {
+      "term": "library",
+      "meaning": "مكتبة",
+      "category": "printed",
+      "example": "She is going to the library.",
+      "sourceImages": [
+        9,
+        16
+      ],
+      "id": "library"
+    },
+    {
+      "term": "hospital",
+      "meaning": "مستشفى",
+      "category": "printed",
+      "example": "The hospital is a big building.",
+      "sourceImages": [
+        16
+      ],
+      "id": "hospital"
+    },
+    {
+      "term": "bank",
+      "meaning": "مصرف / بنك",
+      "category": "printed",
+      "example": "We go to the bank to cash a check.",
+      "sourceImages": [
+        16,
+        10
+      ],
+      "id": "bank"
+    },
+    {
+      "term": "museum",
+      "meaning": "متحف",
+      "category": "printed",
+      "example": "We go to the museum to see old things.",
+      "sourceImages": [
+        16
+      ],
+      "id": "museum"
+    },
+    {
+      "term": "park",
+      "meaning": "حديقة عامة",
+      "category": "printed",
+      "example": "The school is between the park and the museum.",
+      "sourceImages": [
+        17
+      ],
+      "id": "park"
+    },
+    {
+      "term": "sending",
+      "meaning": "يرسل",
+      "category": "additional",
+      "example": "Maha is sending an email.",
+      "sourceImages": [
+        7
+      ],
+      "id": "sending"
+    },
+    {
+      "term": "typing",
+      "meaning": "يكتب على لوحة المفاتيح",
+      "category": "additional",
+      "example": "He is typing on the keyboard.",
+      "sourceImages": [
+        13
+      ],
+      "id": "typing"
+    },
+    {
+      "term": "click",
+      "meaning": "ينقر",
+      "category": "additional",
+      "example": "Click the mouse here.",
+      "sourceImages": [
+        7
+      ],
+      "id": "click"
+    },
+    {
+      "term": "picture",
+      "meaning": "صورة",
+      "category": "additional",
+      "example": "There is a picture on the screen.",
+      "sourceImages": [
+        7
+      ],
+      "id": "screen-picture"
+    },
+    {
+      "term": "monitor",
+      "meaning": "شاشة العرض",
+      "category": "additional",
+      "example": "The monitor shows a picture.",
+      "sourceImages": [
+        13
+      ],
+      "id": "monitor"
+    },
+    {
+      "term": "laptop",
+      "meaning": "حاسوب محمول",
+      "category": "additional",
+      "example": "Rami and Hala use a laptop.",
+      "sourceImages": [
+        8
+      ],
+      "id": "laptop"
+    },
+    {
+      "term": "stay at home",
+      "meaning": "يبقى في البيت",
+      "category": "additional",
+      "example": "This weekend we are staying at home.",
+      "sourceImages": [
+        8
+      ],
+      "id": "staying-at-home"
+    },
+    {
+      "term": "hot",
+      "meaning": "حار",
+      "category": "additional",
+      "example": "It’s very hot today.",
+      "sourceImages": [
+        8
+      ],
+      "id": "hot"
+    },
+    {
+      "term": "can’t",
+      "meaning": "لا يستطيع",
+      "category": "additional",
+      "example": "We can’t go out.",
+      "sourceImages": [
+        8
+      ],
+      "id": "can-not"
+    },
+    {
+      "term": "cooking",
+      "meaning": "الطهو",
+      "category": "additional",
+      "example": "My mother is cooking.",
+      "sourceImages": [
+        8,
+        14
+      ],
+      "id": "kitchen-work"
+    },
+    {
+      "term": "little brother",
+      "meaning": "الأخ الصغير",
+      "category": "additional",
+      "example": "My little brother is watching a film.",
+      "sourceImages": [
+        8
+      ],
+      "id": "little-brother"
+    },
+    {
+      "term": "little sister",
+      "meaning": "الأخت الصغيرة",
+      "category": "additional",
+      "example": "My little sister is playing.",
+      "sourceImages": [
+        8
+      ],
+      "id": "little-sister"
+    },
+    {
+      "term": "family",
+      "meaning": "عائلة",
+      "category": "additional",
+      "example": "I like staying at home with my family.",
+      "sourceImages": [
+        8
+      ],
+      "id": "family"
+    },
+    {
+      "term": "doing",
+      "meaning": "يفعل / يقوم بـ",
+      "category": "additional",
+      "example": "What are you doing?",
+      "sourceImages": [
+        9,
+        15
+      ],
+      "id": "doing"
+    },
+    {
+      "term": "going",
+      "meaning": "يذهب",
+      "category": "additional",
+      "example": "Where is she going?",
+      "sourceImages": [
+        9
+      ],
+      "id": "going"
+    },
+    {
+      "term": "reading",
+      "meaning": "القراءة",
+      "category": "additional",
+      "example": "I’m reading a book.",
+      "sourceImages": [
+        9,
+        15,
+        17
+      ],
+      "id": "reading"
+    },
+    {
+      "term": "online",
+      "meaning": "عبر الإنترنت",
+      "category": "additional",
+      "example": "We are doing homework online.",
+      "sourceImages": [
+        9
+      ],
+      "id": "homework-online"
+    },
+    {
+      "term": "today",
+      "meaning": "اليوم",
+      "category": "additional",
+      "example": "I am not playing games today.",
+      "sourceImages": [
+        9,
+        17
+      ],
+      "id": "today"
+    },
+    {
+      "term": "sitting",
+      "meaning": "يجلس",
+      "category": "additional",
+      "example": "She is sitting in an armchair.",
+      "sourceImages": [
+        15
+      ],
+      "id": "sitting"
+    },
+    {
+      "term": "standing",
+      "meaning": "يقف",
+      "category": "additional",
+      "example": "He is standing near the door.",
+      "sourceImages": [
+        15
+      ],
+      "id": "standing"
+    },
+    {
+      "term": "drinking",
+      "meaning": "يشرب",
+      "category": "additional",
+      "example": "The boy is drinking water.",
+      "sourceImages": [
+        15
+      ],
+      "id": "drinking"
+    },
+    {
+      "term": "washing",
+      "meaning": "يغسل",
+      "category": "additional",
+      "example": "He is washing the car.",
+      "sourceImages": [
+        15,
+        17
+      ],
+      "id": "washing"
+    },
+    {
+      "term": "picking",
+      "meaning": "يقطف",
+      "category": "additional",
+      "example": "She is picking flowers.",
+      "sourceImages": [
+        15
+      ],
+      "id": "picking"
+    },
+    {
+      "term": "helping",
+      "meaning": "يساعد",
+      "category": "additional",
+      "example": "She is helping an old man.",
+      "sourceImages": [
+        15
+      ],
+      "id": "helping"
+    },
+    {
+      "term": "taking a walk",
+      "meaning": "يتنزه",
+      "category": "additional",
+      "example": "He is taking his dog for a walk.",
+      "sourceImages": [
+        15
+      ],
+      "id": "taking-a-walk"
+    },
+    {
+      "term": "having",
+      "meaning": "يتناول",
+      "category": "additional",
+      "example": "Sami is having lunch.",
+      "sourceImages": [
+        15
+      ],
+      "id": "having"
+    },
+    {
+      "term": "tennis",
+      "meaning": "تنس",
+      "category": "additional",
+      "example": "We are playing tennis.",
+      "sourceImages": [
+        15
+      ],
+      "id": "tennis"
+    },
+    {
+      "term": "computers",
+      "meaning": "حواسيب",
+      "category": "additional",
+      "example": "Computers are useful.",
+      "sourceImages": [
+        13
+      ],
+      "id": "computers"
+    },
+    {
+      "term": "learning",
+      "meaning": "يتعلم",
+      "category": "additional",
+      "example": "They are learning at school.",
+      "sourceImages": [
+        9
+      ],
+      "id": "learning"
+    },
+    {
+      "term": "talking",
+      "meaning": "يتحدث",
+      "category": "additional",
+      "example": "The pupils are talking.",
+      "sourceImages": [
+        9
+      ],
+      "id": "talking"
+    },
+    {
+      "term": "listening",
+      "meaning": "يستمع",
+      "category": "additional",
+      "example": "He is listening to music.",
+      "sourceImages": [
+        13
+      ],
+      "id": "listening"
+    },
+    {
+      "term": "shower",
+      "meaning": "دش / حمّام",
+      "category": "additional",
+      "example": "He’s taking a shower.",
+      "sourceImages": [
+        13
+      ],
+      "id": "shower"
+    },
+    {
+      "term": "check",
+      "meaning": "شيك مصرفي",
+      "category": "additional",
+      "example": "We go to the bank to cash a check.",
+      "sourceImages": [
+        16
+      ],
+      "id": "check"
+    },
+    {
+      "term": "uncle",
+      "meaning": "عم / خال",
+      "category": "additional",
+      "example": "My uncle works on a farm.",
+      "sourceImages": [
+        17
+      ],
+      "id": "uncle"
+    },
+    {
+      "term": "farm",
+      "meaning": "مزرعة",
+      "category": "additional",
+      "example": "He works on a farm.",
+      "sourceImages": [
+        17
+      ],
+      "id": "farm"
+    },
+    {
+      "term": "warm",
+      "meaning": "دافئ",
+      "category": "additional",
+      "example": "It’s warm and cloudy.",
+      "sourceImages": [
+        17
+      ],
+      "id": "warm"
+    },
+    {
+      "term": "cloudy",
+      "meaning": "غائم",
+      "category": "additional",
+      "example": "It’s warm and cloudy today.",
+      "sourceImages": [
+        17
+      ],
+      "id": "cloudy"
+    },
+    {
+      "term": "between",
+      "meaning": "بين",
+      "category": "additional",
+      "example": "The school is between the park and the museum.",
+      "sourceImages": [
+        17
+      ],
+      "id": "between"
+    },
+    {
+      "term": "next to",
+      "meaning": "بجانب",
+      "category": "additional",
+      "example": "The library is next to the school.",
+      "sourceImages": [
+        16
+      ],
+      "id": "next-to"
+    },
+    {
+      "term": "river",
+      "meaning": "نهر",
+      "category": "additional",
+      "example": "The picture shows a river.",
+      "sourceImages": [
+        16
+      ],
+      "id": "river"
+    },
+    {
+      "term": "arrow",
+      "meaning": "سهم",
+      "category": "additional",
+      "example": "The arrow points up.",
+      "sourceImages": [
+        16
+      ],
+      "id": "arrow"
+    },
+    {
+      "term": "crossword",
+      "meaning": "الكلمات المتقاطعة",
+      "category": "additional",
+      "example": "Complete the crossword.",
+      "sourceImages": [
+        16
+      ],
+      "id": "crossword"
+    },
+    {
+      "term": "choose",
+      "meaning": "يختار",
+      "category": "additional",
+      "example": "Read and choose the correct answer.",
+      "sourceImages": [
+        14,
+        15
+      ],
+      "id": "choose"
+    },
+    {
+      "term": "match",
+      "meaning": "يصل / يطابق",
+      "category": "additional",
+      "example": "Read and match.",
+      "sourceImages": [
+        15,
+        17
+      ],
+      "id": "match"
+    },
+    {
+      "term": "silent letters",
+      "meaning": "حروف صامتة",
+      "category": "additional",
+      "example": "The pronunciation box shows silent letters d and t.",
+      "sourceImages": [
+        9
+      ],
+      "id": "silent-letters"
+    },
+    {
+      "term": "Wednesday",
+      "meaning": "يوم الأربعاء",
+      "category": "additional",
+      "example": "Wednesday has a silent d.",
+      "sourceImages": [
+        9
+      ],
+      "id": "wednesday"
+    },
+    {
+      "term": "sandwich",
+      "meaning": "شطيرة",
+      "category": "additional",
+      "example": "Sandwich has a silent d.",
+      "sourceImages": [
+        9
+      ],
+      "id": "sandwich"
+    },
+    {
+      "term": "listen",
+      "meaning": "يستمع",
+      "category": "additional",
+      "example": "Listen has a silent t.",
+      "sourceImages": [
+        9
+      ],
+      "id": "listen"
+    },
+    {
+      "term": "butcher",
+      "meaning": "جزّار",
+      "category": "additional",
+      "example": "Butcher has a silent t.",
+      "sourceImages": [
+        9
+      ],
+      "id": "butcher"
+    },
+    {
+      "term": "What are they doing?",
+      "meaning": "ماذا يفعلون؟",
+      "category": "expression",
+      "example": "The printed question on page 33.",
+      "sourceImages": [
+        7
+      ],
+      "id": "what-are-they-doing"
+    },
+    {
+      "term": "Maha is sending an email.",
+      "meaning": "مها ترسل بريدًا إلكترونيًا.",
+      "category": "expression",
+      "example": "The printed model on page 33.",
+      "sourceImages": [
+        7
+      ],
+      "id": "maha-is-sending-an-email"
+    },
+    {
+      "term": "What are you doing?",
+      "meaning": "ماذا تفعل؟",
+      "category": "expression",
+      "example": "The printed grammar box on page 35.",
+      "sourceImages": [
+        9
+      ],
+      "id": "what-are-you-doing"
+    },
+    {
+      "term": "I’m reading a book.",
+      "meaning": "أنا أقرأ كتابًا.",
+      "category": "expression",
+      "example": "The printed grammar box on page 35.",
+      "sourceImages": [
+        9
+      ],
+      "id": "im-reading-a-book"
+    },
+    {
+      "term": "Where is she going?",
+      "meaning": "إلى أين تذهب؟",
+      "category": "expression",
+      "example": "The printed grammar box on page 35.",
+      "sourceImages": [
+        9
+      ],
+      "id": "where-is-she-going"
+    },
+    {
+      "term": "She’s going to the library.",
+      "meaning": "هي ذاهبة إلى المكتبة.",
+      "category": "expression",
+      "example": "The printed grammar box on page 35.",
+      "sourceImages": [
+        9
+      ],
+      "id": "shes-going-to-the-library"
+    },
+    {
+      "term": "Are you surfing the Net?",
+      "meaning": "هل تتصفح الإنترنت؟",
+      "category": "expression",
+      "example": "The printed grammar box on page 35.",
+      "sourceImages": [
+        9
+      ],
+      "id": "are-you-surfing-the-net"
+    },
+    {
+      "term": "Is he sending an email?",
+      "meaning": "هل يرسل بريدًا إلكترونيًا؟",
+      "category": "expression",
+      "example": "The printed grammar box on page 35.",
+      "sourceImages": [
+        9
+      ],
+      "id": "is-he-sending-an-email"
+    },
+    {
+      "term": "Yes, I am / No, I’m not.",
+      "meaning": "نعم / لا.",
+      "category": "expression",
+      "example": "The printed short answers on page 35.",
+      "sourceImages": [
+        9
+      ],
+      "id": "yes-i-am-no-im-not"
+    },
+    {
+      "term": "What are you doing now?",
+      "meaning": "ماذا تفعل الآن؟",
+      "category": "expression",
+      "example": "The pre-reading question on page 34.",
+      "sourceImages": [
+        8
+      ],
+      "id": "what-are-you-doing-now"
+    },
+    {
+      "term": "This weekend, we are staying at home.",
+      "meaning": "في نهاية الأسبوع نبقى في البيت.",
+      "category": "expression",
+      "example": "The printed passage on page 34.",
+      "sourceImages": [
+        8
+      ],
+      "id": "this-weekend-we-are-staying-at-home"
+    },
+    {
+      "term": "My father is surfing the Net.",
+      "meaning": "أبي يتصفح الإنترنت.",
+      "category": "expression",
+      "example": "The printed passage on page 34.",
+      "sourceImages": [
+        8
+      ],
+      "id": "my-father-is-surfing-the-net"
+    },
+    {
+      "term": "My little brother is watching a film on the computer.",
+      "meaning": "أخي الصغير يشاهد فيلمًا على الحاسوب.",
+      "category": "expression",
+      "example": "The printed passage on page 34.",
+      "sourceImages": [
+        8
+      ],
+      "id": "my-little-brother-is-watching-a-film-on-the-computer"
+    },
+    {
+      "term": "My little sister is playing with her doll.",
+      "meaning": "أختي الصغيرة تلعب بدميتها.",
+      "category": "expression",
+      "example": "The printed passage on page 34.",
+      "sourceImages": [
+        8
+      ],
+      "id": "my-little-sister-is-playing-with-her-doll"
+    },
+    {
+      "term": "I like staying at home with my family.",
+      "meaning": "أحب البقاء في البيت مع عائلتي.",
+      "category": "expression",
+      "example": "The printed passage on page 34.",
+      "sourceImages": [
+        8
+      ],
+      "id": "i-like-staying-at-home-with-my-family"
+    },
+    {
+      "term": "What are you doing now? studying? learning? talking? listening?",
+      "meaning": "ماذا تفعل الآن؟ تدرس؟ تتعلم؟ تتحدث؟ تستمع؟",
+      "category": "expression",
+      "example": "The pre-reading question on page 34, printed exactly.",
+      "sourceImages": [
+        8
+      ],
+      "id": "what-are-you-doing-studying-learning-talking-listening"
+    },
+    {
+      "term": "I’ve got a new computer.",
+      "meaning": "لدي حاسوب جديد.",
+      "category": "expression",
+      "example": "The printed passage on page 35 of the Workbook.",
+      "sourceImages": [
+        14
+      ],
+      "id": "ive-got-a-new-computer"
+    },
+    {
+      "term": "I’m doing a project now.",
+      "meaning": "أقوم بمشروع الآن.",
+      "category": "expression",
+      "example": "The Workbook passage on page 35.",
+      "sourceImages": [
+        14
+      ],
+      "id": "im-doing-a-project-now"
+    },
+    {
+      "term": "My father is helping me.",
+      "meaning": "أبي يساعدني.",
+      "category": "expression",
+      "example": "The Workbook passage on page 35.",
+      "sourceImages": [
+        14
+      ],
+      "id": "my-father-is-helping-me"
+    },
+    {
+      "term": "I can surf the Net, chat online, search for information.",
+      "meaning": "أستطيع تصفح الإنترنت والدردشة والبحث عن المعلومات.",
+      "category": "expression",
+      "example": "The Workbook passage on page 35.",
+      "sourceImages": [
+        14
+      ],
+      "id": "i-can-surf-the-net-chat-online-search-for-information"
+    },
+    {
+      "term": "At the weekend, I always play games with my friends.",
+      "meaning": "في نهاية الأسبوع ألعب دائمًا مع أصدقائي.",
+      "category": "expression",
+      "example": "The Workbook passage on page 35.",
+      "sourceImages": [
+        14
+      ],
+      "id": "i-always-play-games-with-my-friends"
+    },
+    {
+      "term": "Is he listening to music?",
+      "meaning": "هل يستمع إلى الموسيقى؟",
+      "category": "expression",
+      "example": "Workbook page 34, exercise 2.",
+      "sourceImages": [
+        13
+      ],
+      "id": "is-he-listening-to-music"
+    },
+    {
+      "term": "No, he isn’t. He’s taking a shower.",
+      "meaning": "لا، هو يستحم.",
+      "category": "expression",
+      "example": "The printed model on Workbook page 34.",
+      "sourceImages": [
+        13
+      ],
+      "id": "no-he-isnt-hes-taking-a-shower"
+    },
+    {
+      "term": "Is she reading a book?",
+      "meaning": "هل تقرأ كتابًا؟",
+      "category": "expression",
+      "example": "Workbook page 34, exercise 2.",
+      "sourceImages": [
+        13
+      ],
+      "id": "is-she-reading-a-book"
+    },
+    {
+      "term": "Are they playing football?",
+      "meaning": "هل يلعبون كرة القدم؟",
+      "category": "expression",
+      "example": "Workbook page 34, exercise 2.",
+      "sourceImages": [
+        13
+      ],
+      "id": "are-they-playing-football"
+    },
+    {
+      "term": "She is picking flowers.",
+      "meaning": "هي تقطف زهورًا.",
+      "category": "expression",
+      "example": "Workbook page 36, exercise 5.",
+      "sourceImages": [
+        15
+      ],
+      "id": "she-is-picking-flowers"
+    },
+    {
+      "term": "He is taking his dog for a walk.",
+      "meaning": "هو يتنزه مع كلبه.",
+      "category": "expression",
+      "example": "Workbook page 36, exercise 5.",
+      "sourceImages": [
+        15
+      ],
+      "id": "he-is-taking-his-dog-for-a-walk"
+    },
+    {
+      "term": "She is helping an old man.",
+      "meaning": "هي تساعد رجلًا مسنًا.",
+      "category": "expression",
+      "example": "Workbook page 36, exercise 5.",
+      "sourceImages": [
+        15
+      ],
+      "id": "she-is-helping-an-old-man"
+    },
+    {
+      "term": "We go to the bank to cash a check.",
+      "meaning": "نذهب إلى المصرف لصرف شيك.",
+      "category": "expression",
+      "example": "Workbook page 37, printed exactly.",
+      "sourceImages": [
+        16
+      ],
+      "id": "we-go-to-the-bank-to-cash-a-check"
+    },
+    {
+      "term": "What is your favourite hobby?",
+      "meaning": "ما هي هوايتك المفضلة؟",
+      "category": "expression",
+      "example": "Workbook page 38, exercise 5.",
+      "sourceImages": [
+        17
+      ],
+      "id": "what-is-your-favourite-hobby"
+    },
+    {
+      "term": "How often do you do this hobby?",
+      "meaning": "كم مرة تمارس هذه الهواية؟",
+      "category": "expression",
+      "example": "Workbook page 38, exercise 5.",
+      "sourceImages": [
+        17
+      ],
+      "id": "how-often-do-you-do-this-hobby"
+    },
+    {
+      "term": "Where do you usually go at the weekend?",
+      "meaning": "أين تذهب عادة في نهاية الأسبوع؟",
+      "category": "expression",
+      "example": "Workbook page 38, exercise 5.",
+      "sourceImages": [
+        17
+      ],
+      "id": "where-do-you-usually-go-at-the-weekend"
+    },
+    {
+      "term": "Why do you go there?",
+      "meaning": "لماذا تذهب إلى هناك؟",
+      "category": "expression",
+      "example": "Workbook page 38, exercise 5.",
+      "sourceImages": [
+        17
+      ],
+      "id": "why-do-you-go-there"
+    }
+  ]
+}

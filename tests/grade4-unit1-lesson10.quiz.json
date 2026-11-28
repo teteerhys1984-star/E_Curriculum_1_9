@@ -1,0 +1,241 @@
+{
+  "lesson": "grade4-unit1-lesson10",
+  "title": "Grade 4 Unit 1 Lesson 10: independent test",
+  "policy": "independent-lesson-test-v1",
+  "totalQuestions": 12,
+  "objectives": [
+    "computer-vocabulary",
+    "present-continuous",
+    "present-continuous-questions",
+    "reading-comprehension",
+    "spelling-ing",
+    "sentence-construction",
+    "guided-writing"
+  ],
+  "stimuli": [
+    {
+      "id": "computer-club-notes",
+      "title": "Four new computer-club notes",
+      "description": "An original table created only for this assessment; it does not reproduce a textbook table.",
+      "headers": [
+        "Pupil",
+        "What they are doing",
+        "Where"
+      ],
+      "rows": [
+        [
+          "Salma",
+          "sending an email",
+          "in the computer room"
+        ],
+        [
+          "Omar",
+          "playing a computer game",
+          "at home"
+        ],
+        [
+          "Rania",
+          "reading a story on screen",
+          "in the library"
+        ],
+        [
+          "Basim",
+          "watching a film",
+          "in the living room"
+        ]
+      ]
+    },
+    {
+      "id": "friday-message",
+      "title": "A new message about Friday evening",
+      "description": "A short original message written only for this assessment.",
+      "text": "It is Friday evening. My sister Huda is not doing her homework. She is listening to music in her bedroom. My father is in the kitchen and he is cooking rice. I am in the living room and I am sending an email to my teacher. My little brother is not using the computer now; he is playing with his toy train."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "In the new computer-club notes, what is Salma doing?",
+      "correct": 0,
+      "objective": "computer-vocabulary",
+      "objectiveLabel": "Read an activity from an original table.",
+      "evidence": "Salma’s row gives sending an email.",
+      "format": "multiple-choice",
+      "options": [
+        "sending an email",
+        "watching a film",
+        "playing a computer game"
+      ],
+      "stimulus": "computer-club-notes",
+      "number": 1,
+      "id": "q1"
+    },
+    {
+      "prompt": "Where is Rania in the new computer-club notes?",
+      "correct": 1,
+      "objective": "computer-vocabulary",
+      "objectiveLabel": "Read a place from an original table.",
+      "evidence": "Rania’s row gives the library.",
+      "format": "multiple-choice",
+      "options": [
+        "at home",
+        "in the library",
+        "in the computer room"
+      ],
+      "stimulus": "computer-club-notes",
+      "number": 2,
+      "id": "q2"
+    },
+    {
+      "prompt": "Choose the correct sentence for a picture of a girl typing now.",
+      "correct": 1,
+      "objective": "present-continuous",
+      "objectiveLabel": "Use the present continuous for an action happening now.",
+      "evidence": "An action happening now uses am/is/are + -ing.",
+      "format": "multiple-choice",
+      "options": [
+        "She types on the keyboard.",
+        "She is typing on the keyboard.",
+        "She typing on the keyboard."
+      ],
+      "number": 3,
+      "id": "q3"
+    },
+    {
+      "prompt": "Complete: “My brothers ___ playing a computer game now.”",
+      "correct": 0,
+      "objective": "present-continuous",
+      "objectiveLabel": "Choose the correct present-continuous form.",
+      "evidence": "A plural subject takes are + -ing.",
+      "format": "multiple-choice",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "number": 4,
+      "id": "q4"
+    },
+    {
+      "prompt": "Which question is written correctly?",
+      "correct": 0,
+      "objective": "present-continuous-questions",
+      "objectiveLabel": "Form a present-continuous question.",
+      "evidence": "The taught pattern puts is/are before the subject: Is he sending an email?",
+      "format": "multiple-choice",
+      "options": [
+        "What is he doing?",
+        "What doing he is?",
+        "What he is doing?"
+      ],
+      "number": 5,
+      "id": "q5"
+    },
+    {
+      "prompt": "Answer the new question: “Is your friend using the printer?” Choose the short answer for “No”.",
+      "correct": 1,
+      "objective": "present-continuous-questions",
+      "objectiveLabel": "Give a short answer to a present-continuous question.",
+      "evidence": "A negative short answer to Is he/she …? is No, he/she isn’t.",
+      "format": "multiple-choice",
+      "options": [
+        "No, he doesn’t.",
+        "No, he isn’t.",
+        "No, he not."
+      ],
+      "number": 6,
+      "id": "q6"
+    },
+    {
+      "prompt": "In the new message, what is the father doing?",
+      "correct": 2,
+      "objective": "reading-comprehension",
+      "objectiveLabel": "Find an activity in an original message.",
+      "evidence": "The message says the father is cooking rice in the kitchen.",
+      "format": "multiple-choice",
+      "options": [
+        "sending an email",
+        "listening to music",
+        "cooking rice"
+      ],
+      "stimulus": "friday-message",
+      "number": 7,
+      "id": "q7"
+    },
+    {
+      "prompt": "According to the new message, what is the little brother doing?",
+      "correct": 2,
+      "objective": "reading-comprehension",
+      "objectiveLabel": "Read a negative statement in an original message.",
+      "evidence": "The message says he is not using the computer and is playing with his toy train.",
+      "format": "multiple-choice",
+      "options": [
+        "doing his homework",
+        "sending an email",
+        "playing with his toy train"
+      ],
+      "stimulus": "friday-message",
+      "number": 8,
+      "id": "q8"
+    },
+    {
+      "prompt": "Which spelling of the -ing form is correct?",
+      "correct": 1,
+      "objective": "spelling-ing",
+      "objectiveLabel": "Apply the taught doubling rule for -ing.",
+      "evidence": "Short verbs ending in one vowel and one consonant double the consonant: sit → sitting.",
+      "format": "multiple-choice",
+      "options": [
+        "siting",
+        "sitting",
+        "sitteing"
+      ],
+      "number": 9,
+      "id": "q9"
+    },
+    {
+      "prompt": "Complete with the correct -ing form: “The children are ___ in the pool.”",
+      "correct": 0,
+      "objective": "spelling-ing",
+      "objectiveLabel": "Choose the correct -ing form of a taught verb.",
+      "evidence": "Swim doubles its final consonant: swimming.",
+      "format": "multiple-choice",
+      "options": [
+        "swimming",
+        "swimeing",
+        "swiming"
+      ],
+      "number": 10,
+      "id": "q10"
+    },
+    {
+      "prompt": "Complete from the new message: “Huda is listening to music in her ___.”",
+      "correct": "bedroom",
+      "objective": "sentence-construction",
+      "objectiveLabel": "Write the place word from an original message.",
+      "evidence": "The message places Huda in her bedroom.",
+      "format": "short-answer",
+      "accepted": [
+        "bedroom",
+        "her bedroom"
+      ],
+      "wrongSample": "kitchen",
+      "stimulus": "friday-message",
+      "number": 11,
+      "id": "q11"
+    },
+    {
+      "prompt": "A new note says: Nabil — surf the Net now. Complete the sentence: “Nabil ___ surfing the Net now.”",
+      "correct": "is",
+      "objective": "guided-writing",
+      "objectiveLabel": "Write the present-continuous helper for a singular subject.",
+      "evidence": "A singular subject takes is + -ing.",
+      "format": "sentence-construction",
+      "accepted": [
+        "is"
+      ],
+      "wrongSample": "are",
+      "number": 12,
+      "id": "q12"
+    }
+  ]
+}

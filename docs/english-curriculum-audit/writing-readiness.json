@@ -415,6 +415,178 @@
         }
       ]
     },
+    "grade4-unit1-lesson9": {
+      "activityCount": 9,
+      "inventory": "docs/grade4-unit1-lesson9/writing-inventory.md",
+      "exceptions": [
+        {
+          "book": "Pupil's Book",
+          "page": 31,
+          "activity": "Exercise 5 — Before you read, fill in with",
+          "reason": "The book supplies a word bank but prints no answer key for the four dialogue gaps.",
+          "handling": "Four response fields with a labelled inferred model from the printed dialogue; comparison only; no score.",
+          "evidence": "docs/grade4-unit1-lesson9/writing-inventory.md"
+        },
+        {
+          "book": "Pupil's Book",
+          "page": 32,
+          "activity": "Exercise 7 — Fill in with these verbs",
+          "reason": "The verb bank is printed but no answers are given for the four imperatives.",
+          "handling": "Four response fields with a labelled inferred model; comparison only; no score.",
+          "evidence": "docs/grade4-unit1-lesson9/writing-inventory.md"
+        },
+        {
+          "book": "Pupil's Book",
+          "page": 32,
+          "activity": "Exercise 8 — Complete the dialogue",
+          "reason": "The dialogue gaps are printed without answers and the polite language is not keyed.",
+          "handling": "Four response fields with a labelled inferred model; comparison only; no score.",
+          "evidence": "docs/grade4-unit1-lesson9/writing-inventory.md"
+        },
+        {
+          "book": "Pupil's Book",
+          "page": 32,
+          "activity": "Exercise 9 — Look at the picture and write about how to get to the cinema",
+          "reason": "The map is printed but no route is given, so many correct routes exist.",
+          "handling": "Three open response fields; the illustrative route is labelled as an example, not an official answer; no score.",
+          "evidence": "docs/grade4-unit1-lesson9/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 32,
+          "activity": "Exercise 3 — Reorder and practise",
+          "reason": "Six conversation lines are printed in the wrong order with no key.",
+          "handling": "Six response fields with a labelled inferred order; comparison only; no score.",
+          "evidence": "docs/grade4-unit1-lesson9/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 32,
+          "activity": "Exercise 4b — Read and write the names of the buildings",
+          "reason": "Each printed prompt already names its destination, so the task is self-answering and no map trace is printed.",
+          "handling": "Three response fields reproducing the printed names, disclosed as printed rather than solved; no score.",
+          "evidence": "docs/grade4-unit1-lesson9/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 33,
+          "activity": "Exercise 5 — Reorder the sentences",
+          "reason": "Six scrambled word groups are printed with no answer key; one uses the otherwise unattested name “Maanlo”.",
+          "handling": "Six response fields with a labelled inferred order preserving “Maanlo”; no score.",
+          "evidence": "docs/grade4-unit1-lesson9/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 33,
+          "activity": "Exercise 6 — Write three directions to get to your house",
+          "reason": "Personal directions have no unique printed answer.",
+          "handling": "Three open fields with labelled illustrative examples that are not official answers; no score.",
+          "evidence": "docs/grade4-unit1-lesson9/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 33,
+          "activity": "Exercise 7 — Draw a map from your school to your house",
+          "reason": "A drawing task with an empty printed frame cannot have a verifiable written model.",
+          "handling": "Disclosed exception with an optional unmarked note field and no model reveal; the drawing is not checked.",
+          "evidence": "docs/grade4-unit1-lesson9/writing-inventory.md"
+        }
+      ]
+    },
+    "grade4-unit1-lesson10": {
+      "activityCount": 11,
+      "inventory": "docs/grade4-unit1-lesson10/writing-inventory.md",
+      "exceptions": [
+        {
+          "book": "Pupil's Book",
+          "page": 33,
+          "activity": "Exercise 3 — Ask and answer",
+          "reason": "Only one model sentence is printed; the two picture labels are inferred from the illustrations.",
+          "handling": "Two response fields with a labelled image-derived illustrative model; answers vary; no score.",
+          "evidence": "docs/grade4-unit1-lesson10/writing-inventory.md"
+        },
+        {
+          "book": "Pupil's Book",
+          "page": 34,
+          "activity": "Exercise 4 — Look and describe",
+          "reason": "The book prints a phrase bank and two pictures but no answers.",
+          "handling": "Two response fields with a labelled image-derived inferred model; comparison only; no score.",
+          "evidence": "docs/grade4-unit1-lesson10/writing-inventory.md"
+        },
+        {
+          "book": "Pupil's Book",
+          "page": 35,
+          "activity": "Exercise 8 — Reorder",
+          "reason": "The three word groups are printed with no answer key.",
+          "handling": "Three response fields with a labelled inferred order; comparison only; no score.",
+          "evidence": "docs/grade4-unit1-lesson10/writing-inventory.md"
+        },
+        {
+          "book": "Pupil's Book",
+          "page": 35,
+          "activity": "Exercise 9 — Complete using these verbs",
+          "reason": "Three verbs are supplied with no object or time phrase, so many completions are correct.",
+          "handling": "Three open fields with labelled illustrative examples; answers vary; no score.",
+          "evidence": "docs/grade4-unit1-lesson10/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 34,
+          "activity": "Exercise 2 — Ask and answer, items 2 and 3",
+          "reason": "The book prints the questions and one model answer only; the picture answers are inferred.",
+          "handling": "Two response fields with a labelled image-derived illustrative model; no score.",
+          "evidence": "docs/grade4-unit1-lesson10/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 36,
+          "activity": "Exercise 6 — Add -ing",
+          "reason": "The table prints one worked example and five blanks with no key.",
+          "handling": "Five response fields with a labelled source-derived spelling model; comparison only; no score.",
+          "evidence": "docs/grade4-unit1-lesson10/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 36,
+          "activity": "Exercise 7 — Complete the sentences",
+          "reason": "Only one sentence is printed complete; the rest accept several correct verbs.",
+          "handling": "Three open fields with a labelled illustrative model; answers vary; no score.",
+          "evidence": "docs/grade4-unit1-lesson10/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 36,
+          "activity": "Exercise 8 — Complete",
+          "reason": "Items 1 and 2 are personal and item 3 is a blank line with no printed stem.",
+          "handling": "Three fields with a labelled illustrative model that states item 3 has no printed stem; no score.",
+          "evidence": "docs/grade4-unit1-lesson10/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 37,
+          "activity": "Revision 2 Exercise 1 — Complete the crossword",
+          "reason": "The grid and six pictures are printed without letters or a word list, and two pictures admit several readings.",
+          "handling": "Disclosed exception recording only the picture subjects; no model reveal and no score.",
+          "evidence": "docs/grade4-unit1-lesson10/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 38,
+          "activity": "Revision 2 Exercise 4 — Use these words to make sentences",
+          "reason": "Twelve word tiles for four sentences leave several valid arrangements and no printed key.",
+          "handling": "Four open fields with a labelled illustrative example that explicitly leaves unused tiles; no score.",
+          "evidence": "docs/grade4-unit1-lesson10/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 38,
+          "activity": "Revision 2 Exercise 5 — Answer the questions about you",
+          "reason": "Four personal questions have no unique printed answer.",
+          "handling": "Four open fields with labelled illustrative examples that are not official answers; no score.",
+          "evidence": "docs/grade4-unit1-lesson10/writing-inventory.md"
+        }
+      ]
+    },
     "grade5-unit1-lesson8": {
       "activityCount": 19,
       "inventory": "docs/grade5-unit1-lesson8/source-defects.md",
