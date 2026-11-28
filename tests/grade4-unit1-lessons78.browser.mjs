@@ -184,10 +184,10 @@ try {
   }
 
   await page.goto(origin + 'lessons.html?grade=4');
-  check(await page.locator('#lesson-list a.lesson').count() === 8, 'Grade 4 menu lists eight prepared lessons');
+  check(await page.locator('#lesson-list a.lesson').count() === 10, 'Grade 4 menu lists ten prepared lessons');
   for (const lesson of [7, 8]) check(await page.locator(`#lesson-list a[href="grade4-unit1-lesson${lesson}.html"]`).count() === 1, `Grade 4 menu includes Lesson ${lesson}`);
   await page.goto(origin + 'round-tests.html?grade=4');
-  check(await page.locator('#available-tests-links a').count() === 8, 'Round test directory lists eight tests');
+  check(await page.locator('#available-tests-links a').count() === 10, 'Round test directory lists ten tests');
   await page.goto(origin + 'index.html');
   check((await page.locator('#prepared-lessons').innerText()).includes(`${curriculumTotals.lessons} verified lessons · ${curriculumTotals.pages} pages`), 'homepage totals derive from registry');
   check(await page.locator('a[href="grade4-unit1-lesson8.html"]').count() >= 1, 'homepage directory links Lesson 8');

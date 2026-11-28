@@ -20,10 +20,12 @@ test('every registered lesson has a Writing state; unrecorded lessons are not au
   assert.equal(states.find(s => s.slug === 'grade3-unit1-lesson8').state, 'Writing audited with documented exceptions');
   assert.equal(states.find(s => s.slug === 'grade5-unit1-lesson8').state, 'Writing audited with documented exceptions');
   assert.equal(states.find(s => s.slug === 'grade5-unit1-lesson9').state, 'Writing audited with documented exceptions');
+  assert.equal(states.find(s => s.slug === 'grade4-unit1-lesson9').state, 'Writing audited with documented exceptions');
+  assert.equal(states.find(s => s.slug === 'grade4-unit1-lesson10').state, 'Writing audited with documented exceptions');
   assert.ok(states.filter(s => !Object.hasOwn(data.audited, s.slug)).every(s => s.state === 'Writing not yet audited'));
 });
 
-test('the fifty-nine documented exceptions cannot silently disappear or be combined', () => {
+test('the seventy-nine documented exceptions cannot silently disappear or be combined', () => {
   const found = Object.entries(data.audited).flatMap(([slug, audit]) => audit.exceptions.map(e => `${slug}|${e.book}|${e.page}|${e.activity}`));
   assert.deepEqual(found, [
     "grade4-unit1-lesson1|Pupil's Book|3|Exercise 1 — Listen and number",
@@ -67,6 +69,26 @@ test('the fifty-nine documented exceptions cannot silently disappear or be combi
     'grade4-unit1-lesson8|Workbook|30|Exercise 6 — Listen, look and write the number',
     'grade4-unit1-lesson8|Workbook|30|Exercise 7 — Ask and answer according to the map',
     'grade4-unit1-lesson8|Workbook|30|Exercise 8 — Now draw a picture of your town and write sentences about it',
+    "grade4-unit1-lesson9|Pupil's Book|31|Exercise 5 — Before you read, fill in with",
+    "grade4-unit1-lesson9|Pupil's Book|32|Exercise 7 — Fill in with these verbs",
+    "grade4-unit1-lesson9|Pupil's Book|32|Exercise 8 — Complete the dialogue",
+    "grade4-unit1-lesson9|Pupil's Book|32|Exercise 9 — Look at the picture and write about how to get to the cinema",
+    'grade4-unit1-lesson9|Workbook|32|Exercise 3 — Reorder and practise',
+    'grade4-unit1-lesson9|Workbook|32|Exercise 4b — Read and write the names of the buildings',
+    'grade4-unit1-lesson9|Workbook|33|Exercise 5 — Reorder the sentences',
+    'grade4-unit1-lesson9|Workbook|33|Exercise 6 — Write three directions to get to your house',
+    'grade4-unit1-lesson9|Workbook|33|Exercise 7 — Draw a map from your school to your house',
+    "grade4-unit1-lesson10|Pupil's Book|33|Exercise 3 — Ask and answer",
+    "grade4-unit1-lesson10|Pupil's Book|34|Exercise 4 — Look and describe",
+    "grade4-unit1-lesson10|Pupil's Book|35|Exercise 8 — Reorder",
+    "grade4-unit1-lesson10|Pupil's Book|35|Exercise 9 — Complete using these verbs",
+    'grade4-unit1-lesson10|Workbook|34|Exercise 2 — Ask and answer, items 2 and 3',
+    'grade4-unit1-lesson10|Workbook|36|Exercise 6 — Add -ing',
+    'grade4-unit1-lesson10|Workbook|36|Exercise 7 — Complete the sentences',
+    'grade4-unit1-lesson10|Workbook|36|Exercise 8 — Complete',
+    'grade4-unit1-lesson10|Workbook|37|Revision 2 Exercise 1 — Complete the crossword',
+    'grade4-unit1-lesson10|Workbook|38|Revision 2 Exercise 4 — Use these words to make sentences',
+    'grade4-unit1-lesson10|Workbook|38|Revision 2 Exercise 5 — Answer the questions about you',
     "grade5-unit1-lesson8|Pupil's Book|27|Activity 1 a — Listen and number",
     "grade5-unit1-lesson8|Pupil's Book|27|Activity 1 b — Listen again and match the inventor to the invention or discovery",
     "grade5-unit1-lesson8|Pupil's Book|27|Pronunciation — u:",
@@ -86,7 +108,7 @@ test('the fifty-nine documented exceptions cannot silently disappear or be combi
     'grade5-unit1-lesson9|Workbook|32|Exercise 4 — Listen and choose',
     'grade5-unit1-lesson9|Workbook|32|Exercise 7 — Listen and classify'
   ]);
-  assert.equal(run(data).reduce((n, s) => n + s.exceptions, 0), 59);
+  assert.equal(run(data).reduce((n, s) => n + s.exceptions, 0), 79);
 });
 
 test('invalid, duplicate, undocumented and unregistered records are rejected', () => {

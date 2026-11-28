@@ -105,10 +105,44 @@
     "grade8-unit1-lesson5-test.html",
     "grade8-unit1-lesson5-vocabulary.html",
     "grade8-unit1-lesson5-workbook.html",
-    "grade8-unit1-lesson5.html"
+    "grade8-unit1-lesson5.html",
+    "grade4-unit1-lesson10-pupil-book.html",
+    "grade4-unit1-lesson10-test.html",
+    "grade4-unit1-lesson10-vocabulary.html",
+    "grade4-unit1-lesson10-workbook.html",
+    "grade4-unit1-lesson10.html",
+    "grade4-unit1-lesson9-pupil-book.html",
+    "grade4-unit1-lesson9-test.html",
+    "grade4-unit1-lesson9-vocabulary.html",
+    "grade4-unit1-lesson9-workbook.html",
+    "grade4-unit1-lesson9.html"
   ],
   "integrationEdits": {
     "index.html": [
+      {
+        "before": "            <div class=\"stat\"><b data-curriculum-count=\"lessons\">30</b><span>Prepared lessons</span></div>\n            <div class=\"stat\"><b data-curriculum-count=\"pages\">150</b><span>Verified lesson pages</span></div>\n",
+        "after": "            <div class=\"stat\"><b data-curriculum-count=\"lessons\">32</b><span>Prepared lessons</span></div>\n            <div class=\"stat\"><b data-curriculum-count=\"pages\">160</b><span>Verified lesson pages</span></div>\n"
+      },
+      {
+        "before": "          <span class=\"badge badge-available\">8 lessons ready</span>\n",
+        "after": "          <span class=\"badge badge-available\">10 lessons ready</span>\n"
+      },
+      {
+        "before": "          <p><span data-curriculum-summary>Unit 1 Lessons 1–8 ready: <em>Nice to Meet You</em>, <em>My Family</em>, <em>Daily Routine</em>, <em>My House</em>, <em>School Subjects</em>, <em>Where I Live</em>, <em>Hobbies and Interests</em> and <em>Places in My Town</em></span>.</p>\n",
+        "after": "          <p><span data-curriculum-summary>Unit 1 Lessons 1–10 ready: <em>Nice to Meet You</em>, <em>My Family</em>, <em>Daily Routine</em>, <em>My House</em>, <em>School Subjects</em>, <em>Where I Live</em>, <em>Hobbies and Interests</em>, <em>Places in My Town</em>, <em>Giving Directions</em> and <em>My Computer</em></span>.</p>\n"
+      },
+      {
+        "before": "      <span class=\"badge badge-available\" data-curriculum-totals=\"verified-lessons-pages\">30 verified lessons · 150 pages</span>\n",
+        "after": "      <span class=\"badge badge-available\" data-curriculum-totals=\"verified-lessons-pages\">32 verified lessons · 160 pages</span>\n"
+      },
+      {
+        "before": "",
+        "after": "          </div>\n          <div class=\"directory-lesson-row\">\n            <div class=\"directory-lesson-info\"><strong>Lesson 9 · Giving Directions</strong><span>Pupil’s Book pp. 30–32 · Workbook pp. 31–33 · Vocabulary · 12-question independent Test</span></div>\n            <div class=\"directory-quick-links\"><a href=\"grade4-unit1-lesson9.html\">Lesson Menu</a><a href=\"grade4-unit1-lesson9-pupil-book.html\">Pupil’s Book</a><a href=\"grade4-unit1-lesson9-workbook.html\">Workbook</a><a href=\"grade4-unit1-lesson9-vocabulary.html\">Vocabulary</a><a href=\"grade4-unit1-lesson9-test.html\">Lesson Test</a></div>\n          </div>\n          <div class=\"directory-lesson-row\">\n            <div class=\"directory-lesson-info\"><strong>Lesson 10 · My Computer</strong><span>Pupil’s Book pp. 33–38 · Workbook pp. 34–38 · Vocabulary · 12-question independent Test</span></div>\n            <div class=\"directory-quick-links\"><a href=\"grade4-unit1-lesson10.html\">Lesson Menu</a><a href=\"grade4-unit1-lesson10-pupil-book.html\">Pupil’s Book</a><a href=\"grade4-unit1-lesson10-workbook.html\">Workbook</a><a href=\"grade4-unit1-lesson10-vocabulary.html\">Vocabulary</a><a href=\"grade4-unit1-lesson10-test.html\">Lesson Test</a></div>\n"
+      },
+      {
+        "before": "        The teacher portal collects the <span data-curriculum-count-words=\"lessons\">thirty</span> prepared lessons, the answer-key areas published on <span data-curriculum-count-words=\"answerKeyAreas\">twenty-nine</span> lesson tests, and\n",
+        "after": "        The teacher portal collects the <span data-curriculum-count-words=\"lessons\">thirty-two</span> prepared lessons, the answer-key areas published on <span data-curriculum-count-words=\"answerKeyAreas\">thirty-one</span> lesson tests, and\n"
+      },
       {
         "before": "            <div class=\"stat\"><b data-curriculum-count=\"lessons\">28</b><span>Prepared lessons</span></div>\n            <div class=\"stat\"><b data-curriculum-count=\"pages\">140</b><span>Verified lesson pages</span></div>\n",
         "after": "            <div class=\"stat\"><b data-curriculum-count=\"lessons\">30</b><span>Prepared lessons</span></div>\n            <div class=\"stat\"><b data-curriculum-count=\"pages\">150</b><span>Verified lesson pages</span></div>\n"
@@ -245,6 +279,10 @@
     "lessons.html": [
       {
         "before": "",
+        "after": "      'grade4-unit1-lesson9': '<a class=\"lesson\" href=\"grade4-unit1-lesson9.html\"><div><span class=\"badge badge-available\">Available · Unit 1</span><strong>Lesson 9 · Giving Directions</strong><small>Pupil’s Book (pp. 30–32) · Workbook (pp. 31–33) · Vocabulary · 12-question Lesson Test</small></div><span class=\"arrow\" aria-hidden=\"true\">→</span></a>',\n      'grade4-unit1-lesson10': '<a class=\"lesson\" href=\"grade4-unit1-lesson10.html\"><div><span class=\"badge badge-available\">Available · Unit 1</span><strong>Lesson 10 · My Computer</strong><small>Pupil’s Book (pp. 33–38) · Workbook (pp. 34–38) · Vocabulary · 12-question Lesson Test</small></div><span class=\"arrow\" aria-hidden=\"true\">→</span></a>',\n"
+      },
+      {
+        "before": "",
         "after": "      'grade5-unit1-lesson8': '<a class=\"lesson\" href=\"grade5-unit1-lesson8.html\"><div><span class=\"badge badge-available\">Available · Unit 1</span><strong>Lesson 8 · Inventions</strong><small>Pupil’s Book (pp. 27–29) · Workbook (pp. 28–30) · Vocabulary · 18-question Lesson Test</small></div><span class=\"arrow\" aria-hidden=\"true\">→</span></a>',\n      'grade5-unit1-lesson9': '<a class=\"lesson\" href=\"grade5-unit1-lesson9.html\"><div><span class=\"badge badge-available\">Available · Unit 1</span><strong>Lesson 9 · Music</strong><small>Pupil’s Book (pp. 30–32) · Workbook (pp. 31–33) · Vocabulary · 18-question Lesson Test</small></div><span class=\"arrow\" aria-hidden=\"true\">→</span></a>',\n"
       },
       {
@@ -352,6 +390,26 @@
     ],
     "teacher-resources.html": [
       {
+        "before": "        <span data-curriculum-count-words=\"lessons\">Thirty</span> prepared Unit 1 lessons across Grades <span data-curriculum-totals=\"ready-grade-numbers\">3, 4, 5 and 8</span>, each with its book, Workbook, Vocabulary and\n",
+        "after": "        <span data-curriculum-count-words=\"lessons\">Thirty-two</span> prepared Unit 1 lessons across Grades <span data-curriculum-totals=\"ready-grade-numbers\">3, 4, 5 and 8</span>, each with its book, Workbook, Vocabulary and\n"
+      },
+      {
+        "before": "        Answer-key areas sit inside <span data-curriculum-count-words=\"answerKeyAreas\">twenty-nine</span> lesson tests and are hidden behind one shared classroom password typed into the\n",
+        "after": "        Answer-key areas sit inside <span data-curriculum-count-words=\"answerKeyAreas\">thirty-one</span> lesson tests and are hidden behind one shared classroom password typed into the\n"
+      },
+      {
+        "before": "      <span class=\"badge badge-available\" data-curriculum-totals=\"lessons-pages\">30 lessons · 150 pages</span>\n",
+        "after": "      <span class=\"badge badge-available\" data-curriculum-totals=\"lessons-pages\">32 lessons · 160 pages</span>\n"
+      },
+      {
+        "before": "",
+        "after": "          <div class=\"directory-lesson-row\"><div class=\"directory-lesson-info\"><strong>Lesson 9 · Giving Directions</strong><span>Pupil’s Book pp. 30–32 · Workbook pp. 31–33 · 12-question independent test · answer key published</span></div><div class=\"directory-quick-links\"><a href=\"grade4-unit1-lesson9.html\">Lesson menu</a><a href=\"grade4-unit1-lesson9-pupil-book.html\">Pupil’s Book</a><a href=\"grade4-unit1-lesson9-workbook.html\">Workbook</a><a href=\"grade4-unit1-lesson9-vocabulary.html\">Vocabulary</a><a href=\"grade4-unit1-lesson9-test.html\">Lesson Test</a><a href=\"grade4-unit1-lesson9-test.html#teacher-gate\">Answer key</a></div></div>\n          <p class=\"source-note\">Key type: 12 original items mapped to direction vocabulary, imperatives, polite requests, place prepositions, reading and guided writing. The missing printed item number and the printed “Maanlo” are disclosed; no listening answers are invented.</p>\n          <div class=\"directory-lesson-row\"><div class=\"directory-lesson-info\"><strong>Lesson 10 · My Computer</strong><span>Pupil’s Book pp. 33–38 · Workbook pp. 34–38 · 12-question independent test · answer key published</span></div><div class=\"directory-quick-links\"><a href=\"grade4-unit1-lesson10.html\">Lesson menu</a><a href=\"grade4-unit1-lesson10-pupil-book.html\">Pupil’s Book</a><a href=\"grade4-unit1-lesson10-workbook.html\">Workbook</a><a href=\"grade4-unit1-lesson10-vocabulary.html\">Vocabulary</a><a href=\"grade4-unit1-lesson10-test.html\">Lesson Test</a><a href=\"grade4-unit1-lesson10-test.html#teacher-gate\">Answer key</a></div></div>\n          <p class=\"source-note\">Key type: 12 original items mapped to computer vocabulary, present-continuous forms and questions, -ing spelling, reading and guided writing. The printed Tom/Mike mismatch and the unmatched page-36 pictures are disclosed; no listening answers are invented.</p>\n"
+      },
+      {
+        "before": "",
+        "after": "            <th scope=\"row\">4 · 9 Giving Directions</th>\n            <td>12</td>\n            <td>Published (independent test)</td>\n            <td>0</td>\n            <td>0</td>\n            <td>None</td>\n          </tr>\n          <tr>\n            <th scope=\"row\">4 · 10 My Computer</th>\n            <td>12</td>\n            <td>Published (independent test)</td>\n            <td>0</td>\n            <td>0</td>\n            <td>None</td>\n          </tr>\n          <tr>\n"
+      },
+      {
         "before": "        <span data-curriculum-count-words=\"lessons\">Twenty-eight</span> prepared Unit 1 lessons across Grades <span data-curriculum-totals=\"ready-grade-numbers\">3, 4, 5 and 8</span>, each with its book, Workbook, Vocabulary and\n",
         "after": "        <span data-curriculum-count-words=\"lessons\">Thirty</span> prepared Unit 1 lessons across Grades <span data-curriculum-totals=\"ready-grade-numbers\">3, 4, 5 and 8</span>, each with its book, Workbook, Vocabulary and\n"
       },
@@ -453,6 +511,26 @@
       }
     ],
     "teacher.html": [
+      {
+        "before": "            in this repository: <span data-curriculum-count-words=\"lessons\">thirty</span> prepared Unit 1 lessons across Grades <span data-curriculum-totals=\"ready-grade-numbers\">3, 4, 5 and 8</span>, their Pupil’s or Student’s\n            Book, Workbook, Vocabulary and Lesson Test pages, and the answer-key areas that are published on <span data-curriculum-count-words=\"answerKeyAreas\">twenty-nine</span> of those tests.\n",
+        "after": "            in this repository: <span data-curriculum-count-words=\"lessons\">thirty-two</span> prepared Unit 1 lessons across Grades <span data-curriculum-totals=\"ready-grade-numbers\">3, 4, 5 and 8</span>, their Pupil’s or Student’s\n            Book, Workbook, Vocabulary and Lesson Test pages, and the answer-key areas that are published on <span data-curriculum-count-words=\"answerKeyAreas\">thirty-one</span> of those tests.\n"
+      },
+      {
+        "before": "            <div class=\"stat\"><b data-curriculum-count=\"lessons\">30</b><span>Prepared lessons</span></div>\n            <div class=\"stat\"><b data-curriculum-count=\"pages\">150</b><span>Verified lesson pages</span></div>\n            <div class=\"stat\"><b data-curriculum-count=\"answerKeyAreas\">29</b><span>Answer-key areas</span></div>\n",
+        "after": "            <div class=\"stat\"><b data-curriculum-count=\"lessons\">32</b><span>Prepared lessons</span></div>\n            <div class=\"stat\"><b data-curriculum-count=\"pages\">160</b><span>Verified lesson pages</span></div>\n            <div class=\"stat\"><b data-curriculum-count=\"answerKeyAreas\">31</b><span>Answer-key areas</span></div>\n"
+      },
+      {
+        "before": "        <strong>Not secure authentication.</strong> The answer-key areas on <span data-curriculum-count-words=\"answerKeyAreas\">twenty-nine</span> lesson tests ask for a single\n",
+        "after": "        <strong>Not secure authentication.</strong> The answer-key areas on <span data-curriculum-count-words=\"answerKeyAreas\">thirty-one</span> lesson tests ask for a single\n"
+      },
+      {
+        "before": "          <span class=\"badge badge-available\">8 lessons prepared</span>\n",
+        "after": "          <span class=\"badge badge-available\">10 lessons prepared</span>\n"
+      },
+      {
+        "before": "          <p><span data-curriculum-titles>Nice to Meet You, My Family, Daily Routine, My House, School Subjects, Where I Live, Hobbies and Interests and Places in My Town</span>: <span data-curriculum-pages>40</span> verified pages. Lessons 2–8 have published answer keys; Lesson 1 has none.</p>\n",
+        "after": "          <p><span data-curriculum-titles>Nice to Meet You, My Family, Daily Routine, My House, School Subjects, Where I Live, Hobbies and Interests, Places in My Town, Giving Directions and My Computer</span>: <span data-curriculum-pages>50</span> verified pages. Lessons 2–10 have published answer keys; Lesson 1 has none.</p>\n"
+      },
       {
         "before": "            in this repository: <span data-curriculum-count-words=\"lessons\">twenty-eight</span> prepared Unit 1 lessons across Grades <span data-curriculum-totals=\"ready-grade-numbers\">3, 4, 5 and 8</span>, their Pupil’s or Student’s\n            Book, Workbook, Vocabulary and Lesson Test pages, and the answer-key areas that are published on <span data-curriculum-count-words=\"answerKeyAreas\">twenty-seven</span> of those tests.\n",
         "after": "            in this repository: <span data-curriculum-count-words=\"lessons\">thirty</span> prepared Unit 1 lessons across Grades <span data-curriculum-totals=\"ready-grade-numbers\">3, 4, 5 and 8</span>, their Pupil’s or Student’s\n            Book, Workbook, Vocabulary and Lesson Test pages, and the answer-key areas that are published on <span data-curriculum-count-words=\"answerKeyAreas\">twenty-nine</span> of those tests.\n"

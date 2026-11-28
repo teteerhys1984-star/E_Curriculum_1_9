@@ -1,0 +1,86 @@
+{
+  "lesson": 9,
+  "title": "Giving Directions",
+  "policy": "original-source-bytes-v2",
+  "description": "Byte-for-byte copies of the uploaded source scans. No crop or synthesis is published; temporary enlarged verification crops were made outside the repository and never replace an original.",
+  "images": [
+    {
+      "uploadIndex": 1,
+      "lesson": 9,
+      "book": "pupil-book",
+      "sourcePage": 30,
+      "file": "assets/grade4-unit1-lesson9/source/pupil-book-page-30.png",
+      "originalFile": "image-1.png",
+      "bytes": 785487,
+      "width": 771,
+      "height": 1026,
+      "sha256": "48bb77737eafe269d41c973c8681c232baef10a86a65f82fb85b4cc83c0d194c",
+      "allocationNote": "Upload image 1 is assigned only to Grade 4 Lesson 9 pupil-book, printed page 30."
+    },
+    {
+      "uploadIndex": 2,
+      "lesson": 9,
+      "book": "pupil-book",
+      "sourcePage": 31,
+      "file": "assets/grade4-unit1-lesson9/source/pupil-book-page-31.png",
+      "originalFile": "image-2.png",
+      "bytes": 777827,
+      "width": 763,
+      "height": 1039,
+      "sha256": "3f06105086765e40ca2b8cb4917be77de63285c234e2a980dc33b73cd3babe2f",
+      "allocationNote": "Upload image 2 is assigned only to Grade 4 Lesson 9 pupil-book, printed page 31."
+    },
+    {
+      "uploadIndex": 3,
+      "lesson": 9,
+      "book": "pupil-book",
+      "sourcePage": 32,
+      "file": "assets/grade4-unit1-lesson9/source/pupil-book-page-32.png",
+      "originalFile": "image-3.png",
+      "bytes": 462531,
+      "width": 753,
+      "height": 1047,
+      "sha256": "73bafee73093d29ad72ab5e932cd9efbfc1228af367c2d82677c62af40a60fb2",
+      "allocationNote": "Upload image 3 is assigned only to Grade 4 Lesson 9 pupil-book, printed page 32."
+    },
+    {
+      "uploadIndex": 4,
+      "lesson": 9,
+      "book": "workbook",
+      "sourcePage": 31,
+      "file": "assets/grade4-unit1-lesson9/source/workbook-page-31.png",
+      "originalFile": "image-4.png",
+      "bytes": 385874,
+      "width": 768,
+      "height": 1045,
+      "sha256": "b2c8fa2c9b5a444ad43632538daf83ac46b1371b50c22d1cfa24470908f9a2ef",
+      "allocationNote": "Upload image 4 is assigned only to Grade 4 Lesson 9 workbook, printed page 31."
+    },
+    {
+      "uploadIndex": 5,
+      "lesson": 9,
+      "book": "workbook",
+      "sourcePage": 32,
+      "file": "assets/grade4-unit1-lesson9/source/workbook-page-32.png",
+      "originalFile": "image-5.png",
+      "bytes": 317099,
+      "width": 765,
+      "height": 1018,
+      "sha256": "46962cdb851cd0c95e5129a40910f80bd41573836fc45b0eca0f11448b61df2a",
+      "allocationNote": "Upload image 5 is assigned only to Grade 4 Lesson 9 workbook, printed page 32."
+    },
+    {
+      "uploadIndex": 6,
+      "lesson": 9,
+      "book": "workbook",
+      "sourcePage": 33,
+      "file": "assets/grade4-unit1-lesson9/source/workbook-page-33.png",
+      "originalFile": "image-6.png",
+      "bytes": 143357,
+      "width": 747,
+      "height": 1029,
+      "sha256": "1098a92ad3a8447a0a85b96188b574d5113c7b462f16339057cfac136cd4ad43",
+      "allocationNote": "Upload image 6 is assigned only to Grade 4 Lesson 9 workbook, printed page 33."
+    }
+  ]
+}

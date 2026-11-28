@@ -1,0 +1,240 @@
+{
+  "lesson": "grade4-unit1-lesson9",
+  "title": "Grade 4 Unit 1 Lesson 9: independent test",
+  "policy": "independent-lesson-test-v1",
+  "totalQuestions": 12,
+  "objectives": [
+    "direction-vocabulary",
+    "imperatives",
+    "polite-requests",
+    "prepositions-of-place",
+    "reading-comprehension",
+    "sentence-construction",
+    "guided-writing"
+  ],
+  "stimuli": [
+    {
+      "id": "owl-lane-notes",
+      "title": "Four new route notes",
+      "description": "An original table created only for this assessment; it does not reproduce a textbook map or table.",
+      "headers": [
+        "Start",
+        "Direction",
+        "Landmark"
+      ],
+      "rows": [
+        [
+          "the bakery",
+          "turn left",
+          "the fountain"
+        ],
+        [
+          "the fountain",
+          "go straight on",
+          "the bridge"
+        ],
+        [
+          "the bridge",
+          "turn right",
+          "the clock tower"
+        ],
+        [
+          "the clock tower",
+          "go past",
+          "the toy shop"
+        ]
+      ]
+    },
+    {
+      "id": "owl-lane-message",
+      "title": "A new message about Owl Lane",
+      "description": "A short original message written only for this assessment.",
+      "text": "Dear Nadia, please come to my flat on Saturday at four o’clock. My flat is in Owl Lane. Get off the bus at the bridge and turn right. Go straight on and cross the small square. My flat is the blue door opposite the clock tower. See you soon. Layla."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "In the new route notes, which direction do you take from the bakery?",
+      "correct": 1,
+      "objective": "direction-vocabulary",
+      "objectiveLabel": "Read a direction from an original route table.",
+      "evidence": "The bakery row gives turn left.",
+      "format": "multiple-choice",
+      "options": [
+        "turn right",
+        "turn left",
+        "go past"
+      ],
+      "stimulus": "owl-lane-notes",
+      "number": 1,
+      "id": "q1"
+    },
+    {
+      "prompt": "Which landmark comes after the bridge in the new route notes?",
+      "correct": 2,
+      "objective": "direction-vocabulary",
+      "objectiveLabel": "Read a landmark from an original route table.",
+      "evidence": "The bridge row names the clock tower.",
+      "format": "multiple-choice",
+      "options": [
+        "the bakery",
+        "the fountain",
+        "the clock tower"
+      ],
+      "stimulus": "owl-lane-notes",
+      "number": 2,
+      "id": "q2"
+    },
+    {
+      "prompt": "Choose the correct imperative to complete the new instruction: “___ the bridge and walk to the square.”",
+      "correct": 1,
+      "objective": "imperatives",
+      "objectiveLabel": "Use a taught imperative in a new instruction.",
+      "evidence": "The lesson teaches cross as a bare imperative with no subject.",
+      "format": "multiple-choice",
+      "options": [
+        "Crosses",
+        "Cross",
+        "Crossing"
+      ],
+      "number": 3,
+      "id": "q3"
+    },
+    {
+      "prompt": "Which sentence is a correct imperative?",
+      "correct": 2,
+      "objective": "imperatives",
+      "objectiveLabel": "Recognise the correct imperative form.",
+      "evidence": "An imperative begins with the bare verb, as in Go past the toy shop.",
+      "format": "multiple-choice",
+      "options": [
+        "You turn left now.",
+        "Turns left please.",
+        "Turn left at the bridge."
+      ],
+      "number": 4,
+      "id": "q4"
+    },
+    {
+      "prompt": "You want to stop a stranger politely. Which opening is best?",
+      "correct": 1,
+      "objective": "polite-requests",
+      "objectiveLabel": "Choose the taught polite opening.",
+      "evidence": "Excuse me is the taught polite way to begin a request.",
+      "format": "multiple-choice",
+      "options": [
+        "Give me the way.",
+        "Excuse me, could you help me?",
+        "Where the bank?"
+      ],
+      "number": 5,
+      "id": "q5"
+    },
+    {
+      "prompt": "Complete the polite request: “___ you tell me how to get to the post office, please?”",
+      "correct": 0,
+      "objective": "polite-requests",
+      "objectiveLabel": "Use the taught polite question word.",
+      "evidence": "The lesson pattern is Could you tell me …, please?",
+      "format": "multiple-choice",
+      "options": [
+        "Could",
+        "Are",
+        "Do"
+      ],
+      "number": 6,
+      "id": "q6"
+    },
+    {
+      "prompt": "In the new message, where is Layla’s flat?",
+      "correct": 0,
+      "objective": "reading-comprehension",
+      "objectiveLabel": "Find a location in an original message.",
+      "evidence": "The message says the flat is the blue door opposite the clock tower.",
+      "format": "multiple-choice",
+      "options": [
+        "opposite the clock tower",
+        "behind the bridge",
+        "next to the toy shop"
+      ],
+      "stimulus": "owl-lane-message",
+      "number": 7,
+      "id": "q7"
+    },
+    {
+      "prompt": "According to the new message, what must Nadia do after she gets off the bus at the bridge?",
+      "correct": 2,
+      "objective": "reading-comprehension",
+      "objectiveLabel": "Follow a sequence of directions in an original message.",
+      "evidence": "The message says turn right, go straight on and cross the small square.",
+      "format": "multiple-choice",
+      "options": [
+        "take the bus to Owl Lane",
+        "turn left and go past the flat",
+        "turn right and cross the small square"
+      ],
+      "stimulus": "owl-lane-message",
+      "number": 8,
+      "id": "q8"
+    },
+    {
+      "prompt": "Complete with the taught place phrase: “The café is ___ the museum and the library.”",
+      "correct": 2,
+      "objective": "prepositions-of-place",
+      "objectiveLabel": "Use the taught position word.",
+      "evidence": "Between names a position with two neighbours.",
+      "format": "multiple-choice",
+      "options": [
+        "past",
+        "across",
+        "between"
+      ],
+      "number": 9,
+      "id": "q9"
+    },
+    {
+      "prompt": "True or false: “Go past the post office” means you walk by it without stopping.",
+      "correct": 1,
+      "objective": "direction-vocabulary",
+      "objectiveLabel": "Explain a taught direction phrase.",
+      "evidence": "Go past means to walk by a place and continue.",
+      "format": "multiple-choice",
+      "options": [
+        "False",
+        "True"
+      ],
+      "number": 10,
+      "id": "q10"
+    },
+    {
+      "prompt": "Complete from the new route notes: “From the clock tower, go ___ the toy shop.”",
+      "correct": "past",
+      "objective": "sentence-construction",
+      "objectiveLabel": "Write the direction word from a new route table.",
+      "evidence": "The clock tower row gives go past the toy shop.",
+      "format": "short-answer",
+      "accepted": [
+        "past"
+      ],
+      "wrongSample": "between",
+      "stimulus": "owl-lane-notes",
+      "number": 11,
+      "id": "q11"
+    },
+    {
+      "prompt": "A new note says: Start at the school. Turn right. The park is on your left. Complete the direction: “___ right at the school.”",
+      "correct": "Turn",
+      "objective": "guided-writing",
+      "objectiveLabel": "Write the taught imperative verb in a new direction.",
+      "evidence": "The note gives turn right, and an imperative starts with the bare verb.",
+      "format": "sentence-construction",
+      "accepted": [
+        "turn",
+        "Turn"
+      ],
+      "wrongSample": "Turns",
+      "number": 12,
+      "id": "q12"
+    }
+  ]
+}
