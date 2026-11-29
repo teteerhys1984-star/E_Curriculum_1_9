@@ -84,15 +84,15 @@ try {
   const testKey = 'efc_grade3_unit1_lesson3_test_v1';
 
   await go('lessons.html?grade=3');
-  assert.equal(await page.locator('#lesson-list a.lesson').count(), 8);
-  for (const lesson of [1, 2, 3, 4, 5, 6, 7, 8]) assert.equal(await page.locator(`#lesson-list a[href="${base.replace('lesson3', 'lesson' + lesson)}.html"]`).count(), 1);
+  assert.equal(await page.locator('#lesson-list a.lesson').count(), 10, 'Grade 3 menu lists ten prepared lessons');
+  for (const lesson of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) assert.equal(await page.locator(`#lesson-list a[href="${base.replace('lesson3', 'lesson' + lesson)}.html"]`).count(), 1);
   await page.locator(`#lesson-list a[href="${base}.html"]`).click();
   await page.waitForURL(`**/${base}.html`);
   assert.equal(await page.locator('.cards .card').count(), 4);
   assert.match(await page.locator('nav[aria-label="Published lesson sequence"]').textContent(), /Previous lesson · School Subjects/);
   assert.match(await page.locator('nav[aria-label="Published lesson sequence"]').textContent(), /Next lesson · My Five Senses/);
   await noOverflow('lesson menu');
-  pass('Rendered Grade 3 listing and menu', 'Five Grade 3 lessons, four section cards, and honest previous/next links in the published sequence');
+  pass('Rendered Grade 3 listing and menu', 'Ten Grade 3 lessons, four section cards, and honest previous/next links in the published sequence');
 
   const pages = ['', '-pupil-book', '-workbook', '-vocabulary', '-test'].map(suffix => `${base}${suffix}.html`);
   for (const file of pages) {

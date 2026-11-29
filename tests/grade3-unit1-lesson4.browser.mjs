@@ -87,8 +87,8 @@ try {
   const testKey = `efc_grade3_unit1_lesson${LESSON}_test_v1`;
 
   await go('lessons.html?grade=3');
-  assert.equal(await page.locator('#lesson-list a.lesson').count(), 8);
-  for (const lesson of [1, 2, 3, 4, 5, 6, 7, 8]) assert.equal(await page.locator(`#lesson-list a[href="grade3-unit1-lesson${lesson}.html"]`).count(), 1);
+  assert.equal(await page.locator('#lesson-list a.lesson').count(), 10, 'Grade 3 menu lists ten prepared lessons');
+  for (const lesson of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) assert.equal(await page.locator(`#lesson-list a[href="grade3-unit1-lesson${lesson}.html"]`).count(), 1);
   await page.locator(`#lesson-list a[href="${base}.html"]`).click();
   await page.waitForURL(`**/${base}.html`);
   assert.equal(await page.locator('.cards .card').count(), 4);
@@ -96,7 +96,7 @@ try {
   assert.match(await sequence.textContent(), /Previous lesson · My Lovely School/);
   assert.match(await sequence.textContent(), /Revision 1/);
   await noOverflow('lesson menu');
-  pass('Rendered Grade 3 listing and menu', 'Five Grade 3 lessons listed; the Lesson 4 menu links back to Lesson 3 and forward to Lesson 5');
+  pass('Rendered Grade 3 listing and menu', 'Ten Grade 3 lessons listed; the Lesson 4 menu links back to Lesson 3 and forward to Lesson 5');
 
   const pages = ['', '-pupil-book', '-workbook', '-vocabulary', '-test'].map(suffix => `${base}${suffix}.html`);
   for (const file of pages) {
