@@ -1,0 +1,86 @@
+[
+  {
+    "file": "assets/grade3-unit1-lesson9/source/pupil-book-page-27.png",
+    "source": "pupil-book-page-27.png",
+    "uploadedAs": "image-1.png",
+    "sha256": "c30f288419f2358b6044bdfd6de76172eed8b9e674c0f26a7b200227b7668924",
+    "bytes": 823713,
+    "size": [
+      751,
+      1057
+    ],
+    "book": "Pupil’s Book",
+    "printedPage": 27,
+    "lesson": "Grade 3 · Unit 1 · Lesson 9"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/source/pupil-book-page-28.png",
+    "source": "pupil-book-page-28.png",
+    "uploadedAs": "image-2.png",
+    "sha256": "a44babad637d2d5c02734ed926b440cffe5cf0492d5dd95b7e51a5d431039ed4",
+    "bytes": 682155,
+    "size": [
+      739,
+      1017
+    ],
+    "book": "Pupil’s Book",
+    "printedPage": 28,
+    "lesson": "Grade 3 · Unit 1 · Lesson 9"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/source/pupil-book-page-29.png",
+    "source": "pupil-book-page-29.png",
+    "uploadedAs": "image-3.png",
+    "sha256": "3c59dbd29e6ac722bb5b0e40195af4864be818f39b58cb055558747e48c11041",
+    "bytes": 396322,
+    "size": [
+      732,
+      1039
+    ],
+    "book": "Pupil’s Book",
+    "printedPage": 29,
+    "lesson": "Grade 3 · Unit 1 · Lesson 9"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/source/workbook-page-27.png",
+    "source": "workbook-page-27.png",
+    "uploadedAs": "image-4.png",
+    "sha256": "eb7e1a7c376db501071612740347423ae25b5063243608a295efcca246c997d8",
+    "bytes": 344761,
+    "size": [
+      739,
+      1047
+    ],
+    "book": "Workbook",
+    "printedPage": 27,
+    "lesson": "Grade 3 · Unit 1 · Lesson 9"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/source/workbook-page-28.png",
+    "source": "workbook-page-28.png",
+    "uploadedAs": "image-5.png",
+    "sha256": "1ec106e325031fa89b4c1460308fea7fe47047f63040b36468873de81216b4be",
+    "bytes": 279415,
+    "size": [
+      739,
+      1026
+    ],
+    "book": "Workbook",
+    "printedPage": 28,
+    "lesson": "Grade 3 · Unit 1 · Lesson 9"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/source/workbook-page-29.png",
+    "source": "workbook-page-29.png",
+    "uploadedAs": "image-6.png",
+    "sha256": "1f0d2ebd40e099607ab7f06ea24ff6ef4b9578525ca1b8b0489c9f3e113b7ae9",
+    "bytes": 117701,
+    "size": [
+      708,
+      1015
+    ],
+    "book": "Workbook",
+    "printedPage": 29,
+    "lesson": "Grade 3 · Unit 1 · Lesson 9"
+  }
+]

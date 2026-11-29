@@ -25,7 +25,7 @@ test('every registered lesson has a Writing state; unrecorded lessons are not au
   assert.ok(states.filter(s => !Object.hasOwn(data.audited, s.slug)).every(s => s.state === 'Writing not yet audited'));
 });
 
-test('the seventy-nine documented exceptions cannot silently disappear or be combined', () => {
+test('the eighty-six documented exceptions cannot silently disappear or be combined', () => {
   const found = Object.entries(data.audited).flatMap(([slug, audit]) => audit.exceptions.map(e => `${slug}|${e.book}|${e.page}|${e.activity}`));
   assert.deepEqual(found, [
     "grade4-unit1-lesson1|Pupil's Book|3|Exercise 1 — Listen and number",
@@ -106,9 +106,16 @@ test('the seventy-nine documented exceptions cannot silently disappear or be com
     'grade5-unit1-lesson9|Workbook|31|Exercise 1 — Correct the mistake then match',
     'grade5-unit1-lesson9|Workbook|32|Exercise 3 — Listen and number',
     'grade5-unit1-lesson9|Workbook|32|Exercise 4 — Listen and choose',
-    'grade5-unit1-lesson9|Workbook|32|Exercise 7 — Listen and classify'
+    'grade5-unit1-lesson9|Workbook|32|Exercise 7 — Listen and classify',
+    'grade3-unit1-lesson9|Workbook|28|Exercise 3 — Read and write',
+    'grade3-unit1-lesson9|Workbook|28|Exercise 4 — Read and write',
+    'grade3-unit1-lesson9|Workbook|29|Exercise 5 — Read and reorder',
+    'grade3-unit1-lesson9|Workbook|29|Exercise 7 — Write',
+    'grade3-unit1-lesson10|Workbook|31|Exercise 3 — Look, read and write',
+    'grade3-unit1-lesson10|Workbook|31|Exercise 4 — Rewrite with a capital letter and a full stop',
+    'grade3-unit1-lesson10|Workbook|32|Exercise 5 — Write about yourself'
   ]);
-  assert.equal(run(data).reduce((n, s) => n + s.exceptions, 0), 79);
+  assert.equal(run(data).reduce((n, s) => n + s.exceptions, 0), 86);
 });
 
 test('invalid, duplicate, undocumented and unregistered records are rejected', () => {

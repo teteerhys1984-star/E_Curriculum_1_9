@@ -742,6 +742,74 @@
           "evidence": "grade5-unit1-lesson9-workbook.html"
         }
       ]
+    },
+    "grade3-unit1-lesson9": {
+      "activityCount": 4,
+      "inventory": "docs/grade3-unit1-lesson9/writing-inventory.md",
+      "exceptions": [
+        {
+          "book": "Workbook",
+          "page": 28,
+          "activity": "Exercise 3 — Read and write",
+          "reason": "The book prints no answer key. Three place names are completed from the printed first letters and the pictures.",
+          "handling": "Three response fields with a labelled inferred model; comparison only; no score.",
+          "evidence": "docs/grade3-unit1-lesson9/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 28,
+          "activity": "Exercise 4 — Read and write",
+          "reason": "The book prints no answer key. Each word is inferred from the sentence sense and the four-word bank, each word used once.",
+          "handling": "Four response fields with a labelled inferred model; comparison only; no score.",
+          "evidence": "docs/grade3-unit1-lesson9/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 29,
+          "activity": "Exercise 5 — Read and reorder",
+          "reason": "The book prints no answer key. The tiles fix the words, but the sentence order is inferred from the tiles and meaning.",
+          "handling": "Three response fields with a labelled inferred model; comparison only; no score.",
+          "evidence": "docs/grade3-unit1-lesson9/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 29,
+          "activity": "Exercise 7 — Write",
+          "reason": "The item is open and personal: pupils name their own places and preference. No official answer exists.",
+          "handling": "Five open fields; a labelled illustrative example that is not an official answer; answers vary; no score.",
+          "evidence": "docs/grade3-unit1-lesson9/writing-inventory.md"
+        }
+      ]
+    },
+    "grade3-unit1-lesson10": {
+      "activityCount": 4,
+      "inventory": "docs/grade3-unit1-lesson10/writing-inventory.md",
+      "exceptions": [
+        {
+          "book": "Workbook",
+          "page": 31,
+          "activity": "Exercise 3 — Look, read and write",
+          "reason": "Only item 1 is printed. Items 2–4 are inferred from the word bank and the pictures, each bank item used once.",
+          "handling": "Three response fields with a labelled inferred model; comparison only; no score.",
+          "evidence": "docs/grade3-unit1-lesson10/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 31,
+          "activity": "Exercise 4 — Rewrite with a capital letter and a full stop",
+          "reason": "The book prints no answer key. Only the capital letters and the full stops are added to the printed wording.",
+          "handling": "Three response fields with a labelled inferred model; comparison only; no score.",
+          "evidence": "docs/grade3-unit1-lesson10/writing-inventory.md"
+        },
+        {
+          "book": "Workbook",
+          "page": 32,
+          "activity": "Exercise 5 — Write about yourself",
+          "reason": "Every question is about the pupil, so no official answer exists and the answers vary.",
+          "handling": "Three open fields; labelled illustrative examples that are not official answers; no score.",
+          "evidence": "docs/grade3-unit1-lesson10/writing-inventory.md"
+        }
+      ]
     }
   }
 }

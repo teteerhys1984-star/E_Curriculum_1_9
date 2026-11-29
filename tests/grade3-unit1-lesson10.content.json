@@ -1,0 +1,182 @@
+{
+  "lesson": "grade3-unit1-lesson10",
+  "title": "Revision 2",
+  "sourceImages": [
+    {
+      "file": "assets/grade3-unit1-lesson10/source/pupil-book-page-30.png",
+      "sha256": "30615f59970a5cf5a27eefa51f9493f57f63c9ee542e5bc9f1edc0fa5b249485",
+      "size": [
+        756,
+        1035
+      ]
+    },
+    {
+      "file": "assets/grade3-unit1-lesson10/source/pupil-book-page-31.png",
+      "sha256": "3e749bbb7f031e6a037639e2f2ec85764e43fe3d3c98eff0d2e24d21abb92d9e",
+      "size": [
+        742,
+        1011
+      ]
+    },
+    {
+      "file": "assets/grade3-unit1-lesson10/source/pupil-book-page-32.png",
+      "sha256": "2255589c923e817fe36fddfd185d056817e09770acd68c4f6d9a41611d80a20d",
+      "size": [
+        747,
+        1006
+      ]
+    },
+    {
+      "file": "assets/grade3-unit1-lesson10/source/workbook-page-30.png",
+      "sha256": "9bb125b4bdca856e5ff37ff825a56c3ba471d3eaa54bd8201cad76c306c58bf2",
+      "size": [
+        759,
+        1042
+      ]
+    },
+    {
+      "file": "assets/grade3-unit1-lesson10/source/workbook-page-31.png",
+      "sha256": "1e2135dd6edf040ac4a54e1c68ad5bc39c2bbc59817448975cc4f1e90e2bd075",
+      "size": [
+        732,
+        1017
+      ]
+    },
+    {
+      "file": "assets/grade3-unit1-lesson10/source/workbook-page-32.png",
+      "sha256": "cb950eb5f75094b5da8b7a3f93dba4247fe8f6e7394251337df89c4aebed0870",
+      "size": [
+        753,
+        1030
+      ]
+    }
+  ],
+  "cropCount": 12,
+  "instructions": {
+    "pb-1": "1. Read then match.",
+    "pb-2": "2. Listen and tick \u2713.",
+    "pb-3": "3. Read and choose.",
+    "pb-4": "4. Listen and tick \u2713.",
+    "pb-5": "5. Listen and tick \u2713. Where do they like to go?",
+    "pb-6": "Project.",
+    "wb-1": "1. Read then match.",
+    "wb-2": "2. Choose the correct word.",
+    "wb-3": "3. Look, read and write.",
+    "wb-4": "4. Rewrite with a capital letter and a full stop.",
+    "wb-5": "5. Write about yourself.",
+    "wb-6": "6. Listen and sort the words according to the following sounds."
+  },
+  "printed": {
+    "pb-1-block": "What does Sally do every day? No, he doesn\u2019t. Does Tom like playing tennis? I\u2019d like to go to the beach. Do you prefer reading or watching TV? She brushes her teeth. Where would you like to go? I prefer reading.",
+    "pb-2-block": "Four numbered pairs of coloured clocks, two clocks in each pair, with one empty circle under each clock. The recording says which clock to tick.",
+    "pb-3-block": "1. Judi often plays tennis on (Sunday, sunday). 2. (he, He) sometimes rides his bike. 3. (Do, do) you like waterskiing? 4. I always play football with my friend (mike, Mike). 5. Where would you like to go(?, .)",
+    "pb-4-block": "A four-row table with the sounds gr, sl, cr, br; two pictures per row and one empty circle per picture.",
+    "pb-5-block": "A table to tick: rows restaurant, swimming pool, amusement park; columns Alex, Judi, Max.",
+    "pb-6-block": "Write a postcard to your friend. Printed postcard: Hello, Mike. What do you do on holiday? I often go to the amusement park. I like bumper cars but I don\u2019t like Ferris wheels.",
+    "wb-1-block": "Four sentences: 1. It\u2019s half past ten. 2. It\u2019s quarter to eight. 3. It\u2019s five o\u2019clock. 4. It\u2019s quarter past nine. Beside them, four clock faces without numbers.",
+    "wb-2-block": "1. I like (watch, watching) TV. 2. I don\u2019t like (listening, listen) to music. 3. He always (brush, brushes) his teeth. 4. We watch cartoons (at, in) half past six. 5. Do you like (playing, play) the guitar?",
+    "wb-3-block": "Word bank: listen to music, watch cartoons, brush his teeth, visit the museum. Four pictures with one printed answer He brushes his teeth. and three dotted answer lines.",
+    "wb-4-block": "1. he always goes to school 2. they play football on saturday 3. sally gets up at six o\u2019clock",
+    "wb-5-block": "1. What time do you get up? 2. What do you do every day? 3. Do you like playing the piano? Three dotted lines with no printed answer.",
+    "wb-6-block": "Word bank: brain, sleep, grapes, crayon, brother, green, slide, cream. Four jars labelled gr, sl, cr, br, each with two dotted lines."
+  },
+  "responseControls": {
+    "pupil-book": {
+      "select": 5
+    },
+    "workbook": {
+      "text": 17,
+      "select": 9
+    },
+    "test": {
+      "radio": 44,
+      "text": 4
+    }
+  },
+  "vocabulary": [
+    {
+      "english": "half past",
+      "arabic": "\u0648\u0627\u0644\u0646\u0635\u0641"
+    },
+    {
+      "english": "quarter past",
+      "arabic": "\u0648\u0627\u0644\u0631\u0628\u0639"
+    },
+    {
+      "english": "quarter to",
+      "arabic": "\u0625\u0644\u0627 \u0631\u0628\u0639\u0627\u064b"
+    },
+    {
+      "english": "o\u2019clock",
+      "arabic": "\u062a\u0645\u0627\u0645 \u0627\u0644\u0633\u0627\u0639\u0629"
+    },
+    {
+      "english": "museum",
+      "arabic": "\u0645\u062a\u062d\u0641"
+    },
+    {
+      "english": "library",
+      "arabic": "\u0645\u0643\u062a\u0628\u0629"
+    },
+    {
+      "english": "restaurant",
+      "arabic": "\u0645\u0637\u0639\u0645"
+    },
+    {
+      "english": "beach",
+      "arabic": "\u0634\u0627\u0637\u0626"
+    },
+    {
+      "english": "amusement park",
+      "arabic": "\u0645\u062a\u0646\u0632\u0647 \u0645\u0644\u0627\u0647\u064d"
+    },
+    {
+      "english": "brush his teeth",
+      "arabic": "\u064a\u0646\u0638\u0651\u0641 \u0623\u0633\u0646\u0627\u0646\u0647"
+    },
+    {
+      "english": "watch cartoons",
+      "arabic": "\u064a\u0634\u0627\u0647\u062f \u0627\u0644\u0631\u0633\u0648\u0645 \u0627\u0644\u0645\u062a\u062d\u0631\u0643\u0629"
+    },
+    {
+      "english": "listen to music",
+      "arabic": "\u064a\u0633\u062a\u0645\u0639 \u0625\u0644\u0649 \u0627\u0644\u0645\u0648\u0633\u064a\u0642\u0649"
+    },
+    {
+      "english": "get up",
+      "arabic": "\u064a\u0633\u062a\u064a\u0642\u0638"
+    },
+    {
+      "english": "postcard",
+      "arabic": "\u0628\u0637\u0627\u0642\u0629 \u0628\u0631\u064a\u062f\u064a\u0629"
+    },
+    {
+      "english": "grapes",
+      "arabic": "\u0639\u0646\u0628"
+    },
+    {
+      "english": "slide",
+      "arabic": "\u0632\u062d\u0644\u064a\u0642\u0629"
+    },
+    {
+      "english": "cream",
+      "arabic": "\u0643\u0631\u064a\u0645\u0629"
+    },
+    {
+      "english": "crayon",
+      "arabic": "\u0642\u0644\u0645 \u062a\u0644\u0648\u064a\u0646 \u0634\u0645\u0639\u064a"
+    },
+    {
+      "english": "brother",
+      "arabic": "\u0623\u062e"
+    },
+    {
+      "english": "brain",
+      "arabic": "\u062f\u0645\u0627\u063a"
+    }
+  ],
+  "vocabularyProvenance": "Arabic equivalents are standard dictionary meanings of the printed words, supplied as editorial support. Teacher review is recommended before classroom use.",
+  "vocabularyOmitted": [
+    "Names (Sally, Tom, Judi, Mike, Alex, Max) are not glossed as vocabulary."
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "lesson": "grade3-unit1-lesson9",
+  "title": "Places to Go",
+  "totalQuestions": 20,
+  "objectives": [
+    "asking-where",
+    "expressing-wish",
+    "prefer-question",
+    "place-vocabulary",
+    "ride-vocabulary",
+    "weekend-phrase",
+    "phonics-br",
+    "prefer-statement",
+    "writing-apostrophe"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "format": "multiple-choice",
+      "objective": "asking-where",
+      "prompt": "1. Which question asks a friend to choose a place for Saturday and Sunday?",
+      "evidence": "Where would you like to go? asks the other person to name a place.",
+      "objectiveLabel": "Asking \u201cWhere would you like to go?\u201d",
+      "options": [
+        "Where would you like to go?",
+        "Where you would like go?",
+        "Where like you to go?"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "format": "multiple-choice",
+      "objective": "expressing-wish",
+      "prompt": "2. Complete: I\u2019d \u2026\u2026\u2026 to visit the science museum on Friday.",
+      "evidence": "After I\u2019d we use like: I\u2019d like to visit.",
+      "objectiveLabel": "Saying what you would like to do with I\u2019d like to",
+      "options": [
+        "like",
+        "likes",
+        "liking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "format": "multiple-choice",
+      "objective": "prefer-question",
+      "prompt": "3. Complete the question: Do you prefer the zoo \u2026\u2026\u2026 the aquarium?",
+      "evidence": "Do you prefer A or B? uses or between the two places.",
+      "objectiveLabel": "Asking and answering \u201cDo you prefer \u2026 or \u2026?\u201d",
+      "options": [
+        "or",
+        "and",
+        "but"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "format": "multiple-choice",
+      "objective": "prefer-statement",
+      "prompt": "4. Two places are offered. Which sentence chooses the aquarium?",
+      "evidence": "I prefer the aquarium states the choice.",
+      "objectiveLabel": "Saying I prefer \u2026 about two places",
+      "options": [
+        "I prefer the aquarium.",
+        "I prefers the aquarium.",
+        "I prefer the zoo."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "format": "multiple-choice",
+      "objective": "place-vocabulary",
+      "prompt": "5. Your family wants to look at old pots and paintings indoors. Where do you go?",
+      "evidence": "A museum shows old objects and art.",
+      "objectiveLabel": "Naming places in the town and at the seaside",
+      "options": [
+        "the museum",
+        "the swimming pool",
+        "the beach"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q6",
+      "number": 6,
+      "format": "multiple-choice",
+      "objective": "place-vocabulary",
+      "prompt": "6. Where do children borrow story books to take home?",
+      "evidence": "The library lends books.",
+      "objectiveLabel": "Naming places in the town and at the seaside",
+      "options": [
+        "the library",
+        "the restaurant",
+        "the amusement park"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q7",
+      "number": 7,
+      "format": "multiple-choice",
+      "objective": "ride-vocabulary",
+      "prompt": "7. Which one goes round and round high in the air at a fair?",
+      "evidence": "The Ferris wheel turns high above the fair.",
+      "objectiveLabel": "Naming rides and activities at the amusement park",
+      "options": [
+        "the Ferris wheel",
+        "the bumper cars",
+        "the swimming pool"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q8",
+      "number": 8,
+      "format": "multiple-choice",
+      "objective": "ride-vocabulary",
+      "prompt": "8. In which ride do small cars knock gently into each other?",
+      "evidence": "Bumper cars bump into each other.",
+      "objectiveLabel": "Naming rides and activities at the amusement park",
+      "options": [
+        "the bumper cars",
+        "the Ferris wheel",
+        "the library"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q9",
+      "number": 9,
+      "format": "multiple-choice",
+      "objective": "weekend-phrase",
+      "prompt": "9. Complete: I go to the park \u2026\u2026\u2026 the weekend.",
+      "evidence": "The time phrase is at the weekend.",
+      "objectiveLabel": "Using the time phrase at the weekend",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "format": "multiple-choice",
+      "objective": "phonics-br",
+      "prompt": "10. Which pair of words both begins with the sound br?",
+      "evidence": "Bread and brain both start with br.",
+      "objectiveLabel": "Recognising the sound and spelling br",
+      "options": [
+        "bread and brain",
+        "bread and grapes",
+        "brain and cream"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "format": "multiple-choice",
+      "objective": "asking-where",
+      "prompt": "11. A classmate mentions a place they want to visit. Which question asks them to name it?",
+      "evidence": "Where would you like to go? asks for the place.",
+      "objectiveLabel": "Asking \u201cWhere would you like to go?\u201d",
+      "options": [
+        "Where would you like to go?",
+        "What would you like eat?",
+        "Who would you like go?"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "format": "multiple-choice",
+      "objective": "prefer-question",
+      "prompt": "12. Which answer fits: \u201cDo you prefer the beach or the park?\u201d",
+      "evidence": "I prefer the park. names the chosen place.",
+      "objectiveLabel": "Asking and answering \u201cDo you prefer \u2026 or \u2026?\u201d",
+      "options": [
+        "I prefer the park.",
+        "Yes, I do.",
+        "I like riding."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "format": "true-false",
+      "objective": "expressing-wish",
+      "prompt": "13. True or false: starting a sentence with \u201cI\u2019d like to \u2026\u201d is a polite way to say which place you want to visit.",
+      "evidence": "I\u2019d like to introduces a wish.",
+      "objectiveLabel": "Saying what you would like to do with I\u2019d like to",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "format": "true-false",
+      "objective": "weekend-phrase",
+      "prompt": "14. True or false: We say \u201cat the weekend\u201d, not \u201cin the weekend\u201d.",
+      "evidence": "The correct phrase is at the weekend.",
+      "objectiveLabel": "Using the time phrase at the weekend",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "format": "true-false",
+      "objective": "prefer-statement",
+      "prompt": "15. True or false: \u201cDo you prefer A or B?\u201d and \u201cI prefer B.\u201d answer each other.",
+      "evidence": "The pair asks for and gives a preference.",
+      "objectiveLabel": "Saying I prefer \u2026 about two places",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "format": "true-false",
+      "objective": "ride-vocabulary",
+      "prompt": "16. True or false: A swimming pool is a ride at the amusement park.",
+      "evidence": "A swimming pool is a place to swim, not a ride.",
+      "objectiveLabel": "Naming rides and activities at the amusement park",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "format": "short-answer",
+      "objective": "expressing-wish",
+      "prompt": "17. Write the missing word: I\u2019d \u2026\u2026\u2026 to ride the Ferris wheel. (one word)",
+      "evidence": "I\u2019d like to ride the Ferris wheel: I\u2019d is followed by like and then the verb.",
+      "objectiveLabel": "Saying what you would like to do with I\u2019d like to",
+      "accepted": [
+        "like"
+      ],
+      "correct": "like",
+      "wrongSample": "likes"
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "format": "short-answer",
+      "objective": "phonics-br",
+      "prompt": "18. Write one word from this lesson that begins with br and means the food we make toast from.",
+      "evidence": "Bread begins with br.",
+      "objectiveLabel": "Recognising the sound and spelling br",
+      "accepted": [
+        "bread"
+      ],
+      "correct": "bread",
+      "wrongSample": "brain"
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "format": "short-answer",
+      "objective": "prefer-question",
+      "prompt": "19. Write the missing word: Do you prefer the zoo \u2026\u2026\u2026 the park? (one word)",
+      "evidence": "The question uses or.",
+      "objectiveLabel": "Asking and answering \u201cDo you prefer \u2026 or \u2026?\u201d",
+      "accepted": [
+        "or"
+      ],
+      "correct": "or",
+      "wrongSample": "and"
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "format": "short-answer",
+      "objective": "writing-apostrophe",
+      "prompt": "20. Write the two-word short form of \u201cI would\u201d as one word.",
+      "evidence": "I would becomes the short form I\u2019d, with an apostrophe in place of would.",
+      "objectiveLabel": "Writing the short form I\u2019d and finishing a sentence with a full stop",
+      "accepted": [
+        "I\u2019d"
+      ],
+      "correct": "I\u2019d",
+      "wrongSample": "Id"
+    }
+  ]
+}

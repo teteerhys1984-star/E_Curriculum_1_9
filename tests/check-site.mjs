@@ -489,6 +489,8 @@ const teacherCounts = {
   'grade3-unit1-lesson6': '3 · 6 My Daily Routine',
   'grade3-unit1-lesson7': '3 · 7 TV Programmes',
   'grade3-unit1-lesson8': '3 · 8 Let’s Have Fun',
+  'grade3-unit1-lesson9': '3 · 9 Places to Go',
+  'grade3-unit1-lesson10': '3 · 10 Revision 2',
   'grade4-unit1-lesson1': '4 · 1 Nice to Meet You',
   'grade4-unit1-lesson2': '4 · 2 My Family',
   'grade4-unit1-lesson3': '4 · 3 Daily Routine',
@@ -547,11 +549,11 @@ for (const [slug, label] of Object.entries(teacherCounts)) {
   assert.equal(cells[4], 'None', `${label}: listening key must be reported as unavailable`);
 }
 assert.match(matrixRows.get('4 · 1 Nice to Meet You')[1], /Not published/, 'Grade 4 Lesson 1 must be listed as having no answer key');
-for (const label of ['3 · 1 Back to School', '3 · 2 School Subjects', '3 · 3 My Lovely School', '3 · 4 My Five Senses', '3 · 5 Revision 1', '4 · 2 My Family', '4 · 3 Daily Routine', '4 · 4 My House', '4 · 5 School Subjects', '4 · 6 Where I Live', '4 · 7 Hobbies and Interests', '4 · 8 Places in My Town', '4 · 9 Giving Directions', '4 · 10 My Computer', '5 · 1 At School', '5 · 2 Family', '5 · 3 Daily Routines', '5 · 4 The Five Senses', '5 · 5 Clothes', '5 · 6 Healthy Lifestyle', '5 · 7 Hobbies', '5 · 8 Inventions', '5 · 9 Music', '8 · 1 Future Plans', '8 · 2 School Challenges', '8 · 3 Let’s Discover', '8 · 4 Interesting Destinations', '8 · 5 Safety Online!']) {
+for (const label of ['3 · 1 Back to School', '3 · 2 School Subjects', '3 · 3 My Lovely School', '3 · 4 My Five Senses', '3 · 5 Revision 1', '3 · 9 Places to Go', '3 · 10 Revision 2', '4 · 2 My Family', '4 · 3 Daily Routine', '4 · 4 My House', '4 · 5 School Subjects', '4 · 6 Where I Live', '4 · 7 Hobbies and Interests', '4 · 8 Places in My Town', '4 · 9 Giving Directions', '4 · 10 My Computer', '5 · 1 At School', '5 · 2 Family', '5 · 3 Daily Routines', '5 · 4 The Five Senses', '5 · 5 Clothes', '5 · 6 Healthy Lifestyle', '5 · 7 Hobbies', '5 · 8 Inventions', '5 · 9 Music', '8 · 1 Future Plans', '8 · 2 School Challenges', '8 · 3 Let’s Discover', '8 · 4 Interesting Destinations', '8 · 5 Safety Online!']) {
   assert.match(matrixRows.get(label)[1], /^Published/, `${label}: must be listed as publishing an answer key`);
 }
 
-const anchoredKeys = ['grade3-unit1-lesson1', 'grade3-unit1-lesson2', 'grade3-unit1-lesson3', 'grade3-unit1-lesson4', 'grade3-unit1-lesson5', 'grade4-unit1-lesson2', 'grade4-unit1-lesson3', 'grade4-unit1-lesson4', 'grade4-unit1-lesson5', 'grade4-unit1-lesson6', 'grade5-unit1-lesson1', 'grade5-unit1-lesson2', 'grade5-unit1-lesson3', 'grade5-unit1-lesson4', 'grade5-unit1-lesson5', 'grade5-unit1-lesson6', 'grade5-unit1-lesson7', 'grade5-unit1-lesson8', 'grade5-unit1-lesson9', 'grade8-unit1-lesson1', 'grade8-unit1-lesson2', 'grade8-unit1-lesson3', 'grade8-unit1-lesson4', 'grade8-unit1-lesson5'];
+const anchoredKeys = ['grade3-unit1-lesson1', 'grade3-unit1-lesson2', 'grade3-unit1-lesson3', 'grade3-unit1-lesson4', 'grade3-unit1-lesson5', 'grade3-unit1-lesson9', 'grade3-unit1-lesson10', 'grade4-unit1-lesson2', 'grade4-unit1-lesson3', 'grade4-unit1-lesson4', 'grade4-unit1-lesson5', 'grade4-unit1-lesson6', 'grade5-unit1-lesson1', 'grade5-unit1-lesson2', 'grade5-unit1-lesson3', 'grade5-unit1-lesson4', 'grade5-unit1-lesson5', 'grade5-unit1-lesson6', 'grade5-unit1-lesson7', 'grade5-unit1-lesson8', 'grade5-unit1-lesson9', 'grade8-unit1-lesson1', 'grade8-unit1-lesson2', 'grade8-unit1-lesson3', 'grade8-unit1-lesson4', 'grade8-unit1-lesson5'];
 for (const slug of anchoredKeys) {
   assert.ok(teacherPage.includes(`href="${slug}-test.html#teacher-gate"`), `teacher-resources.html: ${slug} must deep-link its published key anchor`);
   const testHtml = read(`${slug}-test.html`);

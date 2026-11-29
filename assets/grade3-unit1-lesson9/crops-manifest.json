@@ -1,0 +1,197 @@
+[
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/pupil-book-page-27-listen-read.png",
+    "source": "assets/grade3-unit1-lesson9/source/pupil-book-page-27.png",
+    "box": [
+      30,
+      205,
+      725,
+      995
+    ],
+    "size": [
+      695,
+      790
+    ],
+    "sha256": "8b5ca7d79d2bca0a77c694e1422f6382815f7c6e8fefff1f9a2ced09d6f282b6"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/pupil-book-page-28-lets-learn.png",
+    "source": "assets/grade3-unit1-lesson9/source/pupil-book-page-28.png",
+    "box": [
+      55,
+      70,
+      700,
+      270
+    ],
+    "size": [
+      645,
+      200
+    ],
+    "sha256": "f3ecf8140a735a21b9da07431ac8519cae52e7e0998074ea8ac4ce9209462bac"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/pupil-book-page-28-listen-number.png",
+    "source": "assets/grade3-unit1-lesson9/source/pupil-book-page-28.png",
+    "box": [
+      25,
+      300,
+      720,
+      545
+    ],
+    "size": [
+      695,
+      245
+    ],
+    "sha256": "1e244fc2084bebcc3b3081877f68e75d688b1a022e6d796668ba6f907ef54946"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/pupil-book-page-28-ask-answer.png",
+    "source": "assets/grade3-unit1-lesson9/source/pupil-book-page-28.png",
+    "box": [
+      20,
+      545,
+      725,
+      1010
+    ],
+    "size": [
+      705,
+      465
+    ],
+    "sha256": "4cc30679a8c940af7ddd459085fc5f117dc80479fd04d1f07b3e618aa2c10c62"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/pupil-book-page-29-look-say.png",
+    "source": "assets/grade3-unit1-lesson9/source/pupil-book-page-29.png",
+    "box": [
+      25,
+      70,
+      700,
+      600
+    ],
+    "size": [
+      675,
+      530
+    ],
+    "sha256": "e3d398bf7e6fb33c7774e60ad00621d92178e74a6e5f34d2d5fa802a72e76390"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/pupil-book-page-29-sounds-br.png",
+    "source": "assets/grade3-unit1-lesson9/source/pupil-book-page-29.png",
+    "box": [
+      25,
+      590,
+      700,
+      1000
+    ],
+    "size": [
+      675,
+      410
+    ],
+    "sha256": "7e7a721c87f6a19599d7f158b4477fa5ed64182bf33841e57f2f97f34a22b481"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/workbook-page-27-listen-number.png",
+    "source": "assets/grade3-unit1-lesson9/source/workbook-page-27.png",
+    "box": [
+      30,
+      140,
+      720,
+      480
+    ],
+    "size": [
+      690,
+      340
+    ],
+    "sha256": "9ebd347021a4e4c2c9768a01741dfcdf4950623d9a09c991aad84a7cd2ef7dfc"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/workbook-page-27-tick-cross.png",
+    "source": "assets/grade3-unit1-lesson9/source/workbook-page-27.png",
+    "box": [
+      25,
+      475,
+      725,
+      1010
+    ],
+    "size": [
+      700,
+      535
+    ],
+    "sha256": "20e2f6e8c735ec5b57924109368ed5d2e98904f46484172f33b78070711ac047"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/workbook-page-28-read-write.png",
+    "source": "assets/grade3-unit1-lesson9/source/workbook-page-28.png",
+    "box": [
+      30,
+      40,
+      715,
+      535
+    ],
+    "size": [
+      685,
+      495
+    ],
+    "sha256": "c9a50ef60b3f39ae65b9e7c99b4763f9defd29ef9dd76b005bceb0f4499d7c82"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/workbook-page-28-read-write-2.png",
+    "source": "assets/grade3-unit1-lesson9/source/workbook-page-28.png",
+    "box": [
+      30,
+      530,
+      715,
+      915
+    ],
+    "size": [
+      685,
+      385
+    ],
+    "sha256": "04e5b80201968503e4de2e47247bf8f73f30a693493ed0e1512bbb5551f9998d"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/workbook-page-29-reorder.png",
+    "source": "assets/grade3-unit1-lesson9/source/workbook-page-29.png",
+    "box": [
+      25,
+      35,
+      690,
+      290
+    ],
+    "size": [
+      665,
+      255
+    ],
+    "sha256": "3db189c81c9566e806763572f777b0bd0af523c381419e200d69203aa5c44756"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/workbook-page-29-match.png",
+    "source": "assets/grade3-unit1-lesson9/source/workbook-page-29.png",
+    "box": [
+      25,
+      285,
+      690,
+      475
+    ],
+    "size": [
+      665,
+      190
+    ],
+    "sha256": "b01620859ac85c6b3b77d748b5715c082b364b7b280da7dbb7e8c01bfaea924d"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson9/crops/workbook-page-29-write.png",
+    "source": "assets/grade3-unit1-lesson9/source/workbook-page-29.png",
+    "box": [
+      25,
+      465,
+      690,
+      705
+    ],
+    "size": [
+      665,
+      240
+    ],
+    "sha256": "a150844b703b6a445ba4f4525998c6037966b00ff3e87c8daec93a1151eb8f2c"
+  }
+]

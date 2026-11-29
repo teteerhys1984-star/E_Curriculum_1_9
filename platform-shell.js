@@ -28,6 +28,8 @@
     'grade3-unit1-lesson6': { grade: 3, unit: 1, lesson: 6, title: 'My Daily Routine', bookLabel: "Pupil's Book", answerKey: true },
     'grade3-unit1-lesson7': { grade: 3, unit: 1, lesson: 7, title: 'TV Programmes', bookLabel: "Pupil's Book", answerKey: true },
     'grade3-unit1-lesson8': { grade: 3, unit: 1, lesson: 8, title: 'Let’s Have Fun', bookLabel: "Pupil's Book", answerKey: true },
+    'grade3-unit1-lesson9': { grade: 3, unit: 1, lesson: 9, title: 'Places to Go', bookLabel: "Pupil's Book", answerKey: true },
+    'grade3-unit1-lesson10': { grade: 3, unit: 1, lesson: 10, title: 'Revision 2', bookLabel: "Pupil's Book", answerKey: true },
     'grade4-unit1-lesson1': { grade: 4, unit: 1, lesson: 1, title: 'Nice to Meet You', bookLabel: "Pupil's Book", answerKey: false },
     'grade4-unit1-lesson2': { grade: 4, unit: 1, lesson: 2, title: 'My Family', bookLabel: "Pupil's Book", answerKey: true },
     'grade4-unit1-lesson3': { grade: 4, unit: 1, lesson: 3, title: 'Daily Routine', bookLabel: "Pupil's Book", answerKey: true },
