@@ -1,0 +1,310 @@
+{
+  "lesson": "grade3-unit1-lesson10",
+  "title": "Revision 2",
+  "totalQuestions": 20,
+  "objectives": [
+    "telling-time",
+    "third-person-s",
+    "like-ing",
+    "time-preposition",
+    "capital-letters",
+    "free-time-vocabulary",
+    "phonics-clusters",
+    "question-mark"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "format": "multiple-choice",
+      "objective": "telling-time",
+      "prompt": "1. Which words match a clock whose long hand points to 6 and whose short hand is between 2 and 3?",
+      "evidence": "Half past two has the long hand at 6.",
+      "objectiveLabel": "Telling the time with o\u2019clock, half past and quarter",
+      "options": [
+        "It\u2019s half past two.",
+        "It\u2019s two o\u2019clock.",
+        "It\u2019s quarter to two."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "format": "multiple-choice",
+      "objective": "telling-time",
+      "prompt": "2. Which words match a clock whose long hand points to 3 and whose short hand is just after 8?",
+      "evidence": "Quarter past eight has the long hand at 3.",
+      "objectiveLabel": "Telling the time with o\u2019clock, half past and quarter",
+      "options": [
+        "It\u2019s quarter past eight.",
+        "It\u2019s quarter to eight.",
+        "It\u2019s half past eight."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "format": "multiple-choice",
+      "objective": "telling-time",
+      "prompt": "3. How many minutes are there from seven o\u2019clock to half past seven?",
+      "evidence": "Half past seven is thirty minutes after seven.",
+      "objectiveLabel": "Telling the time with o\u2019clock, half past and quarter",
+      "options": [
+        "30 minutes",
+        "15 minutes",
+        "60 minutes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "format": "multiple-choice",
+      "objective": "third-person-s",
+      "prompt": "4. Complete: Nour \u2026\u2026\u2026 her teeth every morning.",
+      "evidence": "With she or a name we add -s: brushes.",
+      "objectiveLabel": "Using the present simple with he, she and names",
+      "options": [
+        "brushes",
+        "brush",
+        "brushing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "format": "multiple-choice",
+      "objective": "third-person-s",
+      "prompt": "5. Which sentence is correct about Karim?",
+      "evidence": "A name takes the -s form: plays.",
+      "objectiveLabel": "Using the present simple with he, she and names",
+      "options": [
+        "Karim plays tennis on Friday.",
+        "Karim play tennis on Friday.",
+        "Karim playing tennis on Friday."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q6",
+      "number": 6,
+      "format": "multiple-choice",
+      "objective": "like-ing",
+      "prompt": "6. Complete: I like \u2026\u2026\u2026 cartoons after school.",
+      "evidence": "After like we use the -ing form: watching.",
+      "objectiveLabel": "Using like with an -ing activity",
+      "options": [
+        "watching",
+        "watch",
+        "watches"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q7",
+      "number": 7,
+      "format": "multiple-choice",
+      "objective": "like-ing",
+      "prompt": "7. Complete the question: Do you like \u2026\u2026\u2026 to music?",
+      "evidence": "After like we use the -ing form: listening.",
+      "objectiveLabel": "Using like with an -ing activity",
+      "options": [
+        "listening",
+        "listen",
+        "listens"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q8",
+      "number": 8,
+      "format": "multiple-choice",
+      "objective": "time-preposition",
+      "prompt": "8. Complete: We eat breakfast \u2026\u2026\u2026 seven o\u2019clock.",
+      "evidence": "We use at before a clock time.",
+      "objectiveLabel": "Using the time preposition at",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q9",
+      "number": 9,
+      "format": "multiple-choice",
+      "objective": "capital-letters",
+      "prompt": "9. Which sentence has the correct capital letters?",
+      "evidence": "The sentence starts with a capital and Monday is a day.",
+      "objectiveLabel": "Writing capital letters for names, days and sentence starts",
+      "options": [
+        "We go swimming on Monday.",
+        "we go swimming on monday.",
+        "We go swimming on monday."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "format": "multiple-choice",
+      "objective": "phonics-clusters",
+      "prompt": "10. Which word begins with the sound gr?",
+      "evidence": "Grapes begins with gr.",
+      "objectiveLabel": "Recognising the beginning sounds gr, sl, cr and br",
+      "options": [
+        "grapes",
+        "slide",
+        "cream"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "format": "multiple-choice",
+      "objective": "free-time-vocabulary",
+      "prompt": "11. Where do you go to look at an old dinosaur skeleton?",
+      "evidence": "A museum shows old objects.",
+      "objectiveLabel": "Naming free-time activities and places",
+      "options": [
+        "the museum",
+        "the swimming pool",
+        "the park"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "format": "multiple-choice",
+      "objective": "question-mark",
+      "prompt": "12. Which sentence needs a question mark at the end?",
+      "evidence": "Where do you like to go asks a question.",
+      "objectiveLabel": "Finishing a question with a question mark",
+      "options": [
+        "Where do you like to go",
+        "I like playing the piano",
+        "He brushes his teeth"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "format": "true-false",
+      "objective": "telling-time",
+      "prompt": "13. True or false: At five o\u2019clock the long hand points to 12.",
+      "evidence": "O\u2019clock means the long hand is on 12.",
+      "objectiveLabel": "Telling the time with o\u2019clock, half past and quarter",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "format": "true-false",
+      "objective": "third-person-s",
+      "prompt": "14. True or false: We write \u201cShe brush her teeth.\u201d",
+      "evidence": "With she we write brushes.",
+      "objectiveLabel": "Using the present simple with he, she and names",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "format": "true-false",
+      "objective": "like-ing",
+      "prompt": "15. True or false: After like we can use the -ing form of the activity.",
+      "evidence": "I like playing uses playing after like.",
+      "objectiveLabel": "Using like with an -ing activity",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "format": "true-false",
+      "objective": "capital-letters",
+      "prompt": "16. True or false: Days of the week begin with a capital letter in English.",
+      "evidence": "Days such as Sunday are capitalised.",
+      "objectiveLabel": "Writing capital letters for names, days and sentence starts",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "format": "short-answer",
+      "objective": "telling-time",
+      "prompt": "17. Write the missing words: It\u2019s \u2026\u2026\u2026 \u2026\u2026\u2026 six. (the time is 6:30)",
+      "evidence": "6:30 is half past six.",
+      "objectiveLabel": "Telling the time with o\u2019clock, half past and quarter",
+      "accepted": [
+        "half past",
+        "half-past"
+      ],
+      "correct": "half past",
+      "wrongSample": "quarter past"
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "format": "short-answer",
+      "objective": "third-person-s",
+      "prompt": "18. Write the missing word: Hadi \u2026\u2026\u2026 his teeth every night. (brush)",
+      "evidence": "With he we add -es: brushes.",
+      "objectiveLabel": "Using the present simple with he, she and names",
+      "accepted": [
+        "brushes"
+      ],
+      "correct": "brushes",
+      "wrongSample": "brush"
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "format": "short-answer",
+      "objective": "phonics-clusters",
+      "prompt": "19. Write one word from this lesson that begins with br and means the part inside your head that helps you think.",
+      "evidence": "Brain begins with br.",
+      "objectiveLabel": "Recognising the beginning sounds gr, sl, cr and br",
+      "accepted": [
+        "brain"
+      ],
+      "correct": "brain",
+      "wrongSample": "bread"
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "format": "short-answer",
+      "objective": "question-mark",
+      "prompt": "20. Write this question correctly with a capital letter and a question mark: do you like playing the guitar",
+      "evidence": "A question starts with a capital letter and ends with a question mark: Do you like playing the guitar?",
+      "objectiveLabel": "Finishing a question with a question mark",
+      "accepted": [
+        "Do you like playing the guitar?"
+      ],
+      "correct": "Do you like playing the guitar?",
+      "wrongSample": "Do you like play the guitar?"
+    }
+  ]
+}

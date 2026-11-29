@@ -1,4 +1,4 @@
-// Grade 3 Unit 1 browser checks shared by Lessons 7 and 8: navigation, crops, vocabulary, the independent
+// Grade 3 Unit 1 browser checks shared by Lessons 7, 8, 9 and 10: navigation, crops, vocabulary, the independent
 // Lesson Test (scoring, persistence, reset, teacher gate), Workbook writing drafts and comparison, responsive
 // overflow and console health. Usage: node tests/grade3-lesson.browser.mjs <lesson> [full|writing]
 import assert from 'node:assert/strict';
@@ -11,7 +11,7 @@ import { chromium } from 'playwright';
 
 const lesson = process.argv[2];
 const mode = process.argv[3] || 'full';
-assert.ok(['7', '8'].includes(lesson), 'usage: grade3-lesson.browser.mjs <7|8> [full|writing]');
+assert.ok(['7', '8', '9', '10'].includes(lesson), 'usage: grade3-lesson.browser.mjs <7|8|9|10> [full|writing]');
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
 const base = `grade3-unit1-lesson${lesson}`;
@@ -70,13 +70,14 @@ try {
     assert.equal(await page.locator('nav.section-links a.section-link').count(), 5, 'menu: five section links');
     const prev = `grade3-unit1-lesson${Number(lesson) - 1}.html`;
     assert.ok(await page.locator(`a[href="${prev}"]`).count() > 0, `menu: previous lesson link ${prev}`);
-    if (lesson === '7') {
-      assert.ok(await page.locator('a[href="grade3-unit1-lesson8.html"]').count() >= 1, 'Lesson 7 links forward to the published Lesson 8');
+    if (lesson === '10') {
+      assert.equal(await page.locator('a[href="grade3-unit1-lesson11.html"]').count(), 0, 'Lesson 10 invents no later lesson');
+      assert.match(await page.locator('body').textContent(), /not yet published/i, 'Lesson 10 shows the honest next-lesson state');
     } else {
-      assert.equal(await page.locator('a[href="grade3-unit1-lesson9.html"]').count(), 0, 'Lesson 8 does not link to unpublished Lesson 9');
-      assert.match(await page.locator('body').textContent(), /not yet published/i, 'Lesson 8 shows the honest next-lesson state');
+      const next = `grade3-unit1-lesson${Number(lesson) + 1}.html`;
+      assert.ok(await page.locator(`a[href="${next}"]`).count() >= 1, `Lesson ${lesson} links forward to the published Lesson ${Number(lesson) + 1}`);
     }
-    pass('Menu and navigation', `Five section links, previous Lesson ${Number(lesson) - 1} link, ${lesson === '7' ? 'forward link to Lesson 8' : 'honest unpublished next-lesson state'}`);
+    pass('Menu and navigation', `Five section links, previous Lesson ${Number(lesson) - 1} link, ${lesson === '10' ? 'honest unpublished next-lesson state' : `forward link to Lesson ${Number(lesson) + 1}`}`);
 
     // 2. Pupil's Book and Workbook: every printed block visible, crops load, source pages carry alt text
     for (const [file, prefixId] of [[`${base}-pupil-book.html`, 'pb'], [`${base}-workbook.html`, 'wb']]) {

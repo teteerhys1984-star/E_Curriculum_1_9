@@ -1,0 +1,156 @@
+{
+  "lesson": "grade3-unit1-lesson9",
+  "title": "Places to Go",
+  "sourceImages": [
+    {
+      "file": "assets/grade3-unit1-lesson9/source/pupil-book-page-27.png",
+      "sha256": "c30f288419f2358b6044bdfd6de76172eed8b9e674c0f26a7b200227b7668924",
+      "size": [
+        751,
+        1057
+      ]
+    },
+    {
+      "file": "assets/grade3-unit1-lesson9/source/pupil-book-page-28.png",
+      "sha256": "a44babad637d2d5c02734ed926b440cffe5cf0492d5dd95b7e51a5d431039ed4",
+      "size": [
+        739,
+        1017
+      ]
+    },
+    {
+      "file": "assets/grade3-unit1-lesson9/source/pupil-book-page-29.png",
+      "sha256": "3c59dbd29e6ac722bb5b0e40195af4864be818f39b58cb055558747e48c11041",
+      "size": [
+        732,
+        1039
+      ]
+    },
+    {
+      "file": "assets/grade3-unit1-lesson9/source/workbook-page-27.png",
+      "sha256": "eb7e1a7c376db501071612740347423ae25b5063243608a295efcca246c997d8",
+      "size": [
+        739,
+        1047
+      ]
+    },
+    {
+      "file": "assets/grade3-unit1-lesson9/source/workbook-page-28.png",
+      "sha256": "1ec106e325031fa89b4c1460308fea7fe47047f63040b36468873de81216b4be",
+      "size": [
+        739,
+        1026
+      ]
+    },
+    {
+      "file": "assets/grade3-unit1-lesson9/source/workbook-page-29.png",
+      "sha256": "1f0d2ebd40e099607ab7f06ea24ff6ef4b9578525ca1b8b0489c9f3e113b7ae9",
+      "size": [
+        708,
+        1015
+      ]
+    }
+  ],
+  "cropCount": 13,
+  "instructions": {
+    "pb-1": "1. Listen and read.",
+    "pb-2": "2. Let\u2019s learn!",
+    "pb-3": "3. Listen and number the pictures.",
+    "pb-4": "4. Ask and answer.",
+    "pb-5": "5. Let\u2019s play. Look and say.",
+    "pb-6": "6. Listen to the following sounds and words, then repeat them.",
+    "wb-1": "1. Listen and number.",
+    "wb-2": "2. Look, read then tick (\u2713) or cross (\u2717).",
+    "wb-3": "3. Read and write.",
+    "wb-4": "4. Read and write.",
+    "wb-5": "5. Read and reorder.",
+    "wb-6": "6. Read and match.",
+    "wb-7": "7. Write."
+  },
+  "printed": {
+    "pb-1-block": "Where would you like to go at the weekend? I like swimming. I\u2019d like to go to the swimming pool. I\u2019d like to go to the amusement park. I like riding the Ferris wheel. Do you prefer the swimming pool or the amusement park? I prefer the amusement park. I can play bumper cars and have fun. I prefer the library. I like reading books.",
+    "pb-2-block": "I\u2019d like to go to the museum. Do you prefer the museum or the swimming pool? I prefer the museum.",
+    "pb-3-block": "Five pictures with one empty circle each: amusement park, Ferris wheel, swimming pool, museum, bumper cars. The recording gives the numbers.",
+    "pb-4-block": "Where would you like to go at the weekend? I\u2019d like to go to the restaurant. Do you prefer the restaurant or the amusement park? I prefer the amusement park. Four numbered picture pairs: 1 restaurant and swimming pool, 2 zoo and restaurant, 3 beach and park, 4 library and museum.",
+    "pb-5-block": "I\u2019d like to go to the park. I\u2019d like to ride my bike. Six numbered pictures: 1 park, 2 swimming pool, 3 restaurant, 4 museum, 5 swimming pool, 6 amusement park. A dice picture shows the game.",
+    "pb-6-block": "Sound: br. bread. brain.",
+    "wb-1-block": "Five pictures with one empty circle each: restaurant, park, amusement park, swimming pool, museum. The recording gives the numbers.",
+    "wb-2-block": "Four numbered pictures. Sentences: 1- I\u2019d like to go to the zoo. 2- I\u2019d like to go to the amusement park. 3- I\u2019d like to go to the swimming pool. 4- I\u2019d like to go to the beach.",
+    "wb-3-block": "Four pictures with printed gapped labels: 1- bumper cars 2- a \u2026\u2026\u2026\u2026\u2026 park 3- F\u2026\u2026\u2026\u2026\u2026 wheel 4- s\u2026\u2026\u2026\u2026\u2026 pool.",
+    "wb-4-block": "Word bank: like \u00b7 prefer \u00b7 Where \u00b7 or. 1- \u2026\u2026\u2026\u2026\u2026 would you like to go? 2- I\u2019d \u2026\u2026\u2026\u2026\u2026 to go to the beach. 3- Do you prefer the museum \u2026\u2026\u2026\u2026 the park? 4- I \u2026\u2026\u2026\u2026\u2026 the museum.",
+    "wb-5-block": "1- would Where you like to go? 2- you prefer or the beach Do the restaurant? 3- beach. I the prefer",
+    "wb-6-block": "1- I\u2019d like to go to the sea. a- I like animals. 2- I\u2019d like to go to the library. b- I like Science. 3- I\u2019d like to go to the zoo. c- I like swimming. 4- I\u2019d like to go to the laboratory. d- I like reading books.",
+    "wb-7-block": "Where would you like to go? 1- I\u2019d like to go to \u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026 2- Do you prefer \u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026 or \u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026 ? I \u2026\u2026\u2026\u2026\u2026\u2026\u2026 the \u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026 ."
+  },
+  "responseControls": {
+    "pupil-book": {},
+    "workbook": {
+      "text": 15,
+      "select": 8
+    },
+    "test": {
+      "radio": 44,
+      "text": 4
+    }
+  },
+  "vocabulary": [
+    {
+      "english": "amusement park",
+      "arabic": "\u0645\u062a\u0646\u0632\u0647 \u0645\u0644\u0627\u0647\u064d"
+    },
+    {
+      "english": "Ferris wheel",
+      "arabic": "\u0639\u062c\u0644\u0629 \u062f\u0648\u0651\u0627\u0631\u0629"
+    },
+    {
+      "english": "swimming pool",
+      "arabic": "\u0645\u0633\u0628\u062d"
+    },
+    {
+      "english": "museum",
+      "arabic": "\u0645\u062a\u062d\u0641"
+    },
+    {
+      "english": "bumper cars",
+      "arabic": "\u0633\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u062a\u0635\u0627\u062f\u0645"
+    },
+    {
+      "english": "park",
+      "arabic": "\u062d\u062f\u064a\u0642\u0629 \u0639\u0627\u0645\u0629"
+    },
+    {
+      "english": "restaurant",
+      "arabic": "\u0645\u0637\u0639\u0645"
+    },
+    {
+      "english": "beach",
+      "arabic": "\u0634\u0627\u0637\u0626"
+    },
+    {
+      "english": "library",
+      "arabic": "\u0645\u0643\u062a\u0628\u0629"
+    },
+    {
+      "english": "laboratory",
+      "arabic": "\u0645\u062e\u062a\u0628\u0631"
+    },
+    {
+      "english": "zoo",
+      "arabic": "\u062d\u062f\u064a\u0642\u0629 \u062d\u064a\u0648\u0627\u0646\u0627\u062a"
+    },
+    {
+      "english": "ride",
+      "arabic": "\u064a\u0631\u0643\u0628"
+    },
+    {
+      "english": "bread",
+      "arabic": "\u062e\u0628\u0632"
+    },
+    {
+      "english": "brain",
+      "arabic": "\u062f\u0645\u0627\u063a"
+    }
+  ],
+  "vocabularyProvenance": "Arabic equivalents are standard dictionary meanings of the printed words, supplied as editorial support. Teacher review is recommended before classroom use.",
+  "vocabularyOmitted": []
+}

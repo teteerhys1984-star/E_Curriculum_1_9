@@ -1,0 +1,182 @@
+[
+  {
+    "file": "assets/grade3-unit1-lesson10/crops/pupil-book-page-30-read-match.png",
+    "source": "assets/grade3-unit1-lesson10/source/pupil-book-page-30.png",
+    "box": [
+      55,
+      105,
+      720,
+      465
+    ],
+    "size": [
+      665,
+      360
+    ],
+    "sha256": "707527338b79e26408bfdc4540dfadf2908469c0764545d2f7479478545ba3c2"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson10/crops/pupil-book-page-30-listen-tick.png",
+    "source": "assets/grade3-unit1-lesson10/source/pupil-book-page-30.png",
+    "box": [
+      55,
+      450,
+      720,
+      985
+    ],
+    "size": [
+      665,
+      535
+    ],
+    "sha256": "feebab1579e91e54ab0b99878a9515bcd3446fb57b7f510c028ed948bf07db44"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson10/crops/pupil-book-page-31-read-choose.png",
+    "source": "assets/grade3-unit1-lesson10/source/pupil-book-page-31.png",
+    "box": [
+      55,
+      60,
+      700,
+      335
+    ],
+    "size": [
+      645,
+      275
+    ],
+    "sha256": "70589cb636611849943bdeaa9deb927eab291a9abd91fa98c43fc88472727f46"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson10/crops/pupil-book-page-31-listen-tick.png",
+    "source": "assets/grade3-unit1-lesson10/source/pupil-book-page-31.png",
+    "box": [
+      50,
+      335,
+      700,
+      905
+    ],
+    "size": [
+      650,
+      570
+    ],
+    "sha256": "a4e2b60dcfb745979889568b5e82ab46f35dc73be6aab49c3fe6a09577adf521"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson10/crops/pupil-book-page-32-listen-tick.png",
+    "source": "assets/grade3-unit1-lesson10/source/pupil-book-page-32.png",
+    "box": [
+      50,
+      100,
+      700,
+      435
+    ],
+    "size": [
+      650,
+      335
+    ],
+    "sha256": "38e2897cab22617f2dddd041a19d53d053d1f5ab6d8e3c65cd95d7c6ac3b365e"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson10/crops/pupil-book-page-32-project.png",
+    "source": "assets/grade3-unit1-lesson10/source/pupil-book-page-32.png",
+    "box": [
+      50,
+      430,
+      700,
+      950
+    ],
+    "size": [
+      650,
+      520
+    ],
+    "sha256": "d860d3f9544c14a53fe89732314c7ca1c64f16455828c6bb73f4fc9b40c73d33"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson10/crops/workbook-page-30-read-match.png",
+    "source": "assets/grade3-unit1-lesson10/source/workbook-page-30.png",
+    "box": [
+      60,
+      85,
+      725,
+      665
+    ],
+    "size": [
+      665,
+      580
+    ],
+    "sha256": "132229ecd984461dacc4a70ba3c994f8705360916448a9e006d4193539267233"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson10/crops/workbook-page-30-choose-word.png",
+    "source": "assets/grade3-unit1-lesson10/source/workbook-page-30.png",
+    "box": [
+      60,
+      660,
+      725,
+      995
+    ],
+    "size": [
+      665,
+      335
+    ],
+    "sha256": "40e4d37a58e3d9c2f2e75e396972d4ef2ec3e3a76925952c22d1c897ff79b0d5"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson10/crops/workbook-page-31-look-read-write.png",
+    "source": "assets/grade3-unit1-lesson10/source/workbook-page-31.png",
+    "box": [
+      60,
+      175,
+      700,
+      695
+    ],
+    "size": [
+      640,
+      520
+    ],
+    "sha256": "3c8ecab1348d5dcb87d879644b5fb9c951cf48f3f8dfa9a1876dedf69cd58d61"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson10/crops/workbook-page-31-rewrite.png",
+    "source": "assets/grade3-unit1-lesson10/source/workbook-page-31.png",
+    "box": [
+      60,
+      685,
+      700,
+      945
+    ],
+    "size": [
+      640,
+      260
+    ],
+    "sha256": "2052dfcf8cbe959a5c7f262880616048e0c724c776bd7be2d255d137d09e6a11"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson10/crops/workbook-page-32-write-about-yourself.png",
+    "source": "assets/grade3-unit1-lesson10/source/workbook-page-32.png",
+    "box": [
+      55,
+      35,
+      700,
+      405
+    ],
+    "size": [
+      645,
+      370
+    ],
+    "sha256": "d12885595e04b8081cc84eda156a24379b1b3b3cb9c4482a1c4ec6504dc7ee2d"
+  },
+  {
+    "file": "assets/grade3-unit1-lesson10/crops/workbook-page-32-sort-sounds.png",
+    "source": "assets/grade3-unit1-lesson10/source/workbook-page-32.png",
+    "box": [
+      55,
+      395,
+      700,
+      985
+    ],
+    "size": [
+      645,
+      590
+    ],
+    "sha256": "540659530f6d2c279113c156f23ab823848ead32ec86bb9b249342638495daef"
+  }
+]
