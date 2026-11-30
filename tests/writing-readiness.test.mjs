@@ -25,7 +25,7 @@ test('every registered lesson has a Writing state; unrecorded lessons are not au
   assert.ok(states.filter(s => !Object.hasOwn(data.audited, s.slug)).every(s => s.state === 'Writing not yet audited'));
 });
 
-test('the eighty-six documented exceptions cannot silently disappear or be combined', () => {
+test('the ninety-five documented exceptions cannot silently disappear or be combined', () => {
   const found = Object.entries(data.audited).flatMap(([slug, audit]) => audit.exceptions.map(e => `${slug}|${e.book}|${e.page}|${e.activity}`));
   assert.deepEqual(found, [
     "grade4-unit1-lesson1|Pupil's Book|3|Exercise 1 — Listen and number",
@@ -113,9 +113,18 @@ test('the eighty-six documented exceptions cannot silently disappear or be combi
     'grade3-unit1-lesson9|Workbook|29|Exercise 7 — Write',
     'grade3-unit1-lesson10|Workbook|31|Exercise 3 — Look, read and write',
     'grade3-unit1-lesson10|Workbook|31|Exercise 4 — Rewrite with a capital letter and a full stop',
-    'grade3-unit1-lesson10|Workbook|32|Exercise 5 — Write about yourself'
+    'grade3-unit1-lesson10|Workbook|32|Exercise 5 — Write about yourself',
+    "grade8-unit1-lesson6|Student's Book|41|Reading question 4 — funding",
+    "grade8-unit1-lesson6|Student's Book|41|Rewrite three sentences",
+    "grade8-unit1-lesson6|Student's Book|43|Zuckerberg biography",
+    "grade8-unit1-lesson6|Student's Book|44|Decode the giraffe message",
+    "grade8-unit1-lesson6|Student's Book|45|Project 3 school web page",
+    "grade8-unit1-lesson6|Student's Book|48|School-club post",
+    'grade8-unit1-lesson6|Workbook|25|Paragraph about social-media pages',
+    'grade8-unit1-lesson6|Workbook|27|Festival table',
+    'grade8-unit1-lesson6|Workbook|29|Special-day paragraph'
   ]);
-  assert.equal(run(data).reduce((n, s) => n + s.exceptions, 0), 86);
+  assert.equal(run(data).reduce((n, s) => n + s.exceptions, 0), 95);
 });
 
 test('invalid, duplicate, undocumented and unregistered records are rejected', () => {

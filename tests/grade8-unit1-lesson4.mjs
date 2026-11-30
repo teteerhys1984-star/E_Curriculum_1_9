@@ -199,7 +199,7 @@ assert.ok(lessons.includes(`href="${slug}.html"`), 'lessons.html Grade 8 Lesson 
 const home = read('index.html');
 assert.ok(home.includes(`href="${slug}.html"`), 'index.html directory entry');
 assert.ok(home.includes(`${curriculumTotals.lessons} verified lessons · ${curriculumTotals.pages} pages`), 'index.html totals');
-assert.match(home, /href="lessons\.html\?grade=8" data-curriculum-grade="8">[\s\S]*?<span class="badge badge-available">5 lessons ready<\/span>/, 'index.html Grade 8 badge belongs to the Grade 8 card');
+assert.match(home, /href="lessons\.html\?grade=8" data-curriculum-grade="8">[\s\S]*?<span class="badge badge-available">6 lessons ready<\/span>/, 'index.html Grade 8 badge belongs to the Grade 8 card');
 const teachers = read('teacher-resources.html');
 assert.ok(teachers.includes(`${curriculumTotals.lessons} lessons · ${curriculumTotals.pages} pages`), 'teacher-resources totals');
 assert.ok(teachers.includes(`href="${slug}-test.html#teacher-gate"`), 'teacher-resources key deep-link');

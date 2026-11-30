@@ -1,0 +1,638 @@
+[
+  {
+    "english": "convenient",
+    "arabic": "مناسب",
+    "kind": "printed",
+    "source": "Student’s Book p. 41 Key Words: suitable"
+  },
+  {
+    "english": "unique",
+    "arabic": "فريد",
+    "kind": "printed",
+    "source": "Student’s Book p. 41 Key Words: very special or unusual"
+  },
+  {
+    "english": "trade",
+    "arabic": "تجارة",
+    "kind": "printed",
+    "source": "Student’s Book p. 41 Key Words: selling and buying goods"
+  },
+  {
+    "english": "humble",
+    "arabic": "متواضع؛ بسيط ومفيد",
+    "kind": "printed",
+    "source": "Student’s Book p. 41 Key Words: simple but useful"
+  },
+  {
+    "english": "conveniently",
+    "arabic": "بشكل مناسب",
+    "kind": "printed",
+    "source": "Student’s Book p. 41 adverb of convenient"
+  },
+  {
+    "english": "brilliant",
+    "arabic": "رائع",
+    "kind": "printed",
+    "source": "Student’s Book p. 41 adjective table"
+  },
+  {
+    "english": "brilliantly",
+    "arabic": "ببراعة",
+    "kind": "printed",
+    "source": "Student’s Book p. 41 adverb of brilliant"
+  },
+  {
+    "english": "certain",
+    "arabic": "متأكد",
+    "kind": "printed",
+    "source": "Student’s Book p. 41 adjective table"
+  },
+  {
+    "english": "certainly",
+    "arabic": "بالتأكيد",
+    "kind": "printed",
+    "source": "Student’s Book p. 41 adverb of certain"
+  },
+  {
+    "english": "humbly",
+    "arabic": "بتواضع",
+    "kind": "printed",
+    "source": "Student’s Book p. 41 adverb of humble"
+  },
+  {
+    "english": "successful",
+    "arabic": "ناجح",
+    "kind": "printed",
+    "source": "Student’s Book p. 41 adjective table"
+  },
+  {
+    "english": "successfully",
+    "arabic": "بنجاح",
+    "kind": "printed",
+    "source": "Student’s Book p. 41 adverb of successful"
+  },
+  {
+    "english": "what",
+    "arabic": "ماذا",
+    "kind": "printed",
+    "source": "Student’s Book p. 42 and Workbook p. 24"
+  },
+  {
+    "english": "which",
+    "arabic": "أيّ",
+    "kind": "printed",
+    "source": "Student’s Book p. 42 and Workbook p. 24"
+  },
+  {
+    "english": "who",
+    "arabic": "مَن",
+    "kind": "printed",
+    "source": "Workbook p. 24: the doer of the action"
+  },
+  {
+    "english": "whom",
+    "arabic": "مَن (للمفعول به)",
+    "kind": "printed",
+    "source": "Workbook p. 24 Who(m)"
+  },
+  {
+    "english": "why",
+    "arabic": "لماذا",
+    "kind": "printed",
+    "source": "Workbook p. 24: reasons"
+  },
+  {
+    "english": "when",
+    "arabic": "متى",
+    "kind": "printed",
+    "source": "Workbook p. 24: time"
+  },
+  {
+    "english": "where",
+    "arabic": "أين",
+    "kind": "printed",
+    "source": "Workbook p. 24: places"
+  },
+  {
+    "english": "how",
+    "arabic": "كيف",
+    "kind": "printed",
+    "source": "Workbook p. 24: manner"
+  },
+  {
+    "english": "how much",
+    "arabic": "كم (لغير المعدود)",
+    "kind": "printed",
+    "source": "Workbook p. 24"
+  },
+  {
+    "english": "how many",
+    "arabic": "كم (للمعدود)",
+    "kind": "printed",
+    "source": "Workbook p. 24"
+  },
+  {
+    "english": "social media",
+    "arabic": "وسائل التواصل الاجتماعي",
+    "kind": "printed",
+    "source": "Workbook p. 23 word search, meaning 1"
+  },
+  {
+    "english": "communicate",
+    "arabic": "يتواصل؛ يوصل أفكاره",
+    "kind": "printed",
+    "source": "Workbook p. 23 word search, meaning 2"
+  },
+  {
+    "english": "population",
+    "arabic": "سكان",
+    "kind": "printed",
+    "source": "Workbook p. 23 word search, meaning 3"
+  },
+  {
+    "english": "worldwide",
+    "arabic": "في جميع أنحاء العالم",
+    "kind": "printed",
+    "source": "Workbook p. 23 word search, meaning 4"
+  },
+  {
+    "english": "format",
+    "arabic": "تنسيق؛ الشكل العام",
+    "kind": "printed",
+    "source": "Workbook p. 23 word search, meaning 5"
+  },
+  {
+    "english": "platform",
+    "arabic": "منصة",
+    "kind": "printed",
+    "source": "Workbook p. 23 word search, meaning 6"
+  },
+  {
+    "english": "expand",
+    "arabic": "يتوسع؛ يزداد",
+    "kind": "printed",
+    "source": "Workbook p. 23 word search, meaning 7"
+  },
+  {
+    "english": "message",
+    "arabic": "رسالة",
+    "kind": "printed",
+    "source": "Workbook p. 23 word search, meaning 8"
+  },
+  {
+    "english": "account",
+    "arabic": "حساب",
+    "kind": "printed",
+    "source": "Workbook p. 23 word search, meaning 9"
+  },
+  {
+    "english": "inspiration",
+    "arabic": "إلهام",
+    "kind": "printed",
+    "source": "Workbook p. 27: the reason why somebody creates something"
+  },
+  {
+    "english": "canopy",
+    "arabic": "مظلة قماشية",
+    "kind": "printed",
+    "source": "Workbook p. 27 canopies: covers made of cloth"
+  },
+  {
+    "english": "parade",
+    "arabic": "موكب",
+    "kind": "printed",
+    "source": "Workbook p. 27: a public celebration moving down the streets"
+  },
+  {
+    "english": "triumph",
+    "arabic": "انتصار",
+    "kind": "printed",
+    "source": "Workbook p. 27 printed definition: winning a championship"
+  },
+  {
+    "english": "dream",
+    "arabic": "حلم",
+    "kind": "additional",
+    "source": "Student’s Book p. 40 title and reading"
+  },
+  {
+    "english": "reality",
+    "arabic": "واقع",
+    "kind": "additional",
+    "source": "Student’s Book p. 40 unit title"
+  },
+  {
+    "english": "founder",
+    "arabic": "مؤسس",
+    "kind": "additional",
+    "source": "Student’s Book p. 40 Jeff Bezos"
+  },
+  {
+    "english": "online shopping",
+    "arabic": "التسوق عبر الإنترنت",
+    "kind": "additional",
+    "source": "Student’s Book p. 40"
+  },
+  {
+    "english": "customer",
+    "arabic": "زبون",
+    "kind": "additional",
+    "source": "Student’s Book p. 40"
+  },
+  {
+    "english": "industrialist",
+    "arabic": "رجل صناعة",
+    "kind": "additional",
+    "source": "Student’s Book p. 40"
+  },
+  {
+    "english": "strategy",
+    "arabic": "استراتيجية",
+    "kind": "additional",
+    "source": "Student’s Book p. 40"
+  },
+  {
+    "english": "personality",
+    "arabic": "شخصية",
+    "kind": "additional",
+    "source": "Student’s Book p. 40"
+  },
+  {
+    "english": "garage",
+    "arabic": "مرآب",
+    "kind": "additional",
+    "source": "Student’s Book p. 40"
+  },
+  {
+    "english": "risk",
+    "arabic": "مخاطرة",
+    "kind": "additional",
+    "source": "Student’s Book p. 40"
+  },
+  {
+    "english": "advice",
+    "arabic": "نصيحة",
+    "kind": "additional",
+    "source": "Student’s Book p. 40"
+  },
+  {
+    "english": "biography",
+    "arabic": "سيرة",
+    "kind": "additional",
+    "source": "Student’s Book p. 43"
+  },
+  {
+    "english": "co-found",
+    "arabic": "يشارك في التأسيس",
+    "kind": "additional",
+    "source": "Student’s Book p. 43 co-founding"
+  },
+  {
+    "english": "dormitory",
+    "arabic": "سكن جامعي",
+    "kind": "additional",
+    "source": "Student’s Book p. 43"
+  },
+  {
+    "english": "achievement",
+    "arabic": "إنجاز",
+    "kind": "additional",
+    "source": "Student’s Book p. 43"
+  },
+  {
+    "english": "memory",
+    "arabic": "ذاكرة",
+    "kind": "additional",
+    "source": "Student’s Book p. 44"
+  },
+  {
+    "english": "brain",
+    "arabic": "دماغ",
+    "kind": "additional",
+    "source": "Student’s Book p. 44"
+  },
+  {
+    "english": "oxygen",
+    "arabic": "أكسجين",
+    "kind": "additional",
+    "source": "Student’s Book p. 44"
+  },
+  {
+    "english": "muscle",
+    "arabic": "عضلة",
+    "kind": "additional",
+    "source": "Student’s Book p. 44"
+  },
+  {
+    "english": "journey",
+    "arabic": "رحلة",
+    "kind": "additional",
+    "source": "Unit plan and Project 3; the journeys list itself is not printed"
+  },
+  {
+    "english": "subscriber",
+    "arabic": "مشترك",
+    "kind": "additional",
+    "source": "Workbook p. 22"
+  },
+  {
+    "english": "channel",
+    "arabic": "قناة",
+    "kind": "additional",
+    "source": "Workbook p. 22 YouTube"
+  },
+  {
+    "english": "upload",
+    "arabic": "يرفع ملفًا",
+    "kind": "additional",
+    "source": "Workbook p. 22"
+  },
+  {
+    "english": "standalone",
+    "arabic": "مستقل",
+    "kind": "additional",
+    "source": "Workbook p. 22 Messenger"
+  },
+  {
+    "english": "newsletter",
+    "arabic": "نشرة",
+    "kind": "additional",
+    "source": "Workbook p. 22"
+  },
+  {
+    "english": "application",
+    "arabic": "تطبيق",
+    "kind": "additional",
+    "source": "Workbook p. 22"
+  },
+  {
+    "english": "content",
+    "arabic": "محتوى",
+    "kind": "additional",
+    "source": "Workbook p. 22"
+  },
+  {
+    "english": "festival",
+    "arabic": "مهرجان",
+    "kind": "additional",
+    "source": "Workbook p. 26"
+  },
+  {
+    "english": "lantern",
+    "arabic": "فانوس",
+    "kind": "additional",
+    "source": "Workbook p. 26"
+  },
+  {
+    "english": "balloon",
+    "arabic": "بالون",
+    "kind": "additional",
+    "source": "Workbook p. 26"
+  },
+  {
+    "english": "tradition",
+    "arabic": "تقليد",
+    "kind": "additional",
+    "source": "Workbook p. 26"
+  },
+  {
+    "english": "celebration",
+    "arabic": "احتفال",
+    "kind": "additional",
+    "source": "Workbook p. 26"
+  },
+  {
+    "english": "spring",
+    "arabic": "الربيع",
+    "kind": "additional",
+    "source": "Workbook p. 26 Holi"
+  },
+  {
+    "english": "summer camp",
+    "arabic": "مخيم صيفي",
+    "kind": "additional",
+    "source": "Student’s Book p. 46"
+  },
+  {
+    "english": "tent",
+    "arabic": "خيمة",
+    "kind": "additional",
+    "source": "Student’s Book p. 46"
+  },
+  {
+    "english": "lake",
+    "arabic": "بحيرة",
+    "kind": "additional",
+    "source": "Student’s Book p. 46: loch means lake"
+  },
+  {
+    "english": "cookery",
+    "arabic": "فن الطبخ",
+    "kind": "additional",
+    "source": "Student’s Book p. 46"
+  },
+  {
+    "english": "horse-riding",
+    "arabic": "ركوب الخيل",
+    "kind": "additional",
+    "source": "Student’s Book p. 46"
+  },
+  {
+    "english": "adjective",
+    "arabic": "صفة",
+    "kind": "additional",
+    "source": "Student’s Book p. 41 table"
+  },
+  {
+    "english": "adverb",
+    "arabic": "ظرف",
+    "kind": "additional",
+    "source": "Student’s Book p. 41 table"
+  },
+  {
+    "english": "question word",
+    "arabic": "أداة استفهام",
+    "kind": "additional",
+    "source": "Unit plan and Workbook p. 24"
+  },
+  {
+    "english": "linking word",
+    "arabic": "كلمة ربط",
+    "kind": "additional",
+    "source": "Unit plan: writing using linking words"
+  },
+  {
+    "english": "reported speech",
+    "arabic": "الكلام المنقول",
+    "kind": "additional",
+    "source": "Review 1 and Progress test completions"
+  },
+  {
+    "english": "second conditional",
+    "arabic": "الشرط الثاني",
+    "kind": "additional",
+    "source": "Review and Progress test if-clauses"
+  },
+  {
+    "english": "present perfect",
+    "arabic": "المضارع التام",
+    "kind": "additional",
+    "source": "Progress test: since, yet, just"
+  },
+  {
+    "english": "past simple",
+    "arabic": "الماضي البسيط",
+    "kind": "additional",
+    "source": "Review 1 verb forms"
+  },
+  {
+    "english": "have to",
+    "arabic": "يجب",
+    "kind": "additional",
+    "source": "Student’s Book p. 48"
+  },
+  {
+    "english": "carefully",
+    "arabic": "بحذر",
+    "kind": "additional",
+    "source": "Student’s Book p. 48 and Workbook p. 24"
+  },
+  {
+    "english": "modest",
+    "arabic": "متواضع",
+    "kind": "additional",
+    "source": "Student’s Book p. 41 item 3"
+  },
+  {
+    "english": "goalkeeper",
+    "arabic": "حارس مرمى",
+    "kind": "additional",
+    "source": "Student’s Book p. 41"
+  },
+  {
+    "english": "vitamin",
+    "arabic": "فيتامين",
+    "kind": "additional",
+    "source": "Student’s Book p. 41"
+  },
+  {
+    "english": "profile",
+    "arabic": "ملف شخصي",
+    "kind": "additional",
+    "source": "Student’s Book p. 43 listening item"
+  },
+  {
+    "english": "teenager",
+    "arabic": "مراهق",
+    "kind": "additional",
+    "source": "Student’s Book p. 43 poster title"
+  },
+  {
+    "english": "administrator",
+    "arabic": "مشرف الصفحة",
+    "kind": "additional",
+    "source": "Student’s Book p. 45"
+  },
+  {
+    "english": "invite",
+    "arabic": "يدعو",
+    "kind": "additional",
+    "source": "Student’s Book p. 45"
+  },
+  {
+    "english": "minibus",
+    "arabic": "حافلة صغيرة",
+    "kind": "additional",
+    "source": "Student’s Book p. 46"
+  },
+  {
+    "english": "barbecue",
+    "arabic": "حفلة شواء",
+    "kind": "additional",
+    "source": "Student’s Book p. 46"
+  },
+  {
+    "english": "campfire",
+    "arabic": "نار المخيم",
+    "kind": "additional",
+    "source": "Student’s Book p. 46"
+  },
+  {
+    "english": "texting",
+    "arabic": "مراسلة نصية",
+    "kind": "additional",
+    "source": "Student’s Book p. 46"
+  },
+  {
+    "english": "pollute",
+    "arabic": "يلوّث",
+    "kind": "additional",
+    "source": "Workbook p. 28"
+  },
+  {
+    "english": "abroad",
+    "arabic": "في الخارج",
+    "kind": "additional",
+    "source": "Workbook p. 28"
+  },
+  {
+    "english": "ceremony",
+    "arabic": "مراسم",
+    "kind": "additional",
+    "source": "Workbook p. 27 table heading"
+  },
+  {
+    "english": "cloth",
+    "arabic": "قماش",
+    "kind": "additional",
+    "source": "Workbook p. 27 definition of canopies"
+  },
+  {
+    "english": "championship",
+    "arabic": "بطولة",
+    "kind": "additional",
+    "source": "Workbook p. 27 definition of triumph"
+  },
+  {
+    "english": "reason",
+    "arabic": "سبب",
+    "kind": "additional",
+    "source": "Workbook p. 24 and p. 27"
+  },
+  {
+    "english": "countable",
+    "arabic": "معدود",
+    "kind": "additional",
+    "source": "Workbook p. 24 how many"
+  },
+  {
+    "english": "uncountable",
+    "arabic": "غير معدود",
+    "kind": "additional",
+    "source": "Workbook p. 24 how much"
+  },
+  {
+    "english": "object",
+    "arabic": "مفعول به",
+    "kind": "additional",
+    "source": "Workbook p. 24"
+  },
+  {
+    "english": "subject",
+    "arabic": "فاعل",
+    "kind": "additional",
+    "source": "Workbook p. 24"
+  },
+  {
+    "english": "manner",
+    "arabic": "طريقة",
+    "kind": "additional",
+    "source": "Workbook p. 24 how"
+  },
+  {
+    "english": "choice",
+    "arabic": "خيار",
+    "kind": "additional",
+    "source": "Workbook p. 24 which"
+  }
+]
