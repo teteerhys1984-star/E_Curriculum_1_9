@@ -810,6 +810,84 @@
           "evidence": "docs/grade3-unit1-lesson10/writing-inventory.md"
         }
       ]
+    },
+    "grade8-unit1-lesson6": {
+      "activityCount": 14,
+      "inventory": "docs/grade8-unit1-lesson6/writing-inventory.md",
+      "exceptions": [
+        {
+          "book": "Student's Book",
+          "page": 41,
+          "activity": "Reading question 4 — funding",
+          "reason": "The passage does not say whether funding the business was easy.",
+          "handling": "Open response with guidance that refuses an invented funding fact. Not scored.",
+          "evidence": "assets/grade8-unit1-lesson6/source/student-book-page-40.png"
+        },
+        {
+          "book": "Student's Book",
+          "page": 41,
+          "activity": "Rewrite three sentences",
+          "reason": "More than one faithful correction matches the reading.",
+          "handling": "Open fields and one labelled sample correction. Not scored as a unique sentence.",
+          "evidence": "assets/grade8-unit1-lesson6/source/student-book-page-41.png"
+        },
+        {
+          "book": "Student's Book",
+          "page": 43,
+          "activity": "Zuckerberg biography",
+          "reason": "The family line is printed as brothers2 / sisters2/ and the biography wording can vary.",
+          "handling": "Sample joins only the printed facts and does not repair the family line. It does not overwrite the pupil response.",
+          "evidence": "assets/grade8-unit1-lesson6/source/student-book-page-43.png"
+        },
+        {
+          "book": "Student's Book",
+          "page": 44,
+          "activity": "Decode the giraffe message",
+          "reason": "Applying the printed letter changes produces MAY L AND MYMO COME TO TEA?, which is not a clear question.",
+          "handling": "The mechanical reading is shown and the puzzle is not scored. No intended message is invented.",
+          "evidence": "assets/grade8-unit1-lesson6/source/student-book-page-44.png"
+        },
+        {
+          "book": "Student's Book",
+          "page": 45,
+          "activity": "Project 3 school web page",
+          "reason": "The project is a class design, so no single page is correct.",
+          "handling": "Planning fields with an illustrative example that is not the required design.",
+          "evidence": "assets/grade8-unit1-lesson6/source/student-book-page-45.png"
+        },
+        {
+          "book": "Student's Book",
+          "page": 48,
+          "activity": "School-club post",
+          "reason": "The post is about the pupil’s own club and event.",
+          "handling": "Open textarea and an illustrative post. Comparison does not replace the saved draft.",
+          "evidence": "assets/grade8-unit1-lesson6/source/student-book-page-48.png"
+        },
+        {
+          "book": "Workbook",
+          "page": 25,
+          "activity": "Paragraph about social-media pages",
+          "reason": "The paragraph is about pages the pupil follows.",
+          "handling": "Open textarea and an illustrative paragraph. Not scored.",
+          "evidence": "assets/grade8-unit1-lesson6/source/workbook-page-25.png"
+        },
+        {
+          "book": "Workbook",
+          "page": 27,
+          "activity": "Festival table",
+          "reason": "The Holi paragraph does not give a calendar date.",
+          "handling": "Guidance lists only printed facts and tells the pupil not to add a Holi date. Not scored.",
+          "evidence": "assets/grade8-unit1-lesson6/source/workbook-page-26.png"
+        },
+        {
+          "book": "Workbook",
+          "page": 29,
+          "activity": "Special-day paragraph",
+          "reason": "The paragraph is about the pupil’s own life.",
+          "handling": "Open textarea and an illustrative paragraph. Not scored.",
+          "evidence": "assets/grade8-unit1-lesson6/source/workbook-page-29.png"
+        }
+      ]
     }
   }
 }
