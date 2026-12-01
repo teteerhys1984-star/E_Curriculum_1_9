@@ -888,6 +888,28 @@
           "evidence": "assets/grade8-unit1-lesson6/source/workbook-page-29.png"
         }
       ]
+    },
+    "grade8-unit1-lesson7": {
+      "activityCount": 11,
+      "inventory": "docs/grade8-unit1-lesson7/writing-inventory.md",
+      "exceptions": [
+        {
+          "book": "Student's Book",
+          "page": 55,
+          "activity": "Exhibition A/B",
+          "reason": "A is heading-only and B has no word bank or unique key.",
+          "handling": "Optional planning aid labelled as website-created; adjective responses saved and not scored; illustrative guidance only.",
+          "evidence": "assets/grade8-unit1-lesson7/source/student-book-page-55.png"
+        },
+        {
+          "book": "Workbook",
+          "page": 33,
+          "activity": "Newspaper report",
+          "reason": "The response depends on a show the student watched.",
+          "handling": "Saved open draft with purpose guidance and labelled illustrative opening; no invented event facts or automatic grade.",
+          "evidence": "assets/grade8-unit1-lesson7/source/workbook-page-33.png"
+        }
+      ]
     }
   }
 }

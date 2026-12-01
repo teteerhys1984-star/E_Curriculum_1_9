@@ -20,7 +20,8 @@ permissions:
 jobs:
   source-and-browser-checks:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    # Whole-site browser/accessibility checks now traverse 187 pages plus lesson regressions.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -53,4 +54,5 @@ jobs:
             test-results/curriculum-consistency/
             test-results/c3-accessibility/
             test-results/c3-scoring/
+            test-results/grade8-unit1-lesson7/
           if-no-files-found: warn

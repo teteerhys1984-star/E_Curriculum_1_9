@@ -1,0 +1,542 @@
+[
+  {
+    "english": "cardigans",
+    "arabic": "سترات صوفية بأزرار أو سحّاب",
+    "source": "SB51 Key words",
+    "kind": "printed"
+  },
+  {
+    "english": "fringe",
+    "arabic": "غُرّة الشعر",
+    "source": "SB51 Key words",
+    "kind": "printed"
+  },
+  {
+    "english": "chatterbox",
+    "arabic": "شخص كثير الكلام",
+    "source": "SB51 Key words",
+    "kind": "printed"
+  },
+  {
+    "english": "good-looking",
+    "arabic": "حسن المظهر",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "fair",
+    "arabic": "أشقر أو فاتح اللون (للشعر)",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "straight",
+    "arabic": "مستقيم (للشعر)",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "round face",
+    "arabic": "وجه مستدير",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "elegant",
+    "arabic": "أنيق",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "smart",
+    "arabic": "ذكي",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "generous",
+    "arabic": "كريم",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "helpful",
+    "arabic": "متعاون",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "sense of humor",
+    "arabic": "حسّ الفكاهة",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "niece",
+    "arabic": "ابنة الأخ أو الأخت",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "bright",
+    "arabic": "لامع",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "shy",
+    "arabic": "خجول",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "lovely",
+    "arabic": "جميل",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "flowery",
+    "arabic": "مُزَيَّن بالزهور",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "girlish",
+    "arabic": "بَناتيّ",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "older",
+    "arabic": "أكبر سنّاً",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "taller",
+    "arabic": "أطول",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "height",
+    "arabic": "الطول",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "body build",
+    "arabic": "بنية الجسم",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "skin",
+    "arabic": "البشرة",
+    "source": "SB50–52",
+    "kind": "additional"
+  },
+  {
+    "english": "syllable",
+    "arabic": "مقطع صوتي",
+    "source": "SB53",
+    "kind": "additional"
+  },
+  {
+    "english": "notebook",
+    "arabic": "دفتر",
+    "source": "SB53",
+    "kind": "additional"
+  },
+  {
+    "english": "pencil",
+    "arabic": "قلم رصاص",
+    "source": "SB53",
+    "kind": "additional"
+  },
+  {
+    "english": "sandwich",
+    "arabic": "شطيرة",
+    "source": "SB53",
+    "kind": "additional"
+  },
+  {
+    "english": "rabbit",
+    "arabic": "أرنب",
+    "source": "SB53",
+    "kind": "additional"
+  },
+  {
+    "english": "dolphin",
+    "arabic": "دلفين",
+    "source": "SB53",
+    "kind": "additional"
+  },
+  {
+    "english": "compare",
+    "arabic": "يقارن",
+    "source": "SB image 5, visible labels",
+    "kind": "additional"
+  },
+  {
+    "english": "contrast",
+    "arabic": "يبيّن الاختلاف",
+    "source": "SB image 5, visible labels",
+    "kind": "additional"
+  },
+  {
+    "english": "funny",
+    "arabic": "مضحك",
+    "source": "SB image 5, visible labels",
+    "kind": "additional"
+  },
+  {
+    "english": "inquisitive",
+    "arabic": "فضوليّ",
+    "source": "SB image 5, visible labels",
+    "kind": "additional"
+  },
+  {
+    "english": "wise",
+    "arabic": "حكيم",
+    "source": "SB image 5, visible labels",
+    "kind": "additional"
+  },
+  {
+    "english": "angry",
+    "arabic": "غاضب",
+    "source": "SB image 5, visible labels",
+    "kind": "additional"
+  },
+  {
+    "english": "hysterical",
+    "arabic": "هستيريّ أو شديد الانفعال",
+    "source": "SB image 5, visible labels",
+    "kind": "additional"
+  },
+  {
+    "english": "bossy",
+    "arabic": "متسلّط",
+    "source": "SB image 5, visible labels",
+    "kind": "additional"
+  },
+  {
+    "english": "exhibition",
+    "arabic": "معرض",
+    "source": "SB55",
+    "kind": "additional"
+  },
+  {
+    "english": "fair (event)",
+    "arabic": "معرض أو سوق موسميّ",
+    "source": "SB55",
+    "kind": "additional"
+  },
+  {
+    "english": "agricultural",
+    "arabic": "زراعيّ",
+    "source": "SB55",
+    "kind": "additional"
+  },
+  {
+    "english": "exhibits",
+    "arabic": "معروضات",
+    "source": "SB55",
+    "kind": "additional"
+  },
+  {
+    "english": "radish",
+    "arabic": "فجل",
+    "source": "SB55",
+    "kind": "additional"
+  },
+  {
+    "english": "blacksmith",
+    "arabic": "حدّاد",
+    "source": "SB55",
+    "kind": "additional"
+  },
+  {
+    "english": "carpenter",
+    "arabic": "نجّار",
+    "source": "SB55",
+    "kind": "additional"
+  },
+  {
+    "english": "statues",
+    "arabic": "تماثيل",
+    "source": "SB55",
+    "kind": "additional"
+  },
+  {
+    "english": "hand-made",
+    "arabic": "مصنوع يدويّاً",
+    "source": "SB55",
+    "kind": "additional"
+  },
+  {
+    "english": "appreciated",
+    "arabic": "نال الاستحسان",
+    "source": "SB55",
+    "kind": "additional"
+  },
+  {
+    "english": "suspect",
+    "arabic": "مشتبه به",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "accident",
+    "arabic": "حادث",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "actress",
+    "arabic": "ممثّلة",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "conquer",
+    "arabic": "يتغلّب على أو يغزو",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "inspires",
+    "arabic": "يُلهم",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "registered",
+    "arabic": "مُسجَّل",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "applies",
+    "arabic": "يضع أو يدهن",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "homemade",
+    "arabic": "مصنوع في المنزل",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "ingredients",
+    "arabic": "مكوّنات",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "participate",
+    "arabic": "يشارك",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "advantages",
+    "arabic": "مزايا",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "suitable",
+    "arabic": "مناسب",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "occasionally",
+    "arabic": "أحياناً",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "prevent",
+    "arabic": "يمنع",
+    "source": "WB30–31",
+    "kind": "additional"
+  },
+  {
+    "english": "ambitious",
+    "arabic": "طموح",
+    "source": "WB32",
+    "kind": "additional"
+  },
+  {
+    "english": "colourful",
+    "arabic": "زاهٍ بالألوان",
+    "source": "WB32",
+    "kind": "additional"
+  },
+  {
+    "english": "comfortable",
+    "arabic": "مريح",
+    "source": "WB32",
+    "kind": "additional"
+  },
+  {
+    "english": "intelligent",
+    "arabic": "ذكي",
+    "source": "WB32",
+    "kind": "additional"
+  },
+  {
+    "english": "narrow",
+    "arabic": "ضيّق",
+    "source": "WB32",
+    "kind": "additional"
+  },
+  {
+    "english": "quieter",
+    "arabic": "أكثر هدوءاً",
+    "source": "WB32",
+    "kind": "additional"
+  },
+  {
+    "english": "better",
+    "arabic": "أفضل",
+    "source": "WB32",
+    "kind": "additional"
+  },
+  {
+    "english": "worse",
+    "arabic": "أسوأ",
+    "source": "WB32",
+    "kind": "additional"
+  },
+  {
+    "english": "farther / further",
+    "arabic": "أبعد",
+    "source": "WB32",
+    "kind": "additional"
+  },
+  {
+    "english": "serious",
+    "arabic": "جادّ",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "honest",
+    "arabic": "صادق",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "exhausted",
+    "arabic": "مُنهَك",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "attractive",
+    "arabic": "جذّاب",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "scared",
+    "arabic": "خائف",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "prettier",
+    "arabic": "أجمل",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "modest",
+    "arabic": "محتشم أو متواضع",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "handsome",
+    "arabic": "وسيم",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "mild",
+    "arabic": "لطيف أو هادئ الطبع",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "younger",
+    "arabic": "أصغر سنّاً",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "mature",
+    "arabic": "ناضج",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "natural",
+    "arabic": "طبيعيّ",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "nervous",
+    "arabic": "متوتّر",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "embarrassed",
+    "arabic": "مُحرَج",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "cute",
+    "arabic": "لطيف",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "muscular",
+    "arabic": "مفتول العضلات",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "full-bodied",
+    "arabic": "ممتلئ الجسم",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "tracksuit",
+    "arabic": "بدلة رياضية",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "report",
+    "arabic": "تقرير",
+    "source": "WB33",
+    "kind": "additional"
+  },
+  {
+    "english": "purpose",
+    "arabic": "هدف",
+    "source": "WB33",
+    "kind": "additional"
+  }
+]

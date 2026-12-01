@@ -1,0 +1,18 @@
+{
+  "slug": "grade8-unit1-lesson7",
+  "title": "Ideal Beauty",
+  "grade": 8,
+  "routeUnit": 1,
+  "printedModule": 4,
+  "printedUnit": 7,
+  "studentBook": { "images": [1, 2, 3, 4, 5, 6], "verifiedPages": [50, 51, 52, 53, 55], "unnumberedImage": 5 },
+  "workbook": { "images": [7, 8, 9, 10], "verifiedPages": [30, 31, 32, 33] },
+  "objectives": ["Describe family members and appearance", "Distinguish personality and clothing descriptions", "Use comparative adjectives, including irregular forms", "Count one and two syllables", "Read descriptive profiles for detail", "Describe an exhibition", "Write a newspaper fashion-show report with a stated purpose"],
+  "audioSupplied": false,
+  "responseForms": 21,
+  "assessment": { "kind": "independent editorial", "questions": 14, "audioDependentQuestions": 0 },
+  "sourceManifest": "source-manifest.json",
+  "vocabularyAudit": "vocabulary-audit.json",
+  "sourceAudit": "docs/grade8-unit1-lesson7-source-audit.md",
+  "writingInventory": "docs/grade8-unit1-lesson7/writing-inventory.md"
+}
