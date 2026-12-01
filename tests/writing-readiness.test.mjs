@@ -25,7 +25,7 @@ test('every registered lesson has a Writing state; unrecorded lessons are not au
   assert.ok(states.filter(s => !Object.hasOwn(data.audited, s.slug)).every(s => s.state === 'Writing not yet audited'));
 });
 
-test('the ninety-five documented exceptions cannot silently disappear or be combined', () => {
+test('the ninety-seven documented exceptions cannot silently disappear or be combined', () => {
   const found = Object.entries(data.audited).flatMap(([slug, audit]) => audit.exceptions.map(e => `${slug}|${e.book}|${e.page}|${e.activity}`));
   assert.deepEqual(found, [
     "grade4-unit1-lesson1|Pupil's Book|3|Exercise 1 — Listen and number",
@@ -122,9 +122,11 @@ test('the ninety-five documented exceptions cannot silently disappear or be comb
     "grade8-unit1-lesson6|Student's Book|48|School-club post",
     'grade8-unit1-lesson6|Workbook|25|Paragraph about social-media pages',
     'grade8-unit1-lesson6|Workbook|27|Festival table',
-    'grade8-unit1-lesson6|Workbook|29|Special-day paragraph'
+    'grade8-unit1-lesson6|Workbook|29|Special-day paragraph',
+    "grade8-unit1-lesson7|Student's Book|55|Exhibition A/B",
+    'grade8-unit1-lesson7|Workbook|33|Newspaper report'
   ]);
-  assert.equal(run(data).reduce((n, s) => n + s.exceptions, 0), 95);
+  assert.equal(run(data).reduce((n, s) => n + s.exceptions, 0), 97);
 });
 
 test('invalid, duplicate, undocumented and unregistered records are rejected', () => {

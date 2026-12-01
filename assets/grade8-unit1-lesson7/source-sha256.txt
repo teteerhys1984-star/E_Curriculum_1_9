@@ -1,0 +1,10 @@
+e00e629ce2c87ad15b73c7e82a9341c836c51fa9b58bf38d947a3bafba6c40cc  assets/grade8-unit1-lesson7/source/student-book-page-50.png
+82013eb03e134482ecf6829d3decd38f51473bd19f988cf0fbde2d55817cc618  assets/grade8-unit1-lesson7/source/student-book-page-51.png
+5caf886be8c95c3116944fffdcf3f9804e3a787d642b06699c8e4ebe891e8954  assets/grade8-unit1-lesson7/source/student-book-page-52.png
+5bf28b59f2e2f999025785da77ed8c755e241983f0e6101bac41db73ba2a3436  assets/grade8-unit1-lesson7/source/student-book-page-53.png
+212b863744c3fd004bd7dc433db7e27f424d204278c82c74eb4f52434d0fca94  assets/grade8-unit1-lesson7/source/student-book-image-5.png
+fd8215dbb982c6b43252548330d37d3daea0fdccc399c5ebc403d9ecbe53ad81  assets/grade8-unit1-lesson7/source/student-book-page-55.png
+b506d5fd8b276ccdfa6bc2a4296f8b697153a81ee242cb36aa0059fadf24a8cb  assets/grade8-unit1-lesson7/source/workbook-page-30.png
+11d127c8db73c5ddaf23f86a874cb4fe0a90fe5ab6073a34b74270d3cd2cdebd  assets/grade8-unit1-lesson7/source/workbook-page-31.png
+618f47da79c5768855b944fed5c65b91e657e6c977cf0d3ff001515782b79b5d  assets/grade8-unit1-lesson7/source/workbook-page-32.png
+34d27c4570d622b8f0ee42d2ebe524d5edd1397cdaf152083ec315a378e8420a  assets/grade8-unit1-lesson7/source/workbook-page-33.png
