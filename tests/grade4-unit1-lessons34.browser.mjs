@@ -196,7 +196,7 @@ try {
   assert.equal(await page.locator('#available-tests-links a').count(), 9, 'Grade 5 exposes all nine individual Lesson Tests');
   assert.doesNotMatch(await page.locator('#status-pills').innerText(), /7 of 5/);
   await go('round-tests.html?grade=8');
-  assert.equal(await page.locator('#available-tests-links a').count(), 7, 'Grade 8 exposes all seven published lesson tests');
+  assert.equal(await page.locator('#available-tests-links a').count(), 8, 'Grade 8 exposes all eight published lesson tests');
   pass('Round-test directory lists all published individual tests without claiming an unpublished cumulative test');
 
   const pageFiles = [

@@ -1,0 +1,132 @@
+[
+  {
+    "upload": "image-1.png",
+    "book": "Student’s Book",
+    "page": 56,
+    "file": "assets/grade8-unit1-lesson8/source/student-book-page-56.png",
+    "width": 762,
+    "height": 1042,
+    "bytes": 708653,
+    "sha256": "882ed1a13ba73f6e79e377e894424f112a5547442dee3abed9cc9e6ed45f2378"
+  },
+  {
+    "upload": "image-2.png",
+    "book": "Student’s Book",
+    "page": 57,
+    "file": "assets/grade8-unit1-lesson8/source/student-book-page-57.png",
+    "width": 739,
+    "height": 1033,
+    "bytes": 414521,
+    "sha256": "c07f0d502e8c8bbf69f4d37510d258af81884bb0e5cd9b1e080e35368b605f7c"
+  },
+  {
+    "upload": "image-3.png",
+    "book": "Student’s Book",
+    "page": 58,
+    "file": "assets/grade8-unit1-lesson8/source/student-book-page-58.png",
+    "width": 759,
+    "height": 1045,
+    "bytes": 458276,
+    "sha256": "f58d3b0b5d8fccb336408b54d9403549f6b56bc782c9f23021bc14de951cf3b0"
+  },
+  {
+    "upload": "image-4.png",
+    "book": "Student’s Book",
+    "page": 59,
+    "file": "assets/grade8-unit1-lesson8/source/student-book-page-59.png",
+    "width": 750,
+    "height": 1053,
+    "bytes": 593899,
+    "sha256": "3f41e7900acba53fce3e2c914d881c39418218bb60b474543e4f6ec9e975508a"
+  },
+  {
+    "upload": "image-5.png",
+    "book": "Student’s Book",
+    "page": 60,
+    "file": "assets/grade8-unit1-lesson8/source/student-book-page-60.png",
+    "width": 750,
+    "height": 1050,
+    "bytes": 622945,
+    "sha256": "79032fba2ed61c929e189bbdf5be04cc1a59eb84611aa65256f2b3dd2f1f3a4e"
+  },
+  {
+    "upload": "image-6.png",
+    "book": "Student’s Book",
+    "page": 61,
+    "file": "assets/grade8-unit1-lesson8/source/student-book-page-61.png",
+    "width": 751,
+    "height": 1045,
+    "bytes": 441727,
+    "sha256": "78dbd742179674b5e7c535f3ac5cd0c09b35d74884271b57d21083dc3ad80880"
+  },
+  {
+    "upload": "image-7.png",
+    "book": "Student’s Book",
+    "page": 62,
+    "file": "assets/grade8-unit1-lesson8/source/student-book-page-62.png",
+    "width": 742,
+    "height": 1036,
+    "bytes": 693385,
+    "sha256": "8f704a6be8af4d8a830064a2062f6b9f6dd72ff092d2b247796f5c9b3d61c2a5"
+  },
+  {
+    "upload": "image-8.png",
+    "book": "Student’s Book",
+    "page": 63,
+    "file": "assets/grade8-unit1-lesson8/source/student-book-page-63.png",
+    "width": 757,
+    "height": 1041,
+    "bytes": 562594,
+    "sha256": "1747c7142f4ee1bf47b8b6a5bae95d4b5c1b501c4d7560cbca20a97d1e3671f2"
+  },
+  {
+    "upload": "image-9.png",
+    "book": "Student’s Book",
+    "page": 64,
+    "file": "assets/grade8-unit1-lesson8/source/student-book-page-64.png",
+    "width": 747,
+    "height": 1054,
+    "bytes": 743798,
+    "sha256": "e781c1f5c950e5cc3dfabc155eaa7f5a65a6e4630fcb8b119469fb6a597a6d30"
+  },
+  {
+    "upload": "image-10.png",
+    "book": "Workbook",
+    "page": 34,
+    "file": "assets/grade8-unit1-lesson8/source/workbook-page-34.png",
+    "width": 766,
+    "height": 1029,
+    "bytes": 926892,
+    "sha256": "88e35e8097f78524e860ae0e1849192c32a679caf18c33bb18f913b4baa76380"
+  },
+  {
+    "upload": "image-11.png",
+    "book": "Workbook",
+    "page": 35,
+    "file": "assets/grade8-unit1-lesson8/source/workbook-page-35.png",
+    "width": 751,
+    "height": 1038,
+    "bytes": 362536,
+    "sha256": "b92ea94205fd8b5ca2901f0f1e9832b4238cc431a771f23327132e6750f881f3"
+  },
+  {
+    "upload": "image-12.png",
+    "book": "Workbook",
+    "page": 36,
+    "file": "assets/grade8-unit1-lesson8/source/workbook-page-36.png",
+    "width": 760,
+    "height": 1036,
+    "bytes": 472683,
+    "sha256": "f87ab07c7958fa0a769a89545851145cac7f49bca49c7cae277e320808f708a8"
+  },
+  {
+    "upload": "image-13.png",
+    "book": "Workbook",
+    "page": 37,
+    "file": "assets/grade8-unit1-lesson8/source/workbook-page-37.png",
+    "width": 768,
+    "height": 1036,
+    "bytes": 471099,
+    "sha256": "0378f8438415c61ce15cdbd0600ab4b320390962e6ddbab9e6208736d2de2da6"
+  }
+]

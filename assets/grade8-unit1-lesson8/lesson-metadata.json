@@ -1,0 +1,27 @@
+{
+  "slug": "grade8-unit1-lesson8",
+  "title": "Fashion",
+  "grade": 8,
+  "routeUnit": 1,
+  "printedModule": 4,
+  "printedUnit": 8,
+  "studentBook": { "images": [1, 2, 3, 4, 5, 6, 7, 8, 9], "verifiedPages": [56, 57, 58, 59, 60, 61, 62, 63, 64] },
+  "workbook": { "images": [10, 11, 12, 13], "verifiedPages": [34, 35, 36, 37] },
+  "objectives": [
+    "Discuss clothes, colours, and fashion",
+    "Read texts about fashion and traditional identity for detail",
+    "Use fashion-related vocabulary and word families accurately",
+    "Form and use superlative adjectives, including irregular forms",
+    "Identify three- and four-syllable words",
+    "Distinguish right, acute, obtuse, and straight angles in geometry",
+    "Read and summarize a story from around the world",
+    "Write descriptions of clothes for a festival, party, or bulletin board"
+  ],
+  "audioSupplied": false,
+  "responseForms": 26,
+  "assessment": { "kind": "independent editorial", "questions": 14, "audioDependentQuestions": 0 },
+  "sourceManifest": "source-manifest.json",
+  "vocabularyAudit": "vocabulary-audit.json",
+  "sourceAudit": "docs/grade8-unit1-lesson8-source-audit.md",
+  "writingInventory": "docs/grade8-unit1-lesson8/writing-inventory.md"
+}
