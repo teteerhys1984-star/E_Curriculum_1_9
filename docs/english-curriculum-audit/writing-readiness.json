@@ -910,6 +910,68 @@
           "evidence": "assets/grade8-unit1-lesson7/source/workbook-page-33.png"
         }
       ]
+    },
+    "grade8-unit1-lesson8": {
+      "activityCount": 26,
+      "inventory": "docs/grade8-unit1-lesson8/writing-inventory.md",
+      "exceptions": [
+        {
+          "book": "Student's Book",
+          "page": 59,
+          "activity": "Pronunciation — Syllables table",
+          "reason": "fashionable has both three- and four-syllable pronunciations while the printed table shows four rows in each column.",
+          "handling": "Saved free classification response with explanatory note; not automatically scored.",
+          "evidence": "assets/grade8-unit1-lesson8/source/student-book-page-59.png"
+        },
+        {
+          "book": "Student's Book",
+          "page": 59,
+          "activity": "Listening A & B (poem)",
+          "reason": "No poem recording or transcript was supplied.",
+          "handling": "Saved responses with missing-audio disclosure; unscored without any invented answer key.",
+          "evidence": "assets/grade8-unit1-lesson8/source/student-book-page-59.png"
+        },
+        {
+          "book": "Student's Book",
+          "page": 60,
+          "activity": "Festival writing",
+          "reason": "The paragraph describes a festival the student personally attended and clothes they chose.",
+          "handling": "Saved open draft with purpose guidance and labelled illustrative example; unscored.",
+          "evidence": "assets/grade8-unit1-lesson8/source/student-book-page-60.png"
+        },
+        {
+          "book": "Student's Book",
+          "page": 64,
+          "activity": "Project 4 — Fashion bulletin board",
+          "reason": "Group bulletin-board descriptions depend on pictures selected by pupils.",
+          "handling": "Saved open project draft with illustrative caption example; unscored.",
+          "evidence": "assets/grade8-unit1-lesson8/source/student-book-page-64.png"
+        },
+        {
+          "book": "Workbook",
+          "page": 35,
+          "activity": "Reading A, item 4",
+          "reason": "All the animals wearing clothes faced difficulties is not confirmed for rabbits in boots in the printed passage.",
+          "handling": "Items 1–3 are scored; item 4 is saved and left unscored with a source note.",
+          "evidence": "assets/grade8-unit1-lesson8/source/workbook-page-35.png"
+        },
+        {
+          "book": "Workbook",
+          "page": 37,
+          "activity": "Listening A & B (dialogue)",
+          "reason": "No audio recording or transcript was supplied for the shopkeeper dialogue.",
+          "handling": "Saved responses with missing-audio disclosure; unscored without any invented answer key.",
+          "evidence": "assets/grade8-unit1-lesson8/source/workbook-page-37.png"
+        },
+        {
+          "book": "Workbook",
+          "page": 37,
+          "activity": "Party-clothes writing",
+          "reason": "The paragraph depends on a party the student personally attended.",
+          "handling": "Saved open draft preserving Keep in mind prompts and labelled illustrative example; unscored.",
+          "evidence": "assets/grade8-unit1-lesson8/source/workbook-page-37.png"
+        }
+      ]
     }
   }
 }

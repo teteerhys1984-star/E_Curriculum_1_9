@@ -55,7 +55,8 @@
     'grade8-unit1-lesson4': { grade: 8, unit: 1, lesson: 4, title: 'Interesting Destinations', bookLabel: "Student's Book", answerKey: true },
     'grade8-unit1-lesson5': { grade: 8, unit: 1, lesson: 5, title: 'Safety Online!', bookLabel: "Student's Book", answerKey: true },
     'grade8-unit1-lesson6': { grade: 8, unit: 1, lesson: 6, title: 'Dream and Reality', bookLabel: "Student's Book", answerKey: true },
-    'grade8-unit1-lesson7': { grade: 8, unit: 1, lesson: 7, title: 'Ideal Beauty', bookLabel: "Student's Book", answerKey: true }
+    'grade8-unit1-lesson7': { grade: 8, unit: 1, lesson: 7, title: 'Ideal Beauty', bookLabel: "Student's Book", answerKey: true },
+    'grade8-unit1-lesson8': { grade: 8, unit: 1, lesson: 8, title: 'Fashion', bookLabel: "Student's Book", answerKey: true }
   };
 
   /* Every published lesson ships the same five connected pages. The page total shown
